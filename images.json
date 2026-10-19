@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "lastUpdated": "2026-10-05T03:01:33Z",
+  "version": "1.5.0",
+  "lastUpdated": "2026-10-19T10:54:47Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -4329,6 +4329,1606 @@
       "category": "财务",
       "categoryEn": "Finance",
       "sha256": "79e947d6bc6bf0561ee03ad3e7f66952bf7c3b677b65d79ff2b2bad768d5d375"
+    },
+    {
+      "name": "家务-换被套",
+      "displayName": "换被套",
+      "displayNameEn": "Changing Duvet Cover",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "3cc28b1b80ebd3bd7de0d25b4bd7fd37663795ca4228129ef006c958d833198e"
+    },
+    {
+      "name": "家务-清洁油烟机",
+      "displayName": "清洁油烟机",
+      "displayNameEn": "Cleaning Range Hood",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "7919fe3ac4cba2a308619833d0a0b8fa0de072d403e9a82b1c618b2045872f45"
+    },
+    {
+      "name": "家务-清洁灶台",
+      "displayName": "清洁灶台",
+      "displayNameEn": "Cleaning Stove",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "4afa9a29692a390ac03411a6a3c618f570ec884b3d6e4e7a70bed585d40fad51"
+    },
+    {
+      "name": "家务-擦地板踢脚线",
+      "displayName": "擦地板踢脚线",
+      "displayNameEn": "Cleaning Baseboards",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "ff45cfd7d225723429ce5f1c6c86692013c9b5f120fb3c848dac61bfcec7670b"
+    },
+    {
+      "name": "家务-除尘掸灰",
+      "displayName": "除尘掸灰",
+      "displayNameEn": "Dusting",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "1f7e5584345d9aa6f84909cbf6ac4577baa8b73e4730ddf93c3dc979b070d14e"
+    },
+    {
+      "name": "家务-清理扫地机器人",
+      "displayName": "清理扫地机器人",
+      "displayNameEn": "Cleaning Robot Vacuum",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "985482b7863e0f05f56ce750018f1fb8f80fc120d199e08b36140c9b511c8c82"
+    },
+    {
+      "name": "家务-洗抹布",
+      "displayName": "洗抹布",
+      "displayNameEn": "Washing Cleaning Cloths",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "fc9da3c5d21c27a580965f00c694902f95ea487d362b0a89f57b3b7ae0ee9469"
+    },
+    {
+      "name": "家务-晒被子",
+      "displayName": "晒被子",
+      "displayNameEn": "Airing Bedding",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "ddf659809930f58b314b6126a9430e62235bdfcd7bc0d03cdbc68d33a9aef613"
+    },
+    {
+      "name": "家务-清洁门垫",
+      "displayName": "清洁门垫",
+      "displayNameEn": "Cleaning Doormat",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "585e74437fb5db4edc71383a67ed92ed4cbe2e2023d7f2a44ad5878d91a9bb8e"
+    },
+    {
+      "name": "家务-除衣服毛球",
+      "displayName": "除衣服毛球",
+      "displayNameEn": "Removing Fabric Pills",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "b4b08ce569a741bf100a6b0f4f3c082cf15282c73a89ee82c80eec105da2bcd8"
+    },
+    {
+      "name": "家务-补缝纽扣",
+      "displayName": "补缝纽扣",
+      "displayNameEn": "Sewing a Button",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "ba4efed608f1cbd7856e616386848e809cce8695d8d860a7c0d05509d1389fc4"
+    },
+    {
+      "name": "家务-整理鞋柜",
+      "displayName": "整理鞋柜",
+      "displayNameEn": "Organizing Shoe Cabinet",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "cc3bf522f243a1e38cd849b8d6324446a046ea94f7b8c951a5dc16374244d2ba"
+    },
+    {
+      "name": "家务-清理过期食品",
+      "displayName": "清理过期食品",
+      "displayNameEn": "Discarding Expired Food",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "cd68597796f43788facfefd1728d790c497e7b9c472e1b086f396551966453c4"
+    },
+    {
+      "name": "家务-更换净水滤芯",
+      "displayName": "更换净水滤芯",
+      "displayNameEn": "Replacing Water Filter",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "ca78b8a831abc83d12bc62ed0f6ed27dd431dbe5f00f0c8a74c32f1661ca2a5e"
+    },
+    {
+      "name": "家务-消毒门把手",
+      "displayName": "消毒门把手",
+      "displayNameEn": "Disinfecting Door Handle",
+      "category": "家务",
+      "categoryEn": "Housework",
+      "sha256": "d6ebcfed124142cffc587e140c74aef509de4f1c149d75830c66f8ee3f5f008b"
+    },
+    {
+      "name": "做饭-解冻食材",
+      "displayName": "解冻食材",
+      "displayNameEn": "Thawing Ingredients",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "b8e94d31b326730029e2d9c9a7e7a33b3c08ea708aac712f2c1d6350cbda3257"
+    },
+    {
+      "name": "做饭-剥蒜",
+      "displayName": "剥蒜",
+      "displayNameEn": "Peeling Garlic",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "1f312e2f38a48271a5331866dff3efcd790b012b2f98613a8c2f5e416aced343"
+    },
+    {
+      "name": "做饭-擀饺子皮",
+      "displayName": "擀饺子皮",
+      "displayNameEn": "Rolling Dumpling Wrappers",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "50c12e5d5242a088d0767acc00922c9b469e54cc2834cf29a306c64d47993341"
+    },
+    {
+      "name": "做饭-煮意大利面",
+      "displayName": "煮意大利面",
+      "displayNameEn": "Boiling Pasta",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "8303d08f720aa57e6649e94f2f0face7777f3c921ce4a81a4a850ae9983de7b6"
+    },
+    {
+      "name": "做饭-蒸鱼",
+      "displayName": "蒸鱼",
+      "displayNameEn": "Steaming Fish",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "e4dd32502ec2a740e9eb7919848dfaf1168f92c74eaae9cea5fc1558f53bcacc"
+    },
+    {
+      "name": "做饭-泡茶",
+      "displayName": "泡茶",
+      "displayNameEn": "Brewing Tea",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "8b97f17e533d7c5fa5164007fc9a570462f0ec1f0dbb27528086118df3778cd0"
+    },
+    {
+      "name": "做饭-烤吐司",
+      "displayName": "烤吐司",
+      "displayNameEn": "Toasting Bread",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "f1fc67a16ce78e6accb0110ca243a9e8acb371731c0442b36a819fc7db39edd5"
+    },
+    {
+      "name": "做饭-榨果汁",
+      "displayName": "榨果汁",
+      "displayNameEn": "Squeezing Orange Juice",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "55c9f1a10da9a9f4e71e8a07dbf1cda3db831f3a2c0c79c206f0d698556dd368"
+    },
+    {
+      "name": "做饭-清洗饭盒",
+      "displayName": "清洗饭盒",
+      "displayNameEn": "Washing Lunch Box",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "b20f0aaa89c2a763bce139de665a0e44a2e907d40c6e478affb2a1a7f93fee14"
+    },
+    {
+      "name": "做饭-制作三明治",
+      "displayName": "制作三明治",
+      "displayNameEn": "Making Sandwiches",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "244b97a80b70bbc019b735f88f92ac5d7ebf00ce5954685d617b6507769f565c"
+    },
+    {
+      "name": "做饭-煮玉米",
+      "displayName": "煮玉米",
+      "displayNameEn": "Boiling Corn",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "a25569e3767a78c2cb24fc0fb25a18863d96531bd0ea273c6f0488c9a40b865a"
+    },
+    {
+      "name": "做饭-烤红薯",
+      "displayName": "烤红薯",
+      "displayNameEn": "Baking Sweet Potatoes",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "938cf8fad89012a8a3e19e5105f320649f0731f9bbf3ec9a5755e4bd8acdb99a"
+    },
+    {
+      "name": "做饭-制作饭团",
+      "displayName": "制作饭团",
+      "displayNameEn": "Making Rice Balls",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "7e25f747aa652b6e145a16ce6c81adc0a77e0de7248eb625753242ec24f1f647"
+    },
+    {
+      "name": "做饭-蛋糕裱花",
+      "displayName": "蛋糕裱花",
+      "displayNameEn": "Decorating Cake",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "3208e37ca6a9dfe6c44f564b37b4b98652baef5b6b72221500f2c6ced7e56cc6"
+    },
+    {
+      "name": "个护-卸妆",
+      "displayName": "卸妆",
+      "displayNameEn": "Removing Makeup",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "e2b064280f59358612a4ca15c2e8d9e17059bf0ec6eccb567727b05db80ba517"
+    },
+    {
+      "name": "个护-涂润唇膏",
+      "displayName": "涂润唇膏",
+      "displayNameEn": "Applying Lip Balm",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "c3886339cfcaed232b04de7a9a4668682184db751fa1f5c9fbfa95b03ea85925"
+    },
+    {
+      "name": "个护-梳头",
+      "displayName": "梳头",
+      "displayNameEn": "Brushing Hair",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "76d2d9a095cb23d4b960cb39ccf84e455dc426d9f4d00744b33dfdb30740944e"
+    },
+    {
+      "name": "个护-戴围巾",
+      "displayName": "戴围巾",
+      "displayNameEn": "Putting on Scarf",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "e28c68a145d185be579b565f7391e097c9bd6e93f6a31d6eb1d36f3be37eb070"
+    },
+    {
+      "name": "个护-穿雨衣",
+      "displayName": "穿雨衣",
+      "displayNameEn": "Putting on Raincoat",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "bfd5160ba8c85d22cf888ad06939c747021b8d38b07f18584d5524f1d58fbcc9"
+    },
+    {
+      "name": "个护-戴口罩",
+      "displayName": "戴口罩",
+      "displayNameEn": "Putting on Mask",
+      "category": "个护",
+      "categoryEn": "Personal Care",
+      "sha256": "04020e888a4068a62d388dfdbcc7daa41532a679d10cdc39e7aa0de37084df78"
+    },
+    {
+      "name": "健康-热水袋暖腹",
+      "displayName": "热水袋暖腹",
+      "displayNameEn": "Using Hot Water Bottle",
+      "category": "健康",
+      "categoryEn": "Health",
+      "sha256": "074a8a08e1b8614c5be412ce46b154a9912fb5975cb4a964b39b13ae88cc41cf"
+    },
+    {
+      "name": "健康-记录睡眠",
+      "displayName": "记录睡眠",
+      "displayNameEn": "Tracking Sleep",
+      "category": "健康",
+      "categoryEn": "Health",
+      "sha256": "6bcd539da0868046cc1e8aa1c57ad81c84cf3ba1c3986de3f855e83295061050"
+    },
+    {
+      "name": "健康-步行放松",
+      "displayName": "步行放松",
+      "displayNameEn": "Taking Relaxing Walk",
+      "category": "健康",
+      "categoryEn": "Health",
+      "sha256": "82e30901742bde1bdbe7511bbdb4f18c731d1d3564c5590ac40a88553ff0db87"
+    },
+    {
+      "name": "健康-做眼保健操",
+      "displayName": "做眼保健操",
+      "displayNameEn": "Eye Massage",
+      "category": "健康",
+      "categoryEn": "Health",
+      "sha256": "52a90c585555a29ca756a01fe21c6eadaf85c886fac85387b7cf171d1dcdb828"
+    },
+    {
+      "name": "学习-整理错题",
+      "displayName": "整理错题",
+      "displayNameEn": "Reviewing Mistakes",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "0ef05e3dc9949c4488e266873465df738736c680729b6964f38893c82558be2e"
+    },
+    {
+      "name": "学习-小组学习",
+      "displayName": "小组学习",
+      "displayNameEn": "Group Study",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "d4a84e8bb82a9e83bd972271093e407314e695c827ea854d4be6bdb6de4c4d5d"
+    },
+    {
+      "name": "学习-听力练习",
+      "displayName": "听力练习",
+      "displayNameEn": "Listening Practice",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "bb20f940908af9cb8d3b5c28827d9a60559046e6b24c5b7a3aa0f86bdff588e5"
+    },
+    {
+      "name": "学习-练习打字",
+      "displayName": "练习打字",
+      "displayNameEn": "Typing Practice",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "c510397743967141d7c2a96fb33a667ab34cfe526663c05a30abee7983e0c5a8"
+    },
+    {
+      "name": "学习-在线考试",
+      "displayName": "在线考试",
+      "displayNameEn": "Online Exam",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "34ab5c91f896bf5ce2aba08995dd5fc4d531282e0bdf30dee0b91df0bf345eb9"
+    },
+    {
+      "name": "学习-准备书包",
+      "displayName": "准备书包",
+      "displayNameEn": "Packing School Bag",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "5a9414d165898b4f29158a0cd3460d821df9d178f74498f5d3b0681f8dc1cfd8"
+    },
+    {
+      "name": "学习-做科学模型",
+      "displayName": "做科学模型",
+      "displayNameEn": "Building Science Model",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "d49051d93f2f5bfb9ac4e074a67c38d14aa6126b25dc84a639540bf739980ac3"
+    },
+    {
+      "name": "学习-学习乐谱",
+      "displayName": "学习乐谱",
+      "displayNameEn": "Reading Sheet Music",
+      "category": "学习",
+      "categoryEn": "Study",
+      "sha256": "466fc85f44d20396e5fd2f5de7215ae054139cf43d348382d2ca6b4a4b4fb5ef"
+    },
+    {
+      "name": "工作-准备面试",
+      "displayName": "准备面试",
+      "displayNameEn": "Preparing for Interview",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "9347bafefdb0bfce7810375fd04f068f7e63b341e2dc720fe5355c58efd46eb7"
+    },
+    {
+      "name": "工作-签署合同",
+      "displayName": "签署合同",
+      "displayNameEn": "Signing Contract",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "570fef64c271a4a4f12f1c07e86a50f3180b22e73553a5b92b343b6ee218d0b2"
+    },
+    {
+      "name": "工作-整理工位",
+      "displayName": "整理工位",
+      "displayNameEn": "Tidying Desk",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "53aa2929725f66774e191290a48c8c25c187cd540ac811ff897d0d693db30c01"
+    },
+    {
+      "name": "工作-制作表格",
+      "displayName": "制作表格",
+      "displayNameEn": "Making Spreadsheet",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "d45d475f5b6c94721955b37bde542bb695ba89ecd1b48acddf848a6cccd4d961"
+    },
+    {
+      "name": "工作-校对文稿",
+      "displayName": "校对文稿",
+      "displayNameEn": "Proofreading",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "7553ebfb1fb52373d5f6fa60b3d32e798ce763e11e470ac67f62688aed744cb7"
+    },
+    {
+      "name": "工作-参加培训",
+      "displayName": "参加培训",
+      "displayNameEn": "Attending Training",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "b000c9c7a130a3c882597a45b4832f3a000027c40e30f96422b872f3d179c4c4"
+    },
+    {
+      "name": "工作-头脑风暴",
+      "displayName": "头脑风暴",
+      "displayNameEn": "Brainstorming",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "09b72e18511743401197de9b15df7d10667a9a7103a5a6e4d9e6c34d9ff08f76"
+    },
+    {
+      "name": "工作-打卡上班",
+      "displayName": "打卡上班",
+      "displayNameEn": "Clocking In",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "01cb8c3d2228304b3f989809a80b87b7a94d1313adc2e40e45c55a2939bd09f2"
+    },
+    {
+      "name": "工作-领取工牌",
+      "displayName": "领取工牌",
+      "displayNameEn": "Getting Employee Badge",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "8485ced6d9a55ee0c4fcabd479fe72eb5802cb7bfc0f77374d48d4d8c5aa3d60"
+    },
+    {
+      "name": "工作-申请报销",
+      "displayName": "申请报销",
+      "displayNameEn": "Submitting Expenses",
+      "category": "工作",
+      "categoryEn": "Work",
+      "sha256": "77573a7384c658596752ef25ab9e8baf22298f6a0cf5fe7155e52cb3e71f00ee"
+    },
+    {
+      "name": "生活-取外卖",
+      "displayName": "取外卖",
+      "displayNameEn": "Collecting Takeout",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "8907515ee15e0d96c8f490502010a5c21689b1e85b36e073d5ed1606d829c9f2"
+    },
+    {
+      "name": "生活-清理手机存储",
+      "displayName": "清理手机存储",
+      "displayNameEn": "Cleaning Phone Storage",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "b8a83d067ab146da0d2947c6f5ecc80c262ef8ae63ee26abd96be3f1ec6c45ea"
+    },
+    {
+      "name": "生活-手机充电",
+      "displayName": "手机充电",
+      "displayNameEn": "Charging Phone",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "7c106f2bbee60925d6daba8cc398d0e2f174035a40328371e86407aa521e970d"
+    },
+    {
+      "name": "生活-贴手机膜",
+      "displayName": "贴手机膜",
+      "displayNameEn": "Applying Screen Protector",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "63368242761820113b42e604861f9e7f835e96b1d57b2f98fcc53bd3f56db70c"
+    },
+    {
+      "name": "生活-设置闹钟",
+      "displayName": "设置闹钟",
+      "displayNameEn": "Setting Alarm",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "e033d16f8f11a6790d1e1fd82094bae07130407248da1f163fbe3a967457a16e"
+    },
+    {
+      "name": "生活-预约理发",
+      "displayName": "预约理发",
+      "displayNameEn": "Booking Haircut",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "41d5ff9e5e09f0de090bb714ad822ff4b9b920e5e6bf8ca30eefb294ef085dbc"
+    },
+    {
+      "name": "生活-挑选水果",
+      "displayName": "挑选水果",
+      "displayNameEn": "Choosing Fruit",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "6c215595cebe2feacffae8729a66cfcdec160a5930702527b67980db59b6c2a9"
+    },
+    {
+      "name": "生活-买早餐",
+      "displayName": "买早餐",
+      "displayNameEn": "Buying Breakfast",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "ec7a36e0a26a02ea417116cf2d46f58ea0e04df17a1a057bc920f65bfdec3e80"
+    },
+    {
+      "name": "生活-出门检查随身物品",
+      "displayName": "出门检查随身物品",
+      "displayNameEn": "Checking Essentials",
+      "category": "生活",
+      "categoryEn": "Life",
+      "sha256": "8920e88881ef4e9752c43f8d60aff6f5ceb46ea824f33ac9e9798831f8f62af8"
+    },
+    {
+      "name": "交通-刷卡进站",
+      "displayName": "刷卡进站",
+      "displayNameEn": "Tapping Transit Card",
+      "category": "交通",
+      "categoryEn": "Transportation",
+      "sha256": "da769922be696fc6b23cd7182065731cc6af0ad67c28446feb66eb54187729b8"
+    },
+    {
+      "name": "交通-等红绿灯",
+      "displayName": "等红绿灯",
+      "displayNameEn": "Waiting at Crossing",
+      "category": "交通",
+      "categoryEn": "Transportation",
+      "sha256": "7f9807fbca52e1e9613fbdbcc7cae9b728c9ed65aa5f00e3df00586dc45691d5"
+    },
+    {
+      "name": "交通-折叠自行车",
+      "displayName": "折叠自行车",
+      "displayNameEn": "Folding Bicycle",
+      "category": "交通",
+      "categoryEn": "Transportation",
+      "sha256": "2cc095dc63dc19613ceeb72d92c3dbfa2b4f503f610cc1c9c7e823a8770377ac"
+    },
+    {
+      "name": "交通-穿救生衣",
+      "displayName": "穿救生衣",
+      "displayNameEn": "Putting on Life Jacket",
+      "category": "交通",
+      "categoryEn": "Transportation",
+      "sha256": "4e170099bf21146879761038683b646ec94e7e825d8198d739cede9e0953ac5d"
+    },
+    {
+      "name": "交通-扣好儿童座椅",
+      "displayName": "扣好儿童座椅",
+      "displayNameEn": "Fastening Child Seat",
+      "category": "交通",
+      "categoryEn": "Transportation",
+      "sha256": "975b19ef420ce6bac29f4220dc676fa2568062e7541c034c1b02071af31b9d76"
+    },
+    {
+      "name": "旅行-查看登机口",
+      "displayName": "查看登机口",
+      "displayNameEn": "Checking Boarding Gate",
+      "category": "旅行",
+      "categoryEn": "Travel",
+      "sha256": "5a6fd36eb2166d936f382912d841795dcd24d384f2002500de7cc20be3b6b521"
+    },
+    {
+      "name": "旅行-称行李",
+      "displayName": "称行李",
+      "displayNameEn": "Weighing Luggage",
+      "category": "旅行",
+      "categoryEn": "Travel",
+      "sha256": "8ed1bad7bf533576a505d6a283387e566d5c6b5e1bef07cfecdc51bbe26a80e1"
+    },
+    {
+      "name": "旅行-铺野餐垫",
+      "displayName": "铺野餐垫",
+      "displayNameEn": "Spreading Picnic Blanket",
+      "category": "旅行",
+      "categoryEn": "Travel",
+      "sha256": "6593854346320d321f977420c287fa52fcf8c87cf8d327c3e210e94512a38be4"
+    },
+    {
+      "name": "旅行-整理洗漱包",
+      "displayName": "整理洗漱包",
+      "displayNameEn": "Packing Toiletry Bag",
+      "category": "旅行",
+      "categoryEn": "Travel",
+      "sha256": "77443e82cb4c291c12ab4cf83812e6c4b1e4dbc32223861675c655b2cab54978"
+    },
+    {
+      "name": "旅行-归还房卡",
+      "displayName": "归还房卡",
+      "displayNameEn": "Returning Hotel Key",
+      "category": "旅行",
+      "categoryEn": "Travel",
+      "sha256": "9073f27e3d8935b7904bd01a38d70cf2d32cc83c1eaacde8fdec848df4d176a7"
+    },
+    {
+      "name": "家庭-陪老人用手机",
+      "displayName": "陪老人用手机",
+      "displayNameEn": "Helping Senior Use Phone",
+      "category": "家庭",
+      "categoryEn": "Family",
+      "sha256": "cb67a4eedc9b3155940833857fbf5cfb8493fe65e16196a15b1b60f4e0fd25b4"
+    },
+    {
+      "name": "家庭-准备家庭早餐",
+      "displayName": "准备家庭早餐",
+      "displayNameEn": "Preparing Family Breakfast",
+      "category": "家庭",
+      "categoryEn": "Family",
+      "sha256": "24278bc49ba5d5ebb5034e292a2c2484db2a87ad1cc9943627a45f25c010f0b7"
+    },
+    {
+      "name": "育儿-给孩子剪指甲",
+      "displayName": "给孩子剪指甲",
+      "displayNameEn": "Trimming Child Nails",
+      "category": "育儿",
+      "categoryEn": "Parenting",
+      "sha256": "ad267faa5c461846b1b48dffaf453a1245ad7c0378046ebdfc39555ce29092bc"
+    },
+    {
+      "name": "育儿-教孩子洗手",
+      "displayName": "教孩子洗手",
+      "displayNameEn": "Teaching Handwashing",
+      "category": "育儿",
+      "categoryEn": "Parenting",
+      "sha256": "20245df65a23b8a00a2b8e3f46f3d03d3beb9620fd36c389b07f318ad64146e0"
+    },
+    {
+      "name": "育儿-给孩子量体温",
+      "displayName": "给孩子量体温",
+      "displayNameEn": "Taking Child Temperature",
+      "category": "育儿",
+      "categoryEn": "Parenting",
+      "sha256": "a217f2cfc220e58b0e93efed6b59d960165ec7be603a328365cfd4aff6a9332a"
+    },
+    {
+      "name": "育儿-准备奶瓶",
+      "displayName": "准备奶瓶",
+      "displayNameEn": "Preparing Baby Bottle",
+      "category": "育儿",
+      "categoryEn": "Parenting",
+      "sha256": "775edc2b7732e419e2070e6449c3d2702ad67cfe5b4f6f4353b7ebbb2582c492"
+    },
+    {
+      "name": "育儿-陪孩子骑车",
+      "displayName": "陪孩子骑车",
+      "displayNameEn": "Helping Child Cycle",
+      "category": "育儿",
+      "categoryEn": "Parenting",
+      "sha256": "1721ab9c0c6628ae325834a49208f767f9b5feb4e8cbb67cbb9a370eebaa97c8"
+    },
+    {
+      "name": "宠物-给宠物刷牙",
+      "displayName": "给宠物刷牙",
+      "displayNameEn": "Brushing Pet Teeth",
+      "category": "宠物",
+      "categoryEn": "Pet Care",
+      "sha256": "a650fb4c8a20d6a7c1a36d168b09ea7d15151e28f8de65d65b22f0ff3b078b8d"
+    },
+    {
+      "name": "宠物-更换饮水机滤芯",
+      "displayName": "更换饮水机滤芯",
+      "displayNameEn": "Replacing Pet Fountain Filter",
+      "category": "宠物",
+      "categoryEn": "Pet Care",
+      "sha256": "cf74ea0b7e40531e679e8ea7af2b2f85e9f2710a073e62cc65d60ee5d8de8fff"
+    },
+    {
+      "name": "宠物-给宠物称重",
+      "displayName": "给宠物称重",
+      "displayNameEn": "Weighing Pet",
+      "category": "宠物",
+      "categoryEn": "Pet Care",
+      "sha256": "129f136822daf0b49afba2f0fc8b17d9a7a99ba290c924cef235cb68a4d0e3b4"
+    },
+    {
+      "name": "宠物-准备宠物出行包",
+      "displayName": "准备宠物出行包",
+      "displayNameEn": "Packing Pet Carrier",
+      "category": "宠物",
+      "categoryEn": "Pet Care",
+      "sha256": "4f41bc3418e9921749fa0566de7c9df62aaf89734a89ca1be8fb9a7ff15e31de"
+    },
+    {
+      "name": "娱乐-玩桌游",
+      "displayName": "玩桌游",
+      "displayNameEn": "Playing Board Games",
+      "category": "娱乐",
+      "categoryEn": "Entertainment",
+      "sha256": "719d32c5f1a22a8c1f2cda0bdebdf95fe92c6a216d6d727a0e08a3dfd1db84dd"
+    },
+    {
+      "name": "娱乐-玩数独",
+      "displayName": "玩数独",
+      "displayNameEn": "Solving Sudoku",
+      "category": "娱乐",
+      "categoryEn": "Entertainment",
+      "sha256": "475472994e98adff7a101d49b257e54bb3bc23912bc0e6c2c9167b00dd0da610"
+    },
+    {
+      "name": "娱乐-听唱片",
+      "displayName": "听唱片",
+      "displayNameEn": "Listening to Vinyl",
+      "category": "娱乐",
+      "categoryEn": "Entertainment",
+      "sha256": "3809e322fefe5d04775ac2e2070a76b21cd3ded83e0a08f93df85bdf8df0bd2e"
+    },
+    {
+      "name": "娱乐-看电影",
+      "displayName": "看电影",
+      "displayNameEn": "Watching Movie",
+      "category": "娱乐",
+      "categoryEn": "Entertainment",
+      "sha256": "abff1662c37f4ee37e8a90f9afb3f3e22678e24eeb7f5696a1522ddbf4fe4f6f"
+    },
+    {
+      "name": "娱乐-逛旧书店",
+      "displayName": "逛旧书店",
+      "displayNameEn": "Browsing Used Books",
+      "category": "娱乐",
+      "categoryEn": "Entertainment",
+      "sha256": "aaa362bb9cc00d04eddeee7403ba237771b81a0cbc5bdb989208ceb324b9285b"
+    },
+    {
+      "name": "艺术-制作黏土小物",
+      "displayName": "制作黏土小物",
+      "displayNameEn": "Making Clay Crafts",
+      "category": "艺术",
+      "categoryEn": "Art",
+      "sha256": "a54352ae06c364052e6b401a01b7d26aa30b1153be0e63b3e229625f0e8c8875"
+    },
+    {
+      "name": "艺术-练习吉他",
+      "displayName": "练习吉他",
+      "displayNameEn": "Practicing Guitar",
+      "category": "艺术",
+      "categoryEn": "Art",
+      "sha256": "4050f2901e923fc0f08b637b4bc75afcbcfa42036e1c63d11fff243df667b751"
+    },
+    {
+      "name": "艺术-制作相框",
+      "displayName": "制作相框",
+      "displayNameEn": "Making Photo Frame",
+      "category": "艺术",
+      "categoryEn": "Art",
+      "sha256": "28f780f1c2ff8269b5953d1e4387844c5c8642216075463ee4c31141c14e0ef8"
+    },
+    {
+      "name": "社交-朋友道别",
+      "displayName": "朋友道别",
+      "displayNameEn": "Saying Goodbye",
+      "category": "社交",
+      "categoryEn": "Social",
+      "sha256": "ecd7b04d3ae6d63597ee99bfa43cdc9f8bb3e6fec01e45465dce1a42ba491e23"
+    },
+    {
+      "name": "社交-安慰朋友",
+      "displayName": "安慰朋友",
+      "displayNameEn": "Comforting Friend",
+      "category": "社交",
+      "categoryEn": "Social",
+      "sha256": "f779993ed2d3f8b33078818976aa4250e5ec5fe246d0eb6feacc4b61d8244daa"
+    },
+    {
+      "name": "财务-设置储蓄目标",
+      "displayName": "设置储蓄目标",
+      "displayNameEn": "Setting Savings Goal",
+      "category": "财务",
+      "categoryEn": "Finance",
+      "sha256": "e9641cf1a405b0e17d279ec901a92c87c3e32b5cc0e7ba1c465734a4fe2b636e"
+    },
+    {
+      "name": "财务-手机付款",
+      "displayName": "手机付款",
+      "displayNameEn": "Paying by Phone",
+      "category": "财务",
+      "categoryEn": "Finance",
+      "sha256": "7c8da0a4586f3107857cadd960ae939377059965f370f693e86ccbec001cdf5d"
+    },
+    {
+      "name": "规划-安排家务",
+      "displayName": "安排家务",
+      "displayNameEn": "Planning Chores",
+      "category": "规划",
+      "categoryEn": "Planning",
+      "sha256": "b2019b84e2beb39d082805179fd68739661937c8975aeb24fe0457b6a5f2bf97"
+    },
+    {
+      "name": "美食-豆腐脑",
+      "displayName": "豆腐脑",
+      "displayNameEn": "Soft Tofu Pudding",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "a758ee5059ec449751caf6ee1b4d8f50b586a893764749c88ca19762b2df819b"
+    },
+    {
+      "name": "美食-肠粉",
+      "displayName": "肠粉",
+      "displayNameEn": "Steamed Rice Rolls",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "1f4f8b7439e88c28888deb09b968dc0c96ae368e0e334bb78c57b7100f6ce4e2"
+    },
+    {
+      "name": "美食-皮蛋瘦肉粥",
+      "displayName": "皮蛋瘦肉粥",
+      "displayNameEn": "Century Egg Pork Congee",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "4ae99da9388b0a78d0a525943a70981a5c3f0235db393bf236cdedcb692c8904"
+    },
+    {
+      "name": "美食-糯米饭团",
+      "displayName": "糯米饭团",
+      "displayNameEn": "Sticky Rice Breakfast Roll",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "f9650a5c9858f9ce7d79d5f24f7d1f51d2c36eb57686a7aee3d44d6cb9af2b94"
+    },
+    {
+      "name": "美食-茶叶蛋",
+      "displayName": "茶叶蛋",
+      "displayNameEn": "Tea Egg",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "51528c0e69e7c5582e48f2eec97380728eca5a297ea588d031568e9b85a12259"
+    },
+    {
+      "name": "美食-水煮蛋",
+      "displayName": "水煮蛋",
+      "displayNameEn": "Boiled Egg",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "a620668626b654cfdc6ae11855905f3c420ee03c9a7b8bae0a21e60d57b03d1d"
+    },
+    {
+      "name": "美食-鸡蛋羹",
+      "displayName": "鸡蛋羹",
+      "displayNameEn": "Steamed Egg Custard",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "ad8557b8275592ddaa042867aab120f73112e45262e03f571db1c45a88d16d81"
+    },
+    {
+      "name": "美食-生煎包",
+      "displayName": "生煎包",
+      "displayNameEn": "Pan-Fried Pork Buns",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "603ddad9d65656339d857985090a9696e62618663f836773c68992eabd29f8e4"
+    },
+    {
+      "name": "美食-锅贴",
+      "displayName": "锅贴",
+      "displayNameEn": "Potstickers",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "c979b9519ceadeece9a5052f78d380d6c1386d714249405a95e4f0852a91ec40"
+    },
+    {
+      "name": "美食-韭菜盒子",
+      "displayName": "韭菜盒子",
+      "displayNameEn": "Chive Egg Pies",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "554929f41169920b250577ed01bc3e59f96f24dbff783026af9a338f34ac216e"
+    },
+    {
+      "name": "美食-葱油饼",
+      "displayName": "葱油饼",
+      "displayNameEn": "Scallion Pancake",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "5daf2f48296cbac1dea89ead7dc7f37b45587955357413719559dba779d53bfc"
+    },
+    {
+      "name": "美食-肉粽",
+      "displayName": "肉粽",
+      "displayNameEn": "Pork Rice Dumpling",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "9d4cd2d8b9db985e06450ef8bb5c9087e1ef879ff7fa645765992372c6196bd8"
+    },
+    {
+      "name": "美食-馄饨",
+      "displayName": "馄饨",
+      "displayNameEn": "Wonton Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "53821482690f475051c8270e994eed95c6293725834edcab48feb452e551813b"
+    },
+    {
+      "name": "美食-热干面",
+      "displayName": "热干面",
+      "displayNameEn": "Sesame Dry Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3e5808692412e6a3e94d3b82d183d2c300b89db52b29759e0e5224691d7df34d"
+    },
+    {
+      "name": "美食-炸酱面",
+      "displayName": "炸酱面",
+      "displayNameEn": "Noodles with Soybean Paste",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "d7cfd2d2c60004179168e2fe4bc798fb2668e0ce78eac3677fda999e7d3273ff"
+    },
+    {
+      "name": "美食-担担面",
+      "displayName": "担担面",
+      "displayNameEn": "Dan Dan Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3fdce8d3f40163ef9c86e7f020778449ca7b52b8de017f8fcb2232552a484712"
+    },
+    {
+      "name": "美食-葱油拌面",
+      "displayName": "葱油拌面",
+      "displayNameEn": "Scallion Oil Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3c46a7e93a16039aa7984211da31d93b466e2eaa62db0838f20f936a352bbd31"
+    },
+    {
+      "name": "美食-番茄鸡蛋面",
+      "displayName": "番茄鸡蛋面",
+      "displayNameEn": "Tomato Egg Noodle Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3e56da2acfd141820730a6377323d7390c62ed1364b24bdf4dad1172980ac789"
+    },
+    {
+      "name": "美食-牛肉面",
+      "displayName": "牛肉面",
+      "displayNameEn": "Beef Noodle Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "d18319e3e34c1f4071414623f1f3568e2ea5ee7ab2b4c5c256bbeaeb960f6921"
+    },
+    {
+      "name": "美食-刀削面",
+      "displayName": "刀削面",
+      "displayNameEn": "Knife-Cut Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "f983feae336ec7e4dbe9b2331e28b292ba89549c9a46da5312e28fdd15e881ab"
+    },
+    {
+      "name": "美食-凉皮",
+      "displayName": "凉皮",
+      "displayNameEn": "Cold Liangpi Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "f1f5b31d8f8ee9fa7f262e96afaa90cb57850ad7ea4b923e798c683db5d795a9"
+    },
+    {
+      "name": "美食-炒河粉",
+      "displayName": "炒河粉",
+      "displayNameEn": "Stir-Fried Rice Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "0c0c54f8e31e2ddceac95005a39acb46861a30c1655897bd0181d0ccc1760b32"
+    },
+    {
+      "name": "美食-扬州炒饭",
+      "displayName": "扬州炒饭",
+      "displayNameEn": "Yangzhou Fried Rice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "c84f4189924b795c0befaaeb36fb2763d608ad642dd7a84dd8c8a8c7af3d1d3b"
+    },
+    {
+      "name": "美食-黄焖鸡米饭",
+      "displayName": "黄焖鸡米饭",
+      "displayNameEn": "Braised Chicken Rice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "5c83817af77ea7e2a0fdbb80176d8aea93955f28f38e93815b3b1db3d4d2ae99"
+    },
+    {
+      "name": "美食-宫保鸡丁",
+      "displayName": "宫保鸡丁",
+      "displayNameEn": "Kung Pao Chicken",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "00a81c14f0bb551818fbb9d80e88386cae2a991cc20dd31850ead3b91cc40666"
+    },
+    {
+      "name": "美食-番茄炒蛋",
+      "displayName": "番茄炒蛋",
+      "displayNameEn": "Tomato Scrambled Eggs",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "84565f266e4dc3b96d3c2288452d2023c45b227cfe165cc7c5efc95546957a17"
+    },
+    {
+      "name": "美食-鱼香肉丝",
+      "displayName": "鱼香肉丝",
+      "displayNameEn": "Fish-Fragrant Shredded Pork",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "e0b6127d2991b40a998d7520493df394d08324772fd15302b522a7acfeb80cb3"
+    },
+    {
+      "name": "美食-回锅肉",
+      "displayName": "回锅肉",
+      "displayNameEn": "Twice-Cooked Pork",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "f09baab3dd796f1f7abb8eb6cde8aa46151e22b97baf1299858d7e7b08082cf7"
+    },
+    {
+      "name": "美食-青椒肉丝",
+      "displayName": "青椒肉丝",
+      "displayNameEn": "Pepper Shredded Pork",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "073b927a686b494eb4e9c88124191303f3123ee255f05aae847b976ac07f3fdf"
+    },
+    {
+      "name": "美食-可乐鸡翅",
+      "displayName": "可乐鸡翅",
+      "displayNameEn": "Cola Chicken Wings",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "8638cc49d7b6036b80b9d2159461a9cea5be757325486ad4076ad4d97d0548dc"
+    },
+    {
+      "name": "美食-清蒸虾",
+      "displayName": "清蒸虾",
+      "displayNameEn": "Steamed Shrimp",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "b872472b5251009fb407b12f2bad89168b18abe31413b773cc6b82b8ba18961a"
+    },
+    {
+      "name": "美食-蒜蓉粉丝虾",
+      "displayName": "蒜蓉粉丝虾",
+      "displayNameEn": "Garlic Shrimp with Glass Noodles",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "afed06784b7571aed699456ef289bdd5ccbaef3816a602de3e8a16a9a7aa3e55"
+    },
+    {
+      "name": "美食-蒜蓉扇贝",
+      "displayName": "蒜蓉扇贝",
+      "displayNameEn": "Garlic Scallops",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "02eb03708a7dfdc217ead2665166f937a070b4c3d58656e8654b7fa56691bd8f"
+    },
+    {
+      "name": "美食-水煮鱼",
+      "displayName": "水煮鱼",
+      "displayNameEn": "Sichuan Poached Fish",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "fb7921ad64763265930b3425244d122d084858e2bac8a4778e18d0c35b711a6b"
+    },
+    {
+      "name": "美食-酸菜鱼",
+      "displayName": "酸菜鱼",
+      "displayNameEn": "Fish with Pickled Mustard",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "44e79ac613505875f6678baec7b19afaa8b7a3c22137abb277eb6c090faf7268"
+    },
+    {
+      "name": "美食-红烧排骨",
+      "displayName": "红烧排骨",
+      "displayNameEn": "Braised Pork Ribs",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3ffb581717d433decaddefbe0a9bc12fbe79edc83de11dbf2c0df9e0655d9e0f"
+    },
+    {
+      "name": "美食-糖醋排骨",
+      "displayName": "糖醋排骨",
+      "displayNameEn": "Sweet and Sour Ribs",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "b2d8e78b416d35958b68dde8029dec0c7cb88188d61e50bfac0d7c1692742107"
+    },
+    {
+      "name": "美食-冬瓜排骨汤",
+      "displayName": "冬瓜排骨汤",
+      "displayNameEn": "Winter Melon Rib Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "5c1d1534403f801ac0ffd4fb269cf4a6edd41d154cfc094b2d4aa97ce8f0c3cc"
+    },
+    {
+      "name": "美食-番茄牛腩",
+      "displayName": "番茄牛腩",
+      "displayNameEn": "Tomato Beef Stew",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "8fd5037dccb5ae4736239e7030a8620a1fbdd2dd1871d4752d58b54f63e7cc57"
+    },
+    {
+      "name": "美食-菌菇鸡汤",
+      "displayName": "菌菇鸡汤",
+      "displayNameEn": "Mushroom Chicken Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "be788e373199b77669f9b50ae488cf661658aac803a3a64bdf5b07fb00237741"
+    },
+    {
+      "name": "美食-蒜蓉西兰花",
+      "displayName": "蒜蓉西兰花",
+      "displayNameEn": "Garlic Broccoli",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "6951feb247fc23d56bb6b701acaf4aaa427251bd835c6b2351d90cb94aa0b096"
+    },
+    {
+      "name": "美食-地三鲜",
+      "displayName": "地三鲜",
+      "displayNameEn": "Stir-Fried Eggplant Potato Pepper",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "0ba54ff162a3ea3904a6a29d478b6ab67d510c6a82c1d42462560c9140ac7451"
+    },
+    {
+      "name": "美食-凉拌木耳",
+      "displayName": "凉拌木耳",
+      "displayNameEn": "Wood Ear Mushroom Salad",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "0a41e31d1ea864c06d15108627d06962db1bb86b68b0caf7f718fd10a4bc2ff8"
+    },
+    {
+      "name": "美食-凉拌黄瓜",
+      "displayName": "凉拌黄瓜",
+      "displayNameEn": "Smashed Cucumber Salad",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "ef55d12a756bd6a4d2a247a32009c2796f81a9adc1b9451de7bdada64b5116f2"
+    },
+    {
+      "name": "美食-蒸南瓜",
+      "displayName": "蒸南瓜",
+      "displayNameEn": "Steamed Pumpkin",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "ce42925e3c6438616eb95234f5736c4fea23c6bb9fb94612fec62b69e57afd40"
+    },
+    {
+      "name": "美食-土豆泥",
+      "displayName": "土豆泥",
+      "displayNameEn": "Mashed Potatoes",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "4d23dcfab06524b2676347b357992ca899a0b420bc6dd1c073204faf61df8bf6"
+    },
+    {
+      "name": "美食-煎三文鱼",
+      "displayName": "煎三文鱼",
+      "displayNameEn": "Pan-Seared Salmon",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "c39a5d97bfd266b92c5427a1d69757af504de5ebd99c8de0cb79497465575255"
+    },
+    {
+      "name": "美食-炸猪排",
+      "displayName": "炸猪排",
+      "displayNameEn": "Breaded Pork Cutlet",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "d897e6f3c639d8d244b25f52a6dd629b60b4402bcbc9937e492810ba1750c98c"
+    },
+    {
+      "name": "美食-猪排饭",
+      "displayName": "猪排饭",
+      "displayNameEn": "Katsudon",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "e31ea9ff7322e142f839c462b8bbaa7b3293d9489538e4a7024ac4de97614278"
+    },
+    {
+      "name": "美食-蛋包饭",
+      "displayName": "蛋包饭",
+      "displayNameEn": "Omurice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "d2beb14699e78dd5e0692609156260baa86eb9f0f52ea723ecf5fc30ceaa945c"
+    },
+    {
+      "name": "美食-鳗鱼饭",
+      "displayName": "鳗鱼饭",
+      "displayNameEn": "Unagi Rice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "ad56228f3fabe18003a6563f7371a7996bd3d8f683035aab37d22e1c48311816"
+    },
+    {
+      "name": "美食-石锅拌饭",
+      "displayName": "石锅拌饭",
+      "displayNameEn": "Bibimbap",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "899a727b33253106efafb6034e2df522ef7d68892e0f8da560d611aab3aedf6d"
+    },
+    {
+      "name": "美食-韩式部队锅",
+      "displayName": "韩式部队锅",
+      "displayNameEn": "Korean Army Stew",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "a6f77f4de4bcfa787d6b741428aef351be923f293ff7fd9584b4dd6bfcaee530"
+    },
+    {
+      "name": "美食-章鱼烧",
+      "displayName": "章鱼烧",
+      "displayNameEn": "Takoyaki",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "febeef257a27f926670cedff12d204879f4f99369e29093c456c59d18381b567"
+    },
+    {
+      "name": "美食-大阪烧",
+      "displayName": "大阪烧",
+      "displayNameEn": "Okonomiyaki",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "cc17bc20c794daa4f9c4f15b306b106ac2de314440caeeae706636f86c81d2b6"
+    },
+    {
+      "name": "美食-照烧鸡腿饭",
+      "displayName": "照烧鸡腿饭",
+      "displayNameEn": "Teriyaki Chicken Rice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "c0193b6d234492e18254dcee3db05aa285d1e540588bf86e9eb6e76725fd53af"
+    },
+    {
+      "name": "美食-越南春卷",
+      "displayName": "越南春卷",
+      "displayNameEn": "Fresh Vietnamese Spring Rolls",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "08dbb71f6c639fca47f6e12dd6e852b2fb14245bff88d283c4bda0c45b14d3e9"
+    },
+    {
+      "name": "美食-西班牙海鲜饭",
+      "displayName": "西班牙海鲜饭",
+      "displayNameEn": "Seafood Paella",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "1e4bd12c3d2141505c95eb4776da71c42f478561b9ded3edf2e9472ccc5747ae"
+    },
+    {
+      "name": "美食-意式千层面",
+      "displayName": "意式千层面",
+      "displayNameEn": "Lasagna",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "9d76c683d27c6d69bad4b4fc24c3541e32eb348e322b9b7669ae9dc06b88e7a6"
+    },
+    {
+      "name": "美食-奶油蘑菇汤",
+      "displayName": "奶油蘑菇汤",
+      "displayNameEn": "Creamy Mushroom Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "83f69136294c9024da3b0cd06f50e8510bcc7d63e04ac377e1684193384234bc"
+    },
+    {
+      "name": "美食-蛋挞",
+      "displayName": "蛋挞",
+      "displayNameEn": "Egg Tart",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "036bbb1fac98e33683cad02784ff9028eaa58e2f1ca807cd3e92420378861b53"
+    },
+    {
+      "name": "美食-泡芙",
+      "displayName": "泡芙",
+      "displayNameEn": "Cream Puff",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "8b7956841f5aa386690d5f63d80c9235abfc4231ae034e8c9376374ec59660ce"
+    },
+    {
+      "name": "美食-提拉米苏",
+      "displayName": "提拉米苏",
+      "displayNameEn": "Tiramisu",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "ee611378bbed8c2cc42ba7d80cc859628fc9a112d9410aa11ec0f2689d6d39cf"
+    },
+    {
+      "name": "美食-芝士蛋糕",
+      "displayName": "芝士蛋糕",
+      "displayNameEn": "Cheesecake",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "0e44fa60c8bdf993437d65ba74b3bf8c69e0164992f2a7ef5653b940b20041f5"
+    },
+    {
+      "name": "美食-草莓大福",
+      "displayName": "草莓大福",
+      "displayNameEn": "Strawberry Daifuku",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "6b0405f054de474564b294e287b8f5b273363b916c0acc3147fb845834056fdd"
+    },
+    {
+      "name": "美食-红豆汤圆",
+      "displayName": "红豆汤圆",
+      "displayNameEn": "Tangyuan in Red Bean Soup",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "b9c7d4cd63ee8a1db2d2536420caf89e2e86a65683ea47b38c885ce36b948402"
+    },
+    {
+      "name": "美食-芝麻糊",
+      "displayName": "芝麻糊",
+      "displayNameEn": "Black Sesame Paste",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "b7b1565741dd7603eed180fc0f24e3785dc26d736da5bc4c514cd957275bbc0b"
+    },
+    {
+      "name": "美食-双皮奶",
+      "displayName": "双皮奶",
+      "displayNameEn": "Double-Skin Milk Pudding",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "e8ebc315c9b53e4c24458c972c48fbb09e7bf237b5b91b0ad70bf8f120729893"
+    },
+    {
+      "name": "美食-芒果糯米饭",
+      "displayName": "芒果糯米饭",
+      "displayNameEn": "Mango Sticky Rice",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "4191bbf527f5b306051a5e4c89fac6ae96130aa620a831bd8b5231bcb0d9a7ee"
+    },
+    {
+      "name": "美食-烤棉花糖",
+      "displayName": "烤棉花糖",
+      "displayNameEn": "Toasted Marshmallow",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "6118083bce229d56634e14c0f0842ccc546c7303c2ef7b39955c10afb780c1ea"
+    },
+    {
+      "name": "美食-美式咖啡",
+      "displayName": "美式咖啡",
+      "displayNameEn": "Americano",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "b49a689b39a5ebb77c372276a136b51cfc942716760be8d9222fd8033039d9e0"
+    },
+    {
+      "name": "美食-拿铁咖啡",
+      "displayName": "拿铁咖啡",
+      "displayNameEn": "Latte",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "f6400dcd310a096d7d33fff8a8ec790fbeb328624b8a321efaaf1a1d2ccc7ce0"
+    },
+    {
+      "name": "美食-卡布奇诺",
+      "displayName": "卡布奇诺",
+      "displayNameEn": "Cappuccino",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "329c60ef1b4693f8e735f74ec6208d9f0baa911fb2f33d01b43461439820879b"
+    },
+    {
+      "name": "美食-冰咖啡",
+      "displayName": "冰咖啡",
+      "displayNameEn": "Iced Coffee",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "9ae6a31075b48620718a21ec4f984fb2de3faede74b7fcf149a3dc1a1fc9dc87"
+    },
+    {
+      "name": "美食-抹茶拿铁",
+      "displayName": "抹茶拿铁",
+      "displayNameEn": "Matcha Latte",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "7594cb19d7bac374c4f1a5dd6269996bde41af945740bbd0d08eb859b9dda3a9"
+    },
+    {
+      "name": "美食-热巧克力",
+      "displayName": "热巧克力",
+      "displayNameEn": "Hot Chocolate",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "1495ec986dc33b32a02dc3473c3bad1c5ff4912bda51a47ae50b82a291c54b9f"
+    },
+    {
+      "name": "美食-柠檬水",
+      "displayName": "柠檬水",
+      "displayNameEn": "Lemon Water",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "16b07a64dac8c47948a15dcadae1f03f31182e9298435d1b53aa31700485af4b"
+    },
+    {
+      "name": "美食-酸梅汤",
+      "displayName": "酸梅汤",
+      "displayNameEn": "Sour Plum Drink",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "3a7175075a85e0fa17db533ceba34de441bb7ba11b519024abb6c275bdeff867"
+    },
+    {
+      "name": "美食-椰子水",
+      "displayName": "椰子水",
+      "displayNameEn": "Coconut Water",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "261e30a2364faad125607ec90e1e38b32a5ec3235779031eaef5ca5d69b0ab94"
+    },
+    {
+      "name": "美食-红枣姜茶",
+      "displayName": "红枣姜茶",
+      "displayNameEn": "Jujube Ginger Tea",
+      "category": "美食",
+      "categoryEn": "Food",
+      "sha256": "62da2a684f5f76e97c704c8d87a473e8fbc1993ed1ffad8011ad76962729d3c2"
+    },
+    {
+      "name": "做饭-清洗蘑菇",
+      "displayName": "清洗蘑菇",
+      "displayNameEn": "Washing Mushrooms",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "53a5f13d2f524ca63437ebe7f7e0f70e13732e5b8f399dcfce75d40819a6108d"
+    },
+    {
+      "name": "做饭-去虾线",
+      "displayName": "去虾线",
+      "displayNameEn": "Deveining Shrimp",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "6749d8878e2ea65f3fbb038b85da71037ea184f9df3929a203c5d9c311f599f7"
+    },
+    {
+      "name": "做饭-处理鱼鳞",
+      "displayName": "处理鱼鳞",
+      "displayNameEn": "Scaling a Fish",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "0c40e0fd01db7158d6d67c0734adcdf446f9690ffb5e9291a275548d9e684794"
+    },
+    {
+      "name": "做饭-土豆切丝",
+      "displayName": "土豆切丝",
+      "displayNameEn": "Julienning Potatoes",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "8580466e76ad5849c0d9009da10e1d013feb83c2cf96046b2c1d8a2630346424"
+    },
+    {
+      "name": "做饭-焯水蔬菜",
+      "displayName": "焯水蔬菜",
+      "displayNameEn": "Blanching Vegetables",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "9e9aa6905de3735c9077e158b12264762aff409c70844bf0a353468fcc2a1c4d"
+    },
+    {
+      "name": "做饭-搅拌面糊",
+      "displayName": "搅拌面糊",
+      "displayNameEn": "Mixing Batter",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "6a2e1199a6e3cb7dc32f589ba1f82f711ff5d715f47a68f30ca9ee284cd3369c"
+    },
+    {
+      "name": "做饭-打发奶油",
+      "displayName": "打发奶油",
+      "displayNameEn": "Whipping Cream",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "79f707e583c8968171097e06ae24d6f68fadb69b7cf00eca601e0cb5b5167c75"
+    },
+    {
+      "name": "做饭-刷烤肉酱",
+      "displayName": "刷烤肉酱",
+      "displayNameEn": "Brushing Barbecue Sauce",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "1a7082eb829210145b38b63607f0e5147d3f7ef032754991f0c86f54ce1bf7d9"
+    },
+    {
+      "name": "做饭-腌黄瓜",
+      "displayName": "腌黄瓜",
+      "displayNameEn": "Pickling Cucumbers",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "758b3e843dfdc9d8224b4ae10a833d7da049633fe1dee2d97e889c570102cbf4"
+    },
+    {
+      "name": "做饭-揉披萨面团",
+      "displayName": "揉披萨面团",
+      "displayNameEn": "Kneading Pizza Dough",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "a612745b074d778856c420e8d936fa2c60ebc91a1fb626d15cce78fe4277f134"
+    },
+    {
+      "name": "做饭-铺披萨配料",
+      "displayName": "铺披萨配料",
+      "displayNameEn": "Topping Pizza",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "a96f5709d6cc3ec33ec83ac2d5ddce6056c0cfabec0556ec1b936fab8bd9eb6e"
+    },
+    {
+      "name": "做饭-包馄饨",
+      "displayName": "包馄饨",
+      "displayNameEn": "Wrapping Wontons",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "9aac314e6dc649942c3d934281c39c19acd3cb062f956d6b93aa756349b3fdc1"
+    },
+    {
+      "name": "做饭-煎饺子",
+      "displayName": "煎饺子",
+      "displayNameEn": "Pan-Frying Dumplings",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "9b262565bf4761420f80bdf00890520e8b62148744b730013518fe73ffbc117b"
+    },
+    {
+      "name": "做饭-煮汤圆",
+      "displayName": "煮汤圆",
+      "displayNameEn": "Cooking Tangyuan",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "e67efcd379cfdf01b4c4635cc914680b1e0e770a2d7ada7284ca19b9e680f38e"
+    },
+    {
+      "name": "做饭-制作蒸蛋",
+      "displayName": "制作蒸蛋",
+      "displayNameEn": "Making Steamed Egg Custard",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "d99b1d23ddb42f1433262f761aaeec58d492d9c4ffe50bdad884da3e1016a2c3"
+    },
+    {
+      "name": "做饭-装便当",
+      "displayName": "装便当",
+      "displayNameEn": "Packing Bento",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "8a15de658db6eaad99ce798400fd571b812b5a36b4bd4167bff7f1c09a0ff388"
+    },
+    {
+      "name": "做饭-摆盘",
+      "displayName": "摆盘",
+      "displayNameEn": "Plating Food",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "06b968e14e29d4e75cd0130a01d917bf15f6903578238212579b10381206e472"
+    },
+    {
+      "name": "做饭-分装冷冻食材",
+      "displayName": "分装冷冻食材",
+      "displayNameEn": "Portioning Food for Freezing",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "7ff72ea1a8e7a14c3b1e2f96f27ebec7549d39a124267861085635928a475d48"
+    },
+    {
+      "name": "做饭-熬糖浆",
+      "displayName": "熬糖浆",
+      "displayNameEn": "Making Sugar Syrup",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "0fd95ac6c499599d9d06699f883af5735df434457d5a088c6a19627e8c4d83ff"
+    },
+    {
+      "name": "做饭-制作冰块",
+      "displayName": "制作冰块",
+      "displayNameEn": "Making Ice Cubes",
+      "category": "做饭",
+      "categoryEn": "Cooking",
+      "sha256": "2cab32f011fc193c864e36ab64c7ac55b821b1897ae06b8248f285a38e0b4b3a"
     }
   ]
 }
