@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "lastUpdated": "2026-10-19T10:54:47Z",
+  "lastUpdated": "2026-10-19T13:17:46Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -136,7 +136,7 @@
       "displayNameEn": "Kneading Dough",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "cfc679c054c8d8131e7417da7c1f7c55ff4e9a7a66391cdf495127e83c91b466"
+      "sha256": "d53815aca6de6ed7ac3faccd23017343b38ff402b00b4829cd8c7cf7a1112bc9"
     },
     {
       "name": "做饭-烘焙",
