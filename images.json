@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "lastUpdated": "2026-12-19T06:39:31Z",
+  "lastUpdated": "2026-12-19T11:33:38Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -8,7 +8,7 @@
       "displayNameEn": "Brushing Teeth",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "00a14eb627085aac6ad09edede55c798de237881390e3022957d8f6f076f1098"
+      "sha256": "fe0acce221a3382d880e685bf11afc482e42c538d85cd80c31775092232308a7"
     },
     {
       "name": "个护-剃须",
@@ -16,7 +16,7 @@
       "displayNameEn": "Shaving",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "5dc3a429f566c02da72344edf8ca33b576ea787cead9a06b2350d54b5eb5849b"
+      "sha256": "8c07696c8b4376d0c8e31796d41224d0f7bcc2588cfcdff5798f4a58c569a5b7"
     },
     {
       "name": "个护-剪指甲",
@@ -24,7 +24,7 @@
       "displayNameEn": "Trimming Nails",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "c1a6604a328302392d1fbdf7c38910c92a0887a838498b462598e40443e9ab2d"
+      "sha256": "572ec5f75ba17b140a2516e61dd6ef83bfae60f464527e02da4e34d65513bfa0"
     },
     {
       "name": "个护-化妆",
@@ -32,7 +32,7 @@
       "displayNameEn": "Putting on Makeup",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "043a0a8f1fd33f51b923735970de2b0fccbd7ba2f67d4a35bea6ec3e24b23338"
+      "sha256": "9e4b61a00f546ce0b4937069794f5e9fe1b0b41ba631862b34e3ea50de241228"
     },
     {
       "name": "个护-如厕",
@@ -40,7 +40,7 @@
       "displayNameEn": "Using the Toilet",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "8be2c0e1aa4df0c63392b815e5c2224af986895f6a36e15d2a23f27ca3447ed6"
+      "sha256": "7bbca0533fc1ed7d7a1886057896d02896860a7c16d7552a03198fbc9681ef88"
     },
     {
       "name": "个护-快速洗澡",
@@ -48,7 +48,7 @@
       "displayNameEn": "Quick Shower",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "9cdf6c90c0bfed38611fc47d6459cd39e094e16d4296bb4be23464d93fcd79ab"
+      "sha256": "3d709c534dcca3c5e58db06b263670cc6326d28702129d219f929b1b3c08d3a4"
     },
     {
       "name": "个护-收拾衣服",
@@ -64,7 +64,7 @@
       "displayNameEn": "Washing Hair",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "6e0caf3e961bea0526c5a61883b6bee9c04804eb0470fa06e04da7f08d44fdbe"
+      "sha256": "0ef49c9273fe11b2549fc9edc49b9d74aa4f57a7bbdc2511cba5c8058a26b576"
     },
     {
       "name": "个护-洗澡",
@@ -80,7 +80,7 @@
       "displayNameEn": "Face Washing & Skincare",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "9b2bd47d68de683ce149b3c24771d25eb89eb3cf1f40cfad791445709779d2c2"
+      "sha256": "f5ca64108198b64eaea0e2da4d761a8fdb6b1fb91fca0be277adee4097d09a68"
     },
     {
       "name": "个护-面膜",
@@ -96,7 +96,7 @@
       "displayNameEn": "Baking a Cake",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "3995b567ff45e76daa1b2053d9d4285ad888e9ff2ed868ee7756101ebd93f030"
+      "sha256": "af0e0c0982c74c5f31bc70f43863b0c0ddd8696c8410a2c6ae589e8ea357266e"
     },
     {
       "name": "做饭-做饭杂菜",
@@ -104,7 +104,7 @@
       "displayNameEn": "Cooking Mixed Vegetables",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "3e24e308390e954dc2ef057933408e9001754612fcf936dc23b9027bf3a17991"
+      "sha256": "4f4379f529327c2720cf2afaf656c71dd0948905ae82606cdb35f5db0722e169"
     },
     {
       "name": "做饭-做饼干",
@@ -112,7 +112,7 @@
       "displayNameEn": "Making Cookies",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "abb761e7a4593afda9003d8b3c552e5351acb75fa74c73bbbe2cc4e75e9ba4a3"
+      "sha256": "890e9521d041bd3467bf34312d9acebe211485f7f05508af97bdd14ebcdb7ecc"
     },
     {
       "name": "做饭-切菜",
@@ -120,7 +120,7 @@
       "displayNameEn": "Chopping Vegetables",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "b9db5d384f354db30166dab8a529ebe05d5c2f1ef0756dddbfe6abbcb8cfb33c"
+      "sha256": "a670583fce531f7e733383b7a2f91c93918aee751f197b6a8f84025728a54d08"
     },
     {
       "name": "做饭-学习菜谱",
@@ -128,7 +128,7 @@
       "displayNameEn": "Learning Recipes",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "7a64fbc7ab11ac3fcc2726370263dc0dc6e957b9681d88874f338e05084498b3"
+      "sha256": "8e91ecb526f3c1359443210ff357b2510a4ce20246898c796b5aa8f2564a026b"
     },
     {
       "name": "做饭-揉面",
@@ -136,7 +136,7 @@
       "displayNameEn": "Kneading Dough",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "d53815aca6de6ed7ac3faccd23017343b38ff402b00b4829cd8c7cf7a1112bc9"
+      "sha256": "e3c0efda4c581afaeee2cbc106c8710b909b481614ef55f97b1c6b6cf8942ef3"
     },
     {
       "name": "做饭-烘焙",
@@ -144,7 +144,7 @@
       "displayNameEn": "Baking",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "2cc11258813549c4d33e3ff4360edaac3b2a7e5bc6fdd82e23fb2baee8fe90ac"
+      "sha256": "4a2761f0ec1f7eb3d448477ff923860a7fcd6f91560ee96553782fbbed050da1"
     },
     {
       "name": "做饭-烤&炒",
@@ -152,7 +152,7 @@
       "displayNameEn": "Roasting & Stir-frying",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "978fe1bc18f765ed5cbe3ddee76e3445a6c92e2904af9fd6c7c9b654d7c5e981"
+      "sha256": "41e10b7f41b867c7aaa589f9c2e4792740d4f6e90a7746cc0beac3ad16bfdc95"
     },
     {
       "name": "做饭-烧糊了",
@@ -160,7 +160,7 @@
       "displayNameEn": "Burned the Food",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "8365e44db51b82807a240c7bdfe33bd23b8646798ec059d839daf37aa27751f9"
+      "sha256": "38ad84b46b5078e824db82f6e5a14c50381de1f5a8b96eeb0a1f00b5127d8053"
     },
     {
       "name": "做饭-煲汤",
@@ -168,7 +168,7 @@
       "displayNameEn": "Making Soup",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "044bd689b5dd3a7c2ce375fea10736e516a2444e778c26b7da69e8006915e15b"
+      "sha256": "cb76d5d8709ce4c0d2db374e16cb26c05dcfb9100a2c6f2dbc5ed7bce164ad36"
     },
     {
       "name": "健康-体检",
@@ -176,7 +176,7 @@
       "displayNameEn": "Health Checkup",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "407fbc6ba08f2ff89873d4ded3362c6b2ece470339c3f6daac099702e2770f6c"
+      "sha256": "b059bfa3ce134954b9cc4d5d15fc8891519813b0d8327521bf9c02c9cd53b5a8"
     },
     {
       "name": "健康-发烧休息",
@@ -184,7 +184,7 @@
       "displayNameEn": "Resting with a Fever",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "ef6ed760155258c7d51378e2eac66353bbfdde5aeb11e61cd70761f1de78e26a"
+      "sha256": "eb6522138de3cdfa56c0e3abb3aa14ebfc88c0466087ddb60630d919d195980a"
     },
     {
       "name": "健康-受伤休养",
@@ -192,7 +192,7 @@
       "displayNameEn": "Injury Recovery",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "38dec864c62eb5da66bfb652062c3dd2a86f388855ec900eac9ee03607dda79d"
+      "sha256": "13ec3cfa86000a8640479b9549780adeeaa9d7cc0bc392adfb91133ebe3b0e84"
     },
     {
       "name": "健康-吃药",
@@ -200,7 +200,7 @@
       "displayNameEn": "Taking Medicine",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "750a1db0ac73d92e05173b0a6653ddf29e7301757acae7ec81204e024a0c57ea"
+      "sha256": "9dd338f566f737ea288d5d976bafbe8057062bca79cb2f3517811c8167459102"
     },
     {
       "name": "健康-康复训练",
@@ -208,7 +208,7 @@
       "displayNameEn": "Rehabilitation Exercise",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "034efa6010b08a669fb12dddd6fe22108f439f6a0b58edec9a1d4d489c976958"
+      "sha256": "3b86b5b53aa751aa9da8f26b5734e44173daf3e360e9f8411e588e4514550671"
     },
     {
       "name": "健康-晕车",
@@ -216,7 +216,7 @@
       "displayNameEn": "Motion Sickness",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "d44d23564adf2e27a915b4746545424ade54799dce28fa1a9feb30f5ddaeaa56"
+      "sha256": "f2d8b71ab4e43353931649bb6e2b3e6c4942da0210bdd13314ac67d42d583677"
     },
     {
       "name": "健康-看牙医",
@@ -232,7 +232,7 @@
       "displayNameEn": "Allergies",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "fbf2302bfc016c15dfc62a283570411fd26e9eed3765347a77dd30c1d2b3d9c6"
+      "sha256": "26f01e5b58a9770c3e6cf8d1de0500830f12c259badc9a0f618d89b9a0be9671"
     },
     {
       "name": "北京-天安门",
@@ -240,7 +240,7 @@
       "displayNameEn": "Tiananmen",
       "category": "北京",
       "categoryEn": "Beijing",
-      "sha256": "35522d0222ba792190c5a9dfe2482134b8e33aab0fa8117bad61788bf39b93c6"
+      "sha256": "045a8fb2df68ba9336a4628cb0bcf29548547100494b8501ec3873fd540c125d"
     },
     {
       "name": "北京-天坛",
@@ -248,7 +248,7 @@
       "displayNameEn": "Temple of Heaven",
       "category": "北京",
       "categoryEn": "Beijing",
-      "sha256": "7580a72a350704e9d39fb657cc3515998bb7b68293f20ee49ccb8d080a819240"
+      "sha256": "2f03c00370486f68da1589860bea2d1f710ef22d8e17f561763449c2265e9355"
     },
     {
       "name": "北京-长城",
@@ -256,7 +256,7 @@
       "displayNameEn": "Great Wall",
       "category": "北京",
       "categoryEn": "Beijing",
-      "sha256": "12e8ec262fd14dcdbdf9d499bdc6c494a6d1f6d6a6ac03021ab8400b6a38ffd4"
+      "sha256": "f611b4bce154978873fd0b1be2e9ec12a125887d7808df51b391dc651ac88791"
     },
     {
       "name": "吃饭-果汁",
@@ -264,7 +264,7 @@
       "displayNameEn": "Juice",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "17ba8e4f03e97d1020ee52072dd888927ebf894cfd459b2644c279989d09c6ba"
+      "sha256": "6be3689b6b2cf2bf661064608983f3ae9fc18c932978b97ad772848cf4ab291a"
     },
     {
       "name": "吃饭-烧烤",
@@ -280,7 +280,7 @@
       "displayNameEn": "Picnic",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "2fc7fde8092f4c659d35a2db7e2512d5a9f9e6f8364ba08a1992bb20269e589e"
+      "sha256": "d03bd76f60508bb63e1b729c2a87fc7502cd2a13e126c9b438eb78a5cc1c33b7"
     },
     {
       "name": "吃饭-面条",
@@ -288,7 +288,7 @@
       "displayNameEn": "Noodles",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "1677c55113cde19fd6782e8daef9291fc7c5b1f45884312790237089c42d4117"
+      "sha256": "24e82e0100a54fd4894674879bc1175cef14cbb5342174d714d7bf429cdcc31b"
     },
     {
       "name": "吃饭-披萨",
@@ -296,7 +296,7 @@
       "displayNameEn": "Pizza",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "1dd0bfe3a801ac8bbc7eaae8e5865a77c2fc1489f3da33f1b5f737c57e1e74cf"
+      "sha256": "d3225dcff0fbbc1189a8ba9b3c646dec0b52b1a36950e326afdd02ea48b53a13"
     },
     {
       "name": "吃饭-快餐",
@@ -304,7 +304,7 @@
       "displayNameEn": "Fast Food",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "a2f1fd5e0475df81321b7055cea602adee0d304d7a8f7a007f76ff2fd1c85aad"
+      "sha256": "fdcbf4d4aa33eac493e09bbf155738a577adb5ed1607d9e8453e3f0179d8be6e"
     },
     {
       "name": "学习-上学1",
@@ -312,7 +312,7 @@
       "displayNameEn": "Going to School 1",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "0a5f9ae2b10594642a818bdce91aefc712485fc9b46280c2956352b7c17b9d71"
+      "sha256": "f08ee78efca8628501412e6f1d6e6ff5b4ac6def4acf592f474797ef49d17484"
     },
     {
       "name": "学习-上课",
@@ -320,7 +320,7 @@
       "displayNameEn": "In Class",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "89a6ab8dfd334eb26179ff88cdd7e033cbadffc136fcb9c2aae5c6d652f378e9"
+      "sha256": "7d629bb56462b27e083bbac6cc929cd2e2d0b5e6136936d57e8a637f6e741e8a"
     },
     {
       "name": "学习-伤心学习",
@@ -336,7 +336,7 @@
       "displayNameEn": "Doing an Experiment",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "501506fd1c2f3031821f77b250bf6fb549d788d14bc21f5aec999637c01e8e51"
+      "sha256": "03cba67217fa51934e21cc250569ec4d98c7f5fc8e3a51b0ebfd6152e41fd531"
     },
     {
       "name": "学习-做笔记",
@@ -344,7 +344,7 @@
       "displayNameEn": "Taking Notes",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "13f61d3293bfd5c5841fa7e96a80646f8dc91df8cc88c117e4ab9a15c220949b"
+      "sha256": "201920982b417b04aec17e9c255f5066a93421734f4f573f8a800d00f1cfd8a4"
     },
     {
       "name": "学习-去上学",
@@ -352,7 +352,7 @@
       "displayNameEn": "Going to School",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "07d444b7c4dba064d28454b9f95eeb671bb23a43dcd092ec6a3482110e5abc8a"
+      "sha256": "5c05cedab68a56d084caf0cfb249782db7c22a6c5d42d3c4360d49d7179883d5"
     },
     {
       "name": "学习-复习",
@@ -360,7 +360,7 @@
       "displayNameEn": "Reviewing",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "d16828394cffe1759ccf23e86594dd3a6ffdb80f4eeb9f9cc71df5db80749f53"
+      "sha256": "229af98ce8ac74d6ae4458f7250dc5b1bea17d69437545d8942a7197b4c11817"
     },
     {
       "name": "学习-外语",
@@ -368,7 +368,7 @@
       "displayNameEn": "Foreign Language",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "52e38aeea5587d853aee60778e4914bb31f7257c41035082f24f2243b8d19075"
+      "sha256": "5edd5852859d3e444271eda333b9eee27664a8f960663b61f7da386340237498"
     },
     {
       "name": "学习-学习走神",
@@ -384,7 +384,7 @@
       "displayNameEn": "Happy Doing Homework",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "dde286fa270980fdf5f055b1eb281d251f88b184e005deccd71f6e87c6ee005a"
+      "sha256": "5db98bac1fc85962ff7d0684ec828ba63ed9e5dd1494260ae3cd552cf4c5c52f"
     },
     {
       "name": "学习-忘交作业",
@@ -392,7 +392,7 @@
       "displayNameEn": "Forgot to Submit Homework",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "b41a7c173fce74dca20dfd6316df206be958ba59335f0f5f6149b12ab8dfd06d"
+      "sha256": "488c698f3fbe9959a627f286056fb1c08eaacf6729fe74d792285411fb716ab6"
     },
     {
       "name": "学习-查资料",
@@ -400,7 +400,7 @@
       "displayNameEn": "Researching",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "f12ae05b990a781a94e82f4dc54f0a6189a6c715510c78d904ac6baf64a40590"
+      "sha256": "96605328edc3098454bba1aad913cf59d45a9595c9861e166ef4418ebc039caa"
     },
     {
       "name": "学习-熬夜学习",
@@ -408,7 +408,7 @@
       "displayNameEn": "Late Night Studying",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "f4867fb5599fff004bdc3ffe87f06e249558d24e8f670e80cd6ee231de5c966c"
+      "sha256": "074dc8af98ca35a3df33052b04d8faa7fc2fdb9039d80d111b0903342e0b688b"
     },
     {
       "name": "学习-电脑学习",
@@ -448,7 +448,7 @@
       "displayNameEn": "Taking an Exam",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "449bbf0c737e62cf6ec13a65e27b5bbae92afeaec13a775cad9d8ddfcee09ba4"
+      "sha256": "8d9b96d266322c18bacd313e2cc075f30e0c2046ef3c6f85e24eb9abb8f5fdaf"
     },
     {
       "name": "学习-考试没准备",
@@ -456,7 +456,7 @@
       "displayNameEn": "Unprepared for an Exam",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "90df3ca390e065aa75478bc1b76145855c40d6eaebed89cc90d2dab414a356ee"
+      "sha256": "c5b803a4ff0a193d43c098169f0e7e9efc2f0f78705de10669f4837e0b47c1ab"
     },
     {
       "name": "学习-背单词",
@@ -464,7 +464,7 @@
       "displayNameEn": "Studying Vocabulary",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "683428a82dec0c003298e1c0fe757bd1dda4f50e22d3ba8b98d51160577989d4"
+      "sha256": "037ed00c3e28ebfb0305cdd2c45777dfb58252a08425d731f5daf1c26268fcdc"
     },
     {
       "name": "学习-读书",
@@ -472,7 +472,7 @@
       "displayNameEn": "Reading",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "72666602b3bacf9b395d40265be89db3bd21d9178d3b73d34a7f64f3d915cd50"
+      "sha256": "e93ebe001942091f291f94a07b67d058649a0529c5dcbfec3372bb7ac4407349"
     },
     {
       "name": "工作-会议",
@@ -480,7 +480,7 @@
       "displayNameEn": "Meeting",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "142ccb9d261824e5fa700e7a80548fccc02ea925f8e259025827de45fcb5ffa3"
+      "sha256": "529da53eb2cda5b148699dff66805c09cd6117267ad0b540e1e06f2c01e503fa"
     },
     {
       "name": "工作-伤心工作",
@@ -496,7 +496,7 @@
       "displayNameEn": "Repairing",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "b1e884538d33b7cc5066d88c87384b4e74159ee6211c59d4733d7e745f6940a4"
+      "sha256": "117e47984acfa6f392b3d5706c1ef430c596a5f1b50c24f188a17d22392a7323"
     },
     {
       "name": "工作-写作",
@@ -504,7 +504,7 @@
       "displayNameEn": "Writing",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "4f23bcc3a81534fc59447d291469955b3e5d4453e36ab23b60e479c4b88f7836"
+      "sha256": "56e0c316e02649524908c87de0be9a41997a2584a26105f37b73d41277b5954d"
     },
     {
       "name": "工作-出差候机",
@@ -512,7 +512,7 @@
       "displayNameEn": "Waiting for a Business Flight",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "edf863df3e75ab5d8da0c3e7e6ea6018cbfeadf88fa90600b8e113c14fb7b187"
+      "sha256": "14e9882519035065ebd069e4fb1c3952854b108ffe6c9ab99bea8b254596bf48"
     },
     {
       "name": "工作-厨师",
@@ -520,7 +520,7 @@
       "displayNameEn": "Chef",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "0f431a80193eea169e31e8f3839c541a588c8cbb58009449c9acc9b7653baccd"
+      "sha256": "b9bd769762b4abce85b3e4eb91466ada36c9e9a12747defe7bdf9ed2185cce57"
     },
     {
       "name": "工作-多任务",
@@ -528,7 +528,7 @@
       "displayNameEn": "Multitasking",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "7f3fc78450679d8d6fcdba0ca2eacd4f1c4a3c00a58638693a5890e72c72a978"
+      "sha256": "425b6f910add7aa5f3a2e9673602c527cd88493016f75105fa85242f8582a3f3"
     },
     {
       "name": "工作-家庭主妇",
@@ -544,7 +544,7 @@
       "displayNameEn": "Working from Home",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "4652ceee74776ed675e9291ed1e09335d0ef930850334697db546093eb5eafd1"
+      "sha256": "4269056ea95073611d50dd3713cbcf603c1ed25245887080b4a398e8fbf77b60"
     },
     {
       "name": "工作-开心工作",
@@ -568,7 +568,7 @@
       "displayNameEn": "Creative Block",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "e8c5f3d1243a233671ddf6cb9d3ee0041a3f31193b6575d7147aba22faadda00"
+      "sha256": "392b9696313e4255e58208f57563222de6ce34618a75197a77c82159a5bfb88f"
     },
     {
       "name": "工作-电脑",
@@ -576,7 +576,7 @@
       "displayNameEn": "Computer Work",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "619bfb0bc69da18bf86bbc5b0d006008f957848a54ed38de72e6bbc249554591"
+      "sha256": "fd97c024b28485ea145f4fe3e7af2d857c2ae91e600afb0ef397fb973781ff98"
     },
     {
       "name": "工作-电话沟通",
@@ -584,7 +584,7 @@
       "displayNameEn": "Work Phone Call",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "6da54cfadea1c4ae328c4e05f67c30f983bd52818c15b9ff900a7e55aafa3b86"
+      "sha256": "bc1453cabb713fdf7383957f54a97a816846456c4ed970736ce4cea6defa4641"
     },
     {
       "name": "工作-等待反馈",
@@ -592,7 +592,7 @@
       "displayNameEn": "Waiting for Feedback",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "ec141875b1162f275d8313370fc4d8f7100d9c873e8f2f94ad17100e9c2ba64a"
+      "sha256": "d84cfa874000362346cfdf18d3157a10033039b527fd557dc4b2362746f2bfc2"
     },
     {
       "name": "工作-被打断",
@@ -600,7 +600,7 @@
       "displayNameEn": "Interrupted at Work",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "068ec2dda1c22536aeea4db2a4970bf45c9baba732f61cfb14eac4557969f729"
+      "sha256": "aa835690ca81c8d4c0968190d0426b51e627f9192816b6941bfe1cc159f43ee2"
     },
     {
       "name": "工作-视频会议",
@@ -624,7 +624,7 @@
       "displayNameEn": "Racing a Deadline",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "29de9ca2f3856d64aada34f624ef201d3b7dde890340ca12fc0aaa58a20b9a77"
+      "sha256": "1db66f1d8ad722f9fb9dc63e50142ca3fd0faaa52d4ebb58f93225534bc97ec6"
     },
     {
       "name": "工作-返工",
@@ -632,7 +632,7 @@
       "displayNameEn": "Reworking",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "928bc8361dcddbbe210b5739e0b9c22efcfe4cabcd1497c8c232bca77afddcc1"
+      "sha256": "06f5b40a28f7190d3d7c73fb4661a488cfa86820f86266d65f49c57fe78a257b"
     },
     {
       "name": "工作-迟到",
@@ -640,7 +640,7 @@
       "displayNameEn": "Late for Work",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "ee3eb00a3bb59eac9f0174e311048c7a5d3bcbc785aeeea823dfdec203886e13"
+      "sha256": "21980d27485298c2c52eac2479bda986eaf886a98e5b84d13add2ef10d349673"
     },
     {
       "name": "工作-送外卖",
@@ -648,7 +648,7 @@
       "displayNameEn": "Food Delivery",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "9c1068c6eaf04ebc36210303cba1d7149d73e7418734b900fcbe16c18e5969e2"
+      "sha256": "430bb395e6f7a27d2fc829ea665fd26458a1494c775c6e830906266b7d6d82ad"
     },
     {
       "name": "恋爱-下午茶",
@@ -672,7 +672,7 @@
       "displayNameEn": "Dining Together",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "dcf5b9a7fd58b685b02c9572a4ae5f59fe13895fe04992d916728b34400ee857"
+      "sha256": "4d2a66b150d065cd4f708b858314a4039423f9cb847a2aa57439407b320cefc2"
     },
     {
       "name": "恋爱-居家吃饭",
@@ -680,7 +680,7 @@
       "displayNameEn": "Eating at Home Together",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "7e3ded7e8f6684b5242f7f01f90a4b422bfb0b63af4ec15dfe2cb76d3c1625ad"
+      "sha256": "3e3418988e9cea940982dbd6f1fa07af3c9eee6bede845e0d2add256c8c65b7d"
     },
     {
       "name": "恋爱-水族馆",
@@ -688,7 +688,7 @@
       "displayNameEn": "Aquarium Date",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "b6eeb5e25aadee756f635ba569aaddbc76d939f7551f3d0918564e5cbc7983d8"
+      "sha256": "a4a006927d0c719a466067ec39a184e7fef888bd0a6a09b2fedee9c8570d74d9"
     },
     {
       "name": "恋爱-睡觉",
@@ -696,7 +696,7 @@
       "displayNameEn": "Sleeping Together",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "1a2cf76c951e191e54a1eea54b69008ddb505e75b3c5f3ed15dd8366da8d98cb"
+      "sha256": "55ebd6db11f1de919b73c1513554374975dcf45c10ec8621b5d7c878512458f6"
     },
     {
       "name": "恋爱-礼物",
@@ -704,7 +704,7 @@
       "displayNameEn": "Giving Gifts",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "cc3bfc4718fd42b18a8ab5e8b592741e32b2b6d71b4029c3895b82ed9a721c56"
+      "sha256": "ee3f49a8d7646823f31cf19781eae7d93c76512f8ce3d5519d42adebfb5d8828"
     },
     {
       "name": "恋爱-逛街",
@@ -712,7 +712,7 @@
       "displayNameEn": "Shopping Date",
       "category": "恋爱",
       "categoryEn": "Romance",
-      "sha256": "b68ec32f48837a15cc6c2d6f3a4d37d1068fed8a345a6a03d48eb3b23676c696"
+      "sha256": "5d888cbd7d4f2caeb9ce1bda78f1e8e2ea5b7a1dee10bfd7ca4b6bcf7ad8c598"
     },
     {
       "name": "情绪-失望",
@@ -720,7 +720,7 @@
       "displayNameEn": "Disappointed",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "04c705ee8487afb434f1c877341f557a912a6501e2815af0f7587e0696f778e2"
+      "sha256": "abc87c24d91fe9bf57e288c3bc192550d793e8e59c83d9df87c3994372633dd5"
     },
     {
       "name": "情绪-委屈",
@@ -728,7 +728,7 @@
       "displayNameEn": "Feeling Hurt",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "5f48011d302ac659d7ca1804b35fcb1df2b4e5f55f6f090fa871cedac7f61c00"
+      "sha256": "a77e428a039e8ad93b9f5d9142d626832d7826909bba1ca1b3101083d7457ca2"
     },
     {
       "name": "情绪-愤怒冷静",
@@ -744,7 +744,7 @@
       "displayNameEn": "Anxious",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "1c16accfd0e68af5e54e5d5ff7d5505d2629acc8df6142b3b8496409cc46b3d2"
+      "sha256": "276da76628206bc2de48c1463fbfe4c4a5f703c75965025696539b94e555c3d1"
     },
     {
       "name": "情绪-犹豫纠结",
@@ -752,7 +752,7 @@
       "displayNameEn": "Indecisive",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "67e692a3b2396ff35f2a4531610b9b86c0035c12f0b69ca538d700dc3e0fdd5f"
+      "sha256": "b014a1db1076a77f42b106d45b188debdd82380039a5d4d2e89674ff0790b3cc"
     },
     {
       "name": "情绪-独自庆祝",
@@ -760,7 +760,7 @@
       "displayNameEn": "Celebrating a Personal Win",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "354499825737b06485bad968c61a7f7069fb3e4c27987531181d35fb715d447d"
+      "sha256": "043a9205a24c866581c8df7380b8319af640eb6c30b538bbf70cce3529beca24"
     },
     {
       "name": "情绪-释然",
@@ -768,7 +768,7 @@
       "displayNameEn": "Relieved",
       "category": "情绪",
       "categoryEn": "Emotions",
-      "sha256": "896c1e413c9513eea4074a685a8415b1572c7f4e5dd13db733f9638013288175"
+      "sha256": "a28c943e5c7835565fc97b93bbe07302e889c3fbaf5ae9808a41ad26f06ef3a2"
     },
     {
       "name": "拍照-可爱",
@@ -776,7 +776,7 @@
       "displayNameEn": "Cute Photo",
       "category": "拍照",
       "categoryEn": "Photography",
-      "sha256": "d636ccc3ae7154b5b07ca99de8823e4950eb56167f8c076ebe4dcbddf6411db8"
+      "sha256": "e161a4ab672a67c3d7ad56b54290e23a29571d5a45a58f5efd6c7b1546003348"
     },
     {
       "name": "景点-冰川",
@@ -784,7 +784,7 @@
       "displayNameEn": "Glacier",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "7bc60eef898c1b2e091181b7e9f03a004b1e461345404c511946e9a6a4d87510"
+      "sha256": "c324d7d100a559adcef5ae9f22c20ca91d2e753a7ebd4cefe70a612cf4ac160e"
     },
     {
       "name": "景点-凯旋门",
@@ -792,7 +792,7 @@
       "displayNameEn": "Arc de Triomphe",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "fe51f770e7c2d014f10c792ec76f14fd71a6fd7b842753656bd7fe78926c7998"
+      "sha256": "05a22998fc43fc9c3ed82941354aeb66d7cf0bc3fa7b9226fec0e05bad7b2323"
     },
     {
       "name": "景点-博物馆",
@@ -800,7 +800,7 @@
       "displayNameEn": "Museum",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "fbdfd852287ca7f4734548d4a90d50b80925fbf9a427a5ce1d580d143fa2b697"
+      "sha256": "2cec0e1cce3e10404d101f454e7d263ca345a22c431f936cdf880695d1af7c68"
     },
     {
       "name": "景点-古罗马斗兽场",
@@ -808,7 +808,7 @@
       "displayNameEn": "Roman Colosseum",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "acc847e8620dc0428cccabcc640ee62eb069047c94de38aeea351118e79748c2"
+      "sha256": "23894c402e3eb4a506bc14447848b1d4ea538fb9c31b4b82c49bea5787d4801f"
     },
     {
       "name": "景点-古镇",
@@ -816,7 +816,7 @@
       "displayNameEn": "Ancient Town",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "48ada9c54a7bd0422435bc5689faf6fc4ff753585c2e4e32ee4211537a2751e4"
+      "sha256": "7e8ce5e5cc9b4dfbb634da6c9e1be923002fd5325c2af3013bc0f66df2c09bdc"
     },
     {
       "name": "景点-吴哥窟",
@@ -824,7 +824,7 @@
       "displayNameEn": "Angkor Wat",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "ea37755be778b9affd45ab484014f6de8b4c55674d49f1bfea2f7262c0ae3447"
+      "sha256": "fe31fd144cfd4c01a0d8f4984a77b2c6524b32897bae8b2d6977c9d8a75dd5cc"
     },
     {
       "name": "景点-埃菲尔铁塔",
@@ -832,7 +832,7 @@
       "displayNameEn": "Eiffel Tower",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "f05949451c6e612a3ee18afe960469fc3c8f9e991f9767e25da55577a4049355"
+      "sha256": "ae41e353567a41f4f33b6b99cfe733978b3376d1b00a5a2f64a516b0a373e356"
     },
     {
       "name": "景点-城堡",
@@ -840,7 +840,7 @@
       "displayNameEn": "Castle",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "b47dffa1ba6bf818c2818bf13009a43e639f5944cefc3fc30c4ef6428c8dc888"
+      "sha256": "e015e1dfaeab317241844c29b8561906a34292e3d03a081980cd0f3c9a9f1443"
     },
     {
       "name": "景点-大教堂",
@@ -848,7 +848,7 @@
       "displayNameEn": "Cathedral",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "cdc2b9c36a85a2caf00f2458fa6b151d8052cc51bd3499aef1b5b4c4da23e33d"
+      "sha256": "07d9a2b92f3419d71346bb1486a6b27b439c89554379778a01bae541525ec260"
     },
     {
       "name": "景点-峡谷",
@@ -856,7 +856,7 @@
       "displayNameEn": "Canyon",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "b4e6f04b3e7f67c6a18c31eccbd855ed5aa9db542ff36fec25040ad8b1b2196f"
+      "sha256": "1d159355e69ff46fc198509ace38dc74987090700263abb64191b012576d2bdd"
     },
     {
       "name": "景点-悉尼歌剧院",
@@ -864,7 +864,7 @@
       "displayNameEn": "Sydney Opera House",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "aef5b10f8ca8df58b2fc15f3cb5f66be614c834f12eb5db7684ee7d9b7e3aae0"
+      "sha256": "6a260e7d45a628fdb6056b626aa1b417495f71a0b5937cf39c6f90143754d7ca"
     },
     {
       "name": "景点-摩天轮",
@@ -872,7 +872,7 @@
       "displayNameEn": "Ferris Wheel",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "751ba8021162a4c4baeb8befac678860e74fa8bb953d7e02604c6d33f650ff41"
+      "sha256": "e9585fa1864ea86f88b54800fcdc23b412f04e2c00a89b349fded3bc3c1f6a77"
     },
     {
       "name": "景点-极光",
@@ -880,7 +880,7 @@
       "displayNameEn": "Aurora",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "88f8b34a451c2ee81e3d99c18196ca875f4416dbeb19018ba8fb72e52fb8aecc"
+      "sha256": "9499db161e9f74b18601d2942bdf3e78b7b84e196037afbd6f85a723fc5f1ef7"
     },
     {
       "name": "景点-樱花神社",
@@ -888,7 +888,7 @@
       "displayNameEn": "Cherry Blossom Shrine",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "5de67923d9046d90fe3535cd24a0fd2bf133d9f7f512fa0c2d9e7648dab40e0b"
+      "sha256": "f86f52325f7c91a41673708a9f2cd8818d12680e3afc59054c26541cf44bef44"
     },
     {
       "name": "景点-沙漠金字塔",
@@ -896,7 +896,7 @@
       "displayNameEn": "Desert Pyramids",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "b4cecece22b1475fe0322ef5742a866330d98541981401b07b6f7111e1d6b203"
+      "sha256": "42fcdb37b669494ba97147d04d5309636a8adc8b79c5e209c1e7de8e2da8a037"
     },
     {
       "name": "景点-泰姬陵",
@@ -904,7 +904,7 @@
       "displayNameEn": "Taj Mahal",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "a2f9c274b87c7a36b2679ee2ca69a0ff017c87e744878fb36127ed4617a792ab"
+      "sha256": "2d60c8eab15892b96dde4d2d860dd1f729fb388f490382de04e0decbe0177e7d"
     },
     {
       "name": "景点-海岛沙滩",
@@ -912,7 +912,7 @@
       "displayNameEn": "Island Beach",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "bfb0bdd6e5793464881f7398dfdb64a5ce1b8876d58cec260ec332368b681315"
+      "sha256": "b815ea85de52a3185849fee6a36c6e9811446506cbe719707e6342afa25443f7"
     },
     {
       "name": "景点-海边灯塔",
@@ -920,7 +920,7 @@
       "displayNameEn": "Coastal Lighthouse",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "d0abadd8c9251174d8b053e742003e2e97a1b62fa88adee05be933f312bead21"
+      "sha256": "d9b59e1e3aa5373231d89637e774faed4ae225b5150912696e936a5ab18dc82f"
     },
     {
       "name": "景点-湖泊",
@@ -936,7 +936,7 @@
       "displayNameEn": "Waterfall",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "71be63b3942fa30c282ee4f627d7adb6ebd96511c816a6e0abec46d0ca2c78e7"
+      "sha256": "0be9f50b85e4906fabeb8ec367661397043afae7fea93edd65d4a00df25e3303"
     },
     {
       "name": "景点-火山",
@@ -944,7 +944,7 @@
       "displayNameEn": "Volcano",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "025b703da38b176e37c7383d0c022a67673dbb091a984183d30a88c75f0d3009"
+      "sha256": "4eb114383481cc1b66e07d89542a4bc220ac23181647b3e58864efb1dc56e369"
     },
     {
       "name": "景点-热气球",
@@ -952,7 +952,7 @@
       "displayNameEn": "Hot Air Balloon",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "0f42b9e583ee96a24653ce1b2e24331141777aea34cc5bd80bb1a1bf287e0f29"
+      "sha256": "2c9a08501c26b1b6c24403b375f83920d923180d54c2e69dc878e00d30b7a465"
     },
     {
       "name": "景点-竹林",
@@ -960,7 +960,7 @@
       "displayNameEn": "Bamboo Forest",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "e45e6bee9dd7c950a6d13e3ce41a7d0fde18364dbf270678173821b4317943c8"
+      "sha256": "db9f69647834b960e82d253ff6e36a45b72387e682f8877c2838d878d11418b8"
     },
     {
       "name": "景点-金门大桥",
@@ -968,7 +968,7 @@
       "displayNameEn": "Golden Gate Bridge",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "58d9d1beaec1ac0c0dd37a0af8afb9c7875235fc1f694147993d5a439285c31f"
+      "sha256": "a6c4875d16bedb9912c77037e12f12babc7203fba885dc20af8eeabb7b53441f"
     },
     {
       "name": "景点-雪山",
@@ -976,7 +976,7 @@
       "displayNameEn": "Snow Mountain",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "fba3603b9d87c78d34115a0bc97102d89cba9649f29ba11767055b1908a89ac9"
+      "sha256": "88aa81644d3ed48f661c51685284a4d06b96022ca0fc9866c920df6656bad81b"
     },
     {
       "name": "景点-风车村",
@@ -984,7 +984,7 @@
       "displayNameEn": "Windmill Village",
       "category": "景点",
       "categoryEn": "Attractions",
-      "sha256": "963a95ceb12d279192b917f6901bf9cb3f4e3f8e82d6e87b1a80fc748c799abe"
+      "sha256": "91c11b110d9d1654eb392ccc0f2a8d1bcd203c5f824dc03d5de2d1ecf087807f"
     },
     {
       "name": "生活-下雨出门",
@@ -992,7 +992,7 @@
       "displayNameEn": "Going Out in the Rain",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "bf07852311a37625f50d7449abcc45668db27176c87ed9bec5d5d9a9f53a6308"
+      "sha256": "8505a4ebd7a7d8a9facf7d42d97966df36f50563e218b6766f1ffd1170ba7e5e"
     },
     {
       "name": "生活-停电",
@@ -1008,7 +1008,7 @@
       "displayNameEn": "Empty Fridge",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "cea28f7d59168f315fb3dd9a5ebb4490cdd0870fd2cd010efdcc9ad603753a64"
+      "sha256": "69fc159b34be834f60b318943f32a0a08b19b277e71f94066be2a952b3fdfb75"
     },
     {
       "name": "生活-出去玩",
@@ -1016,7 +1016,7 @@
       "displayNameEn": "Going Out",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "c9d8121c388bcfca469d566bb053eb9d256ae003ccd89af263d4040af713453c"
+      "sha256": "d6d5f73b6c6bd5c7fcbcd8682b0f3d48dfaa3c27f2fa40d3d92af3cf84790473"
     },
     {
       "name": "生活-听音乐",
@@ -1024,7 +1024,7 @@
       "displayNameEn": "Listening to Music",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "bb06c009b78710028e9245bbf7f46d09c04608ba862e4921c740bf5d96e0f506"
+      "sha256": "4a946e4082797b1a283c8078b78649e174a3212d93c9dfb48d00a88fb8876425"
     },
     {
       "name": "生活-园艺",
@@ -1032,7 +1032,7 @@
       "displayNameEn": "Gardening",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "9e1dc369f281d102154e447a2ed0573afea41ff33341752f38cdac79b2f07da0"
+      "sha256": "a730c132e9835ed468061cf2bc00051243ba0b0af709672ec6719713bc9f07c1"
     },
     {
       "name": "生活-堵车",
@@ -1040,7 +1040,7 @@
       "displayNameEn": "Stuck in Traffic",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "f1756bd9f1dabe94336ecf5fe6baee55ef6d73530aef3fcc4ccb3e5fc217d254"
+      "sha256": "f103ed9b45820cf8f9970d0c5f6069ef702aa1e61f02342d5b3c5ffb6a25ce64"
     },
     {
       "name": "生活-失眠",
@@ -1048,7 +1048,7 @@
       "displayNameEn": "Insomnia",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "10d830beb8b296d5dd0678656d6c246c8323432213c36f458d68fe3d990aaa53"
+      "sha256": "c1d9e6c8ec19da545cd11715016512f065aa200f028ca58fbfc690b5ed0b2939"
     },
     {
       "name": "生活-忘带钥匙",
@@ -1056,7 +1056,7 @@
       "displayNameEn": "Forgot the Keys",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "16ba2e93472039b56e35a1ac42d0783f0274103a3125122b6dffccee9ccdd729"
+      "sha256": "7218872a809de16a3a8cb81a3a4ab7731cc19f0d05b6a3b87d1ecb69f0432c33"
     },
     {
       "name": "生活-忘带雨伞",
@@ -1064,7 +1064,7 @@
       "displayNameEn": "Forgot the Umbrella",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "3dadedce346c007c31ae3df97688e7a41d37c5557ae38c658c8d1ce7b3e6a614"
+      "sha256": "63a0918d3f998e51030fd4068442cbe08f69153d7e249f113a70ca4097fbde28"
     },
     {
       "name": "生活-手机没电",
@@ -1072,7 +1072,7 @@
       "displayNameEn": "Dead Phone Battery",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "ef397f1d82eb13fceec395de834fd4d06abb514119a22061e418815889ac1fce"
+      "sha256": "d98dc4bb487a63a5bd7a25235dae973e7b2595d8892b29e917de0e60819abcc1"
     },
     {
       "name": "生活-打翻饮料",
@@ -1080,7 +1080,7 @@
       "displayNameEn": "Spilled a Drink",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "b3bbfd547bb1659ab3483281b62020c9ab6769406164ae16fc258cd1fcdbfe2f"
+      "sha256": "0f3736c8fbc1077b970edfffa469f1102adcbc3bb512661bf311d45c1334e436"
     },
     {
       "name": "生活-找不到东西",
@@ -1088,7 +1088,7 @@
       "displayNameEn": "Looking for a Lost Item",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "10397689547c421d29a28008a5054f55ab3025c49e219b4fefc66c7657401ec7"
+      "sha256": "746f8a2ff63f10939ddf70e21821d83c5e5ff97282efe041b5adc2b063cd9a7a"
     },
     {
       "name": "生活-排队等待",
@@ -1096,7 +1096,7 @@
       "displayNameEn": "Waiting in Line",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "23edef54e8bd50fdfdea996a247bc077ea4cebf64f17c1c6e02217e1fec6e3ac"
+      "sha256": "8381fa02a4ffae9d66ada61d8f9159ca121e87f64b8003e1bc4ba6cd5927d2b0"
     },
     {
       "name": "生活-搬家打包",
@@ -1104,7 +1104,7 @@
       "displayNameEn": "Packing to Move",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "412dfbac4aa1d0df4cf128c36329fabc5fd8d1e4b681b3428c3214f04851fbb6"
+      "sha256": "167931ee5c9572b30f1602e0c0fa2a087ea262439d1c6adec4011d74226d4e24"
     },
     {
       "name": "生活-收拾家里",
@@ -1112,7 +1112,7 @@
       "displayNameEn": "Tidying Up Home",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "9b64489846853f2dec92eb2f225a9fc10ed6ef813c8e604e9028570b6738a3bd"
+      "sha256": "892f098baca2607fb5a35dc5cc64aaff02989070dcaf04a28b481194815f8f3e"
     },
     {
       "name": "生活-旅行",
@@ -1120,7 +1120,7 @@
       "displayNameEn": "Traveling",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "1b65ab7fd37770b48ba6103f53f535f338e779aa5403d4e630746f196f1b945f"
+      "sha256": "41a6822b820d83d45fc36bdfb04386669603bbad32e357e1ac5e305f70954348"
     },
     {
       "name": "生活-水管漏水",
@@ -1128,7 +1128,7 @@
       "displayNameEn": "Leaking Pipe",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "bdf4f35cf2556b8ca5e646e2a781d1e18c012bd4181c520597c00f09ed05d54a"
+      "sha256": "2633b48a71f199baa1c7b16268aa9628e0685f06af81eac159979d4b003def13"
     },
     {
       "name": "生活-泡澡澡",
@@ -1136,7 +1136,7 @@
       "displayNameEn": "Taking a Bath",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "92eb046af0fbbcb3700d952fabfab307c542c32ce42b0c80076a99fd70458722"
+      "sha256": "58043eb14f788f5c68b7fd33800084b4ffc7b46715347d2ca764d04684f46e4a"
     },
     {
       "name": "生活-洗衣机故障",
@@ -1144,7 +1144,7 @@
       "displayNameEn": "Broken Washing Machine",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "31ab90eea56809cb3a3487b77accd5db6cd2c63fb6d11c3abe69b170b94aace4"
+      "sha256": "c0b1b15a91dca0306d92bac43ccf7e313ac50b63281c997c8507a069cfe5b109"
     },
     {
       "name": "生活-爬楼梯",
@@ -1152,7 +1152,7 @@
       "displayNameEn": "Taking the Stairs",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "b8bb7325a891729f535f41d830956cec635f10640b76469bee0165d5d8bae93a"
+      "sha256": "65d75af9f5cf904e2dcbc4f3c505bac86377d7615256022cfaf4b7ce8194eade"
     },
     {
       "name": "生活-玩手机",
@@ -1160,7 +1160,7 @@
       "displayNameEn": "Scrolling Phone",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "720af6895ab9d9d29858b29e706b97d3c9960896d20933cf9d50e705bf92069c"
+      "sha256": "9a5d15a3422130b5a1c3dbaeb52bcb1fc0f1572b14a14593b83f661cef8361cf"
     },
     {
       "name": "生活-看医生",
@@ -1168,7 +1168,7 @@
       "displayNameEn": "Seeing a Doctor",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "3a8ac401dcec0b569dd5eef2df09ac99dd685a2273503db720a6e2551a5a0bd1"
+      "sha256": "3146b36c766302dbc5beb85e2a46ab07f3d614f6a401b75dba0f0dcf08029173"
     },
     {
       "name": "生活-看电视",
@@ -1176,7 +1176,7 @@
       "displayNameEn": "Watching TV",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "76f6c893fb8fef4e8a35149713240136ac74a57158bd2c39c277719e44f21e7f"
+      "sha256": "ce53cdd5b565a7f89a944abd5810f764a54651c8fd7e56d63fefd7f94c812a1e"
     },
     {
       "name": "生活-睡觉1",
@@ -1192,7 +1192,7 @@
       "displayNameEn": "Sleeping 2",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "cbab786ac06cf2526d0d327a7ebc6ada107e98890555509fa3a9eb646ae81812"
+      "sha256": "01f0de3a3868a679733265ec0d3c227ed6e056e8d584281231eff4b1c046dc84"
     },
     {
       "name": "生活-睡过头",
@@ -1216,7 +1216,7 @@
       "displayNameEn": "Planting Trees",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "1dd922aa248a79ba73a3e207969f40e2d58e18c370e918469e7b3d75adfaeedc"
+      "sha256": "909e94824c9321e52249a093d09033a24eb1946aa997227672d52eaa22f9a5b3"
     },
     {
       "name": "生活-种花",
@@ -1224,7 +1224,7 @@
       "displayNameEn": "Growing Flowers",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "1f9423eca2661d3ddaeffaef72ce6058910766d9cf63822d809de680726cebde"
+      "sha256": "ee1e5dad5048c03ec3163b1ec87ec352d08c7c859a1d990966722cbdb31c5f9c"
     },
     {
       "name": "生活-等公交",
@@ -1232,7 +1232,7 @@
       "displayNameEn": "Waiting for the Bus",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "e8f7149deb26aeb228c7c6dbd79afe9daea0b63a2bbbd2ae65d10e986c8bf0d8"
+      "sha256": "a8d3a94fbd97ba8c141711d31c7d589b40d6accd3a6209edc98cbdc45a6cc8d3"
     },
     {
       "name": "生活-等待快递",
@@ -1240,7 +1240,7 @@
       "displayNameEn": "Waiting for a Delivery",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "6f0ac26d8b88c835fb2e3271b544ec61a993d4325efc2835274649612cf9572f"
+      "sha256": "78e12229f9009f5f76780bdad0391563a192d8a82facb5b17c7fb2af6daa9972"
     },
     {
       "name": "生活-维修家里",
@@ -1248,7 +1248,7 @@
       "displayNameEn": "Home Repair",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "98625818d0801e199b1777293af8c100a43c23920315fc0ee862fac8d88d0673"
+      "sha256": "4c2552bba345c548fef28b57429c2489e5527cf9135060e609036ed5ad5a9b0c"
     },
     {
       "name": "生活-网络故障",
@@ -1256,7 +1256,7 @@
       "displayNameEn": "Internet Outage",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "67fd92e317366e83fdf5975730830f7436c1a65f8597f84f24b7a0ce68d6b1b8"
+      "sha256": "0779f80568a9aa5ac746eca81d00fc44e035fdb0885fa9081591b2f670b7a1f9"
     },
     {
       "name": "生活-行李超重",
@@ -1264,7 +1264,7 @@
       "displayNameEn": "Overweight Luggage",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "85c06fadc47a5e7a4217c5ec1538945d77a99205fab2f3d2174a4aa364375a40"
+      "sha256": "5596beed35b0b232f388df53a6a753bf701e4fba9875c9489d8388e95b7da46b"
     },
     {
       "name": "生活-计划取消",
@@ -1272,7 +1272,7 @@
       "displayNameEn": "Canceled Plans",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "412cd322d8f0901810cbe7c25929257f87309b9d8e8dfcafad7245106380b52a"
+      "sha256": "c0c6cd434fad29e6b174a8ed3edee3c04863483c20ddb151a60b30d3d580f1f4"
     },
     {
       "name": "生活-迷路",
@@ -1280,7 +1280,7 @@
       "displayNameEn": "Lost",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "c70fa9f3a9cbf36f2ecca3f367d68a7addad538364d10728bdedc07aea8e6a52"
+      "sha256": "347f5b04e70fe5fe93bd2a112a8dfdafb7f8535b64e0d57cdc83d2a66c226eaa"
     },
     {
       "name": "生活-通勤",
@@ -1288,7 +1288,7 @@
       "displayNameEn": "Commuting",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "b08cd048531435fa9b39750592b7affd695ac78b1cd81ce2a266901e79e32d09"
+      "sha256": "005bf5675efcd027ed94e124f40ce93c6e7fad8a659d490dc9681ced53bc1779"
     },
     {
       "name": "生活-逛街",
@@ -1296,7 +1296,7 @@
       "displayNameEn": "Shopping",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "75af220566272c477831e4b64b64a1c21971950dd305b167d350a6a93c54bf0a"
+      "sha256": "2f62867a1e20666433dfef076c9184fb3a3712ba00af00bd22ce65f6d7250e70"
     },
     {
       "name": "生活-遛狗",
@@ -1304,7 +1304,7 @@
       "displayNameEn": "Walking the Dog",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "b3149f74ef10ee911e513c69bdb4ed653888e0e77dbd85b6a85599a23ceafcc0"
+      "sha256": "0c0da063c17309bcb05e2d4c7081b6615d517c4c555650310d5800bc098f490a"
     },
     {
       "name": "社交-派对",
@@ -1320,7 +1320,7 @@
       "displayNameEn": "Singing",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "bafe6ee2a686d7bd3a396d683ee340caa8abe41482d67782de5e5784723bc47a"
+      "sha256": "04c7be663dfcfb7f827cb0eae86e96be480fc3efd7254b6523ba0e8664dd1831"
     },
     {
       "name": "社交-喝茶",
@@ -1328,7 +1328,7 @@
       "displayNameEn": "Drinking Tea",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "4f1c3927cbd19e5c3f563b445fbc2d4ee79d30030fb7b4552a478d1f73ad1d7a"
+      "sha256": "9cd8b6b8a0961ab8b1a8ab7437ff8303134d90d7c7bd9a34afaefd1387deb00b"
     },
     {
       "name": "社交-帮助",
@@ -1344,7 +1344,7 @@
       "displayNameEn": "Greeting",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "043f74000736112a6dd6efb9d797b4c90acf137701ece600fa68a0307bc83af7"
+      "sha256": "25355926d921ee7fd43d613fe64e63d2c9abb06881e2ed59e535b5693041ba35"
     },
     {
       "name": "社交-演讲",
@@ -1352,7 +1352,7 @@
       "displayNameEn": "Speech",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "7ae0043ede2658ce816eac8afb0c9a07384f645f900d9b822bd15ad8805153b1"
+      "sha256": "91e6c956501cc1649fa59d8a38175a0bfe945e55f1a6a2a6144db0feed5bbc00"
     },
     {
       "name": "社交-讨论",
@@ -1368,7 +1368,7 @@
       "displayNameEn": "Subway",
       "category": "纽约",
       "categoryEn": "New York",
-      "sha256": "7dcbbb9c7eecec3868ebe67c86a7d3079a19815a667305c5c290aaf08469e8e0"
+      "sha256": "c98d33649e3d725a73119c103ded467172f0d26b268e67f1d2b78108176979b0"
     },
     {
       "name": "纽约-大厦",
@@ -1376,7 +1376,7 @@
       "displayNameEn": "Skyscraper",
       "category": "纽约",
       "categoryEn": "New York",
-      "sha256": "e0976000261334859f6e55334b06cf91fa3c7f01abd1bc7cc601fdec452ad5e8"
+      "sha256": "6c05cdee6fb10175008b4dabccbd29ed0322accaeb1973fdf5742b8eb36d8ebb"
     },
     {
       "name": "纽约-大桥",
@@ -1384,7 +1384,7 @@
       "displayNameEn": "Bridge",
       "category": "纽约",
       "categoryEn": "New York",
-      "sha256": "1e6236ba9328c6a79fa476f992f6bbc3378b712a8b7b80f8ace4626f00e88944"
+      "sha256": "07c4196aefd490feac6efd634fc82bd3dc60e1e3b7811bc1a8ccefd32353b09f"
     },
     {
       "name": "纽约-时代广场",
@@ -1400,7 +1400,7 @@
       "displayNameEn": "Statue of Liberty",
       "category": "纽约",
       "categoryEn": "New York",
-      "sha256": "92cd7224ef8e66d02b6d0bec1b78a4f2a7914125518c63e11100b98770fb6e59"
+      "sha256": "9cd8a0cd3ec93f4d9128789006a842e681f930a47e2659bb54c0a820474cda14"
     },
     {
       "name": "纽约-马车",
@@ -1432,7 +1432,7 @@
       "displayNameEn": "Dongpo Pork",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "9181fe3a444f6a44e565b006e7909598675a5eed001ead055bf05b23a3c5c997"
+      "sha256": "e784902fb8da5c3e0f30be8ede24004a7aafa6953bbc33b75a529d4b45a02a6a"
     },
     {
       "name": "美食-双拼包子",
@@ -1440,7 +1440,7 @@
       "displayNameEn": "Assorted Steamed Buns",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "28ec199e63f588f2cf4936fa9fad73951548c0378f5c95867e5f7c0e5abf46b5"
+      "sha256": "b713dbeb61790b06e4fff3c04068c0af35300c56e8f75cfa9f045ccf0b051604"
     },
     {
       "name": "美食-冬阴功汤",
@@ -1448,7 +1448,7 @@
       "displayNameEn": "Tom Yum Soup",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "1534bb6a902d9b76cdec362e271ea5efb5fcb8f834de2854fec0d0a143fe1ac3"
+      "sha256": "2a5d803dd8ef960b37ad7e9c8371ba05fcbeea62e9959ac60f3d993e1cd0d3a7"
     },
     {
       "name": "美食-冰激凌",
@@ -1456,7 +1456,7 @@
       "displayNameEn": "Ice Cream",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "0b407703eb39ec57defa24c6b91c90a8734ed0131e654faa75f4fca872771f2b"
+      "sha256": "328e19dcae9836bb147c759e0db782a2e69c4e6c1ab1488fc1214cfe3fb8b531"
     },
     {
       "name": "美食-冷面",
@@ -1464,7 +1464,7 @@
       "displayNameEn": "Cold Noodles",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "998f9f2b41af2dcf6c61b1e2388b7e59e1c9b74f62949558eb19754a4bde7ad0"
+      "sha256": "5258dbe2e9ca11f00424550bce911374b1d56681389bc52c01cc6370f36dd14e"
     },
     {
       "name": "美食-包子",
@@ -1472,7 +1472,7 @@
       "displayNameEn": "Steamed Bun",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "5c18dc78132eb4ccf43eb74f9bfc6a902ed8472e326ee69ea989d6a55924e1ce"
+      "sha256": "69c20ef5eb06c9b50a28871c161bccd482521381f7c58aae6df76a694a925e1e"
     },
     {
       "name": "美食-华夫饼",
@@ -1480,7 +1480,7 @@
       "displayNameEn": "Waffles",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "8cf92138e3565f0e894b74cf9da6e83a6805c5c68c28e181848d5c4f13f44809"
+      "sha256": "b53467def40afd0963de809712391768dc82181030e32adbce11a2abe225f32b"
     },
     {
       "name": "美食-咖喱饭",
@@ -1496,7 +1496,7 @@
       "displayNameEn": "Bubble Milk Tea",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "46c189bc50798cbb14bdb2319402dacca510c7fa2dfacdcff6eb36708f454889"
+      "sha256": "47400458f482b9d79073fb2302ef6df9602713cc80e9781f570bf2f986dfa6a0"
     },
     {
       "name": "美食-寿司",
@@ -1504,7 +1504,7 @@
       "displayNameEn": "Sushi",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "26e08e7a3fdb19bb5e8bec199cb80d4e328cd1b8aa0e7e1733bfe34904f1867b"
+      "sha256": "e058d9c44b05bd1bb4532d480eaa08a693d7d84096a7070c5fde1e673ae999bf"
     },
     {
       "name": "美食-小笼包",
@@ -1512,7 +1512,7 @@
       "displayNameEn": "Soup Dumplings",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "de5251f894d5fe2113598628d2777161b28292d9d516b47899961a85b8d36bec"
+      "sha256": "7c686b45422a8923a9046f3cecb285518966a29b0f2333a9a4a174f72b6cece6"
     },
     {
       "name": "美食-巧克力",
@@ -1520,7 +1520,7 @@
       "displayNameEn": "Chocolate",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "ed9b6cf1fa04b727578e13911219abe768136ed97a8c35fc7e09de7e01fdc5aa"
+      "sha256": "42c6a73b8479891f0f1bb5264e78fc40fdbce3251e9a9b0cc43a363c1211ce04"
     },
     {
       "name": "美食-布丁",
@@ -1528,7 +1528,7 @@
       "displayNameEn": "Caramel Pudding",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "22c2994044b438e61343b8efca3023f7b204da1047aff63ef7f3482ae0fbb23c"
+      "sha256": "f9f781e297eb820b29591c3a894d9b6c90c7af80be2483b2667950ce311afb57"
     },
     {
       "name": "美食-意大利面",
@@ -1536,7 +1536,7 @@
       "displayNameEn": "Spaghetti",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "66178da99019714e781291e339ac75080a6d04826185ca7c2e6b1b1374feac45"
+      "sha256": "aeca504a4778bc14d174ac31f23222d6c630e7db6635b8560a7d98d86ae18354"
     },
     {
       "name": "美食-披萨",
@@ -1552,7 +1552,7 @@
       "displayNameEn": "Ramen",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "3c36ba51c2b753b6c0c6c8d4e369a855bd27892b4bf803b1455d2d761aa681aa"
+      "sha256": "dd3b0a17bfb1e5bbf0aa9f442bd07ce9006bf704a83b4ef370b41a446e46c060"
     },
     {
       "name": "美食-早餐拼盘",
@@ -1560,7 +1560,7 @@
       "displayNameEn": "Breakfast Platter",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "f8852058a9a90ab1e443009f75fb7ff2572be244a7572169094459fb6cbd4607"
+      "sha256": "2b0230baffb0a78347833856357dd152d2d5a1bdfced92657a528455e0a6ad44"
     },
     {
       "name": "美食-水果拼盘",
@@ -1576,7 +1576,7 @@
       "displayNameEn": "Burger",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "109fc98b871273aef26e3dd33de9881e15538def9f986f455593874a88da4012"
+      "sha256": "4948ad707ff2679a101513465ccde28b3b19ac14f474feb29e2ed7353369d008"
     },
     {
       "name": "美食-汤",
@@ -1584,7 +1584,7 @@
       "displayNameEn": "Soup",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "f0a1c217944ec5ecf2d440c85da1ad3e9a92a5ab866e749e320379896472bb5f"
+      "sha256": "80848d427eb2bb44c20469b19fc7ec28400ac5f64ce0c1678339ba543b233356"
     },
     {
       "name": "美食-沙拉",
@@ -1592,7 +1592,7 @@
       "displayNameEn": "Salad",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "3cdf80be645e2617e4e3323602efad7b868d6c012b5a97d25adde7bec810a191"
+      "sha256": "128e8e09a03aba44764ccfa26d6f97f4fdd79303df6f0dd44f731382741db6e7"
     },
     {
       "name": "美食-油条豆浆",
@@ -1600,7 +1600,7 @@
       "displayNameEn": "Fried Dough & Soy Milk",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "e237548678268a30dd20d873c0c5c1cd2b3054e48daa3daf6f8be87e0ae0720e"
+      "sha256": "a52afae3b514b50419d2cdc97e1172b1809150d108a6efa210daec369bff256b"
     },
     {
       "name": "美食-火锅",
@@ -1616,7 +1616,7 @@
       "displayNameEn": "Fried Rice",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "47de5d05488793db10ee7b62d336b06d596b367fac8b6011939618fac974f5d4"
+      "sha256": "b7acf8ea338e798d95b15f58ae1646d45cab9ae26bf6a99961d329dd1a9f5aea"
     },
     {
       "name": "美食-炸鸡",
@@ -1624,7 +1624,7 @@
       "displayNameEn": "Fried Chicken",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "032d609c61e5794492cb7e227c0b9d8b3f1893082a9abc5a2e1ff0e1fdb71969"
+      "sha256": "e2bc7a5251658468a0688a84b02e49f7be2c679120150b52b276897068acea18"
     },
     {
       "name": "美食-烤串",
@@ -1632,7 +1632,7 @@
       "displayNameEn": "Grilled Skewers",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "18ffb4e97aa52494b4426c7b2836369fc424bc25f6b9808f3794b9fc8ce61574"
+      "sha256": "9f314104fe1e258037a1bd757b39c191858aecdded56b58735c1292373a20131"
     },
     {
       "name": "美食-烤玉米",
@@ -1640,7 +1640,7 @@
       "displayNameEn": "Grilled Corn",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "8da66d7acba72c2f86f753edf252bf8cd6a0a51a855ce4ee639b7d83459a13a9"
+      "sha256": "b8d2aa2bae28dd58d9702bac4cf08c35ab6322187c25b6fd52273dca8354c803"
     },
     {
       "name": "美食-烤红薯",
@@ -1648,7 +1648,7 @@
       "displayNameEn": "Roasted Sweet Potato",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "fcc55873f7df6beaece36480ec4b8e31cfe43d324b60ec692efb49e380e89304"
+      "sha256": "1f88ec125624d158a013e6a5115fc81d3106b55098d935ae7c1a8d55947ef3a1"
     },
     {
       "name": "美食-烤肉",
@@ -1656,7 +1656,7 @@
       "displayNameEn": "Tabletop Barbecue",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "ef4edf931d3070fd54ad074fbe1e41648a1b3169aa016bd7ea746280ab85015f"
+      "sha256": "0627ef8dbbcbe4f94daa506ed86a3605afe80ad1de25be1414c183118f5771c7"
     },
     {
       "name": "美食-烤鸭",
@@ -1672,7 +1672,7 @@
       "displayNameEn": "Hot Dog",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "bbf49b8e4a7c12bb0221fee6782927fabc0244be035aa03f5c75d0f8119f514d"
+      "sha256": "1e1d5d603be7c674d345f0a202afe960c48c651580b827c173ac01d1b499623d"
     },
     {
       "name": "美食-煎饼",
@@ -1680,7 +1680,7 @@
       "displayNameEn": "Chinese Savory Crepe",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "bb998f326c920d7313f46a258258d37bcb2b5162e7e317456affcc96e505e860"
+      "sha256": "e998a38e436dd51f69c4acd664aa2e91ffa7b4c0f0ffbf87e298ec525b152bf1"
     },
     {
       "name": "美食-牛排",
@@ -1688,7 +1688,7 @@
       "displayNameEn": "Steak",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "6e2922b86ce02d261fd4ec340dd1c38b518843c1a34ecbfba0eac708c04653f5"
+      "sha256": "5e4553087095bda8c45c6e6d03ae10534b37d35b6d01abe0b56b309cbf45eec7"
     },
     {
       "name": "美食-牛角面包",
@@ -1696,7 +1696,7 @@
       "displayNameEn": "Croissant",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "e84c13c371cc0188754205513f8f1abe3db5c1fa5bac3f062682da16a5df97cd"
+      "sha256": "33d777592b12111c378ddef265b0c3125b8bf79acc5575e13b87903b06748c7a"
     },
     {
       "name": "美食-甜甜圈",
@@ -1704,7 +1704,7 @@
       "displayNameEn": "Doughnuts",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "ac06dd40bf38ebc9f216c5fc6f020f0e494fa4ac2d4a16074b8254ec7e5c1e59"
+      "sha256": "7eaf05e7d3907afae84e5129febc2449326ab77d5ebe3957883ee3889009ad46"
     },
     {
       "name": "美食-酸辣粉",
@@ -1720,7 +1720,7 @@
       "displayNameEn": "Rice Porridge",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "70482025e64133502e0cc9f2a2bb3a4400ac84339d81c7c7cc9a31cf82347360"
+      "sha256": "aa25203d45485013ba479ab52164256de63cb5ce0ad6119a4308dc799f9afd6f"
     },
     {
       "name": "美食-腊肉",
@@ -1728,7 +1728,7 @@
       "displayNameEn": "Cured Meat",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "7330b4fed96cf608b85c965e4dee73914bd0511fe4887c492f9b9952c971cc34"
+      "sha256": "b298d0fe606b44c9365a4bc9ee5c23ad45e9ce91cca8374fe70357b40ecc0bd6"
     },
     {
       "name": "美食-芒果冰沙",
@@ -1736,7 +1736,7 @@
       "displayNameEn": "Mango Smoothie",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "f3cbb5a18dd335c4fae26cc9bbbcd502ef19fbf492df40d5e45dc28b11c140ba"
+      "sha256": "09d834de99a4d8333a339bc9558ac9f2b2b36a2720c2fb2c49b915472e9746df"
     },
     {
       "name": "美食-薯条",
@@ -1744,7 +1744,7 @@
       "displayNameEn": "French Fries",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "9771b597ddb243dee1d6c796da0e85d7cc4a68c21e7766dc1706b400c13518cb"
+      "sha256": "20be2439abd0d61710a5853e1c7c8268e8628e178994fa596da4b16c3d3fbc31"
     },
     {
       "name": "美食-蛋糕",
@@ -1752,7 +1752,7 @@
       "displayNameEn": "Cake",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "3fdcd25dfe27b54bb3a806f88300dd4633bb2671c821d9d3f79bedbb0360ba24"
+      "sha256": "dfe3108817fbc08c29b71151dfa70c0cc8db0467ca07f2bdb5adb833166503a4"
     },
     {
       "name": "美食-螺蛳粉",
@@ -1760,7 +1760,7 @@
       "displayNameEn": "Luosifen",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "0e869dfa59e5763567ecdc0e96272e457385244a0ac8b7e07ac3e7599483f4bf"
+      "sha256": "3b5eb3f71f19947736f8b73b77db9a2dc16f79b607828f0fb635f8ef29d19d48"
     },
     {
       "name": "美食-越南河粉",
@@ -1768,7 +1768,7 @@
       "displayNameEn": "Vietnamese Pho",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "91bbfee214296dbfd41f81d54efba9f1c332af85a407d04f6495f050c45b3a07"
+      "sha256": "74834a213f39d179322c5e5a9de7bb8f540b5f6fee965f72338224bf603a5008"
     },
     {
       "name": "美食-野餐",
@@ -1776,7 +1776,7 @@
       "displayNameEn": "Picnic Food",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "fb8be6b579582fde64d871ca924cfd192464100113986fb3ddf8ce4eb1a2ed03"
+      "sha256": "9bbd0b3aa6fa2133965f4b1ca52b7cec93ffecd845233574b932100f79bd1a90"
     },
     {
       "name": "美食-面条",
@@ -1784,7 +1784,7 @@
       "displayNameEn": "Noodles",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "78c42b61a50ec3fa513a47afc86e54b59ecee4a0c4ac0834d0500ff6915553e7"
+      "sha256": "23ebd00d6370784711fae23532f3ac5e1dce54ccbb48f0fd64c0b7372b67cac1"
     },
     {
       "name": "美食-饺子",
@@ -1792,7 +1792,7 @@
       "displayNameEn": "Dumplings",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "2957ac8e32c8c153f2ede73476b61751d0d12e4c19eca97ae6e7f4e69a255d94"
+      "sha256": "f9a187f7ea244597eba75457f2e9c31698a4d5351a3c9f9225759c77d3117027"
     },
     {
       "name": "美食-马卡龙",
@@ -1800,7 +1800,7 @@
       "displayNameEn": "Macarons",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "a5d238cfbf98a62e4ba8af58402601b3b4341a54459c1bb6ea5839988feceaf8"
+      "sha256": "6265c497d07ffd133ed9ad4cd04dbd09d7700edfcb557ab5ad33f18dec4ad5c4"
     },
     {
       "name": "美食-鱼肉",
@@ -1808,7 +1808,7 @@
       "displayNameEn": "Fish",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "44d8e87760ecdb9d8b0a0554c458150c24617b15ec4d859491f61f79b6993611"
+      "sha256": "1e82d85c594b706bb1458fdf990ab7fef5ae040becaffc8fa0564180fdd3b6ad"
     },
     {
       "name": "美食-鸭肉",
@@ -1816,7 +1816,7 @@
       "displayNameEn": "Duck Meat",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "7290263c501dc08829aafdfafec590b5fe35aeb5609a0df0842e652bee3a5796"
+      "sha256": "bf19f7e325e658c96d35b560e7ac513abb59ffb77ba0d764362c1f461dbe77d6"
     },
     {
       "name": "美食-麻辣烫",
@@ -1824,7 +1824,7 @@
       "displayNameEn": "Malatang",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "3f8c2655358622f4d2c3a67f99178af29245d1b37abf6eb28ec6c04e05325647"
+      "sha256": "86b2b51c45afd6281b7e26b9b8ceda7157e6a1810915a04a3382fe51ed81042f"
     },
     {
       "name": "艺术-弹唱",
@@ -1832,7 +1832,7 @@
       "displayNameEn": "Playing & Singing",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "185da6a8c54d7bfbccd8d5afed235f30e6bcd026ad0b5f9fe288be422a1f5512"
+      "sha256": "32a3e3ebd6d3ff2b5ac94825d62eed17ca8c4f709d33d30260acbe834f16b42b"
     },
     {
       "name": "艺术-梦想",
@@ -1840,7 +1840,7 @@
       "displayNameEn": "Dream",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "e0edf971edca71203f5997c443901400db05070ccfedc7b1c0b02bc1a8766cf1"
+      "sha256": "7fe1c2cfc26cb731074bc50a4cc0383898a16c9dd722530f4d871517774d90ec"
     },
     {
       "name": "艺术-画画",
@@ -1848,7 +1848,7 @@
       "displayNameEn": "Drawing",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "79918b199bff23f034f744439a9ddafa84427e01ce30b53fe0ff98f19da6ad29"
+      "sha256": "42f37478f27e1751f58f4eeda095bc3aca84842ede5acc604561b666ecdcd824"
     },
     {
       "name": "艺术-表演魔术",
@@ -1856,7 +1856,7 @@
       "displayNameEn": "Magic Performance",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "d5cc8aaf321ddc2c35b5f351650f5e019b35c4fa19176c16b4154c4fe8ba2fd8"
+      "sha256": "2abee655554b781ac5ce135a1c46d0ab61a19da6e9ebd7dd0d1fae55d976baa2"
     },
     {
       "name": "节日-万圣节",
@@ -1864,7 +1864,7 @@
       "displayNameEn": "Halloween",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "e3b19b1364ea824b0e450887f93c30ab26c95b39e746021e9a796b1492454dd3"
+      "sha256": "74af2612d8877aeb779f703db8974135a85e56630d2b826aecf2f0e9a0d992c0"
     },
     {
       "name": "节日-圣诞树",
@@ -1888,7 +1888,7 @@
       "displayNameEn": "Saving Money",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "ba87fee092ccce35f15cfbeb0dbcf9b4000f50c53ea520dfba73342c27f7c45c"
+      "sha256": "40b26a2d9394deb373817a6f990c1e26c76a01daa728c08879f7eb9ff009bb0e"
     },
     {
       "name": "财务-缴账单",
@@ -1896,7 +1896,7 @@
       "displayNameEn": "Paying Bills",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "a178787543af7f304cc5c3d4b92932b9a099b0485c28f5906e486cd817cc8104"
+      "sha256": "06d7dd00c271ecf7814714ad0ab0c2d89624aa168e73a610ed652f58ed0f024d"
     },
     {
       "name": "财务-记账",
@@ -1904,7 +1904,7 @@
       "displayNameEn": "Tracking Expenses",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "1573e6b67016fc68a97f7a6cbf4b999e64e4bbbaeb5b69bacd008223d41f0f05"
+      "sha256": "78f27f4ad75161ecf8c3a2b42e81fa8c2f6c88839862b1a405a843275adf6b36"
     },
     {
       "name": "财务-超支",
@@ -1912,7 +1912,7 @@
       "displayNameEn": "Over Budget",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "6fe92ec2a768fd60e41c29a7421ba74032d945bde5b497224fcec22983978cb8"
+      "sha256": "502151935fbdf7b1f08e038430335b741fe624747813faf1359fb37e95a8798d"
     },
     {
       "name": "运动-杠铃举重",
@@ -1920,7 +1920,7 @@
       "displayNameEn": "Barbell Weightlifting",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "9396f7dc8296e9e353ef958946c9a292a64fcb423bb4713ea4b0ced163f4fe03"
+      "sha256": "17f0be5798378b68931cf609943576c7bc9dcd81cb3c40cad9aa4c65ff4cce9d"
     },
     {
       "name": "运动-乒乓球",
@@ -1928,7 +1928,7 @@
       "displayNameEn": "Table Tennis",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "6715d4da9366dfd703220665cdb2b4cd0a528b7b49167e295b715deed5b80ae4"
+      "sha256": "db1d06b06494485c5773840908fe7b87fb9780c3ac065e6211bca52c9394abd4"
     },
     {
       "name": "运动-保龄球",
@@ -1944,7 +1944,7 @@
       "displayNameEn": "Surfing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "93fbea52f54e4824a3c69ead7d4689f077389216e988c1a07de3437da1e18797"
+      "sha256": "72475f17a0821b09f3d380b6649ae34ac5090f3b90abdc21e92edaec8fb52114"
     },
     {
       "name": "运动-划船机",
@@ -1960,7 +1960,7 @@
       "displayNameEn": "Spin Bike",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "3bb5198b96f80ede66c07605d783f400c46515905c3bc973700b7377f0b5da1a"
+      "sha256": "ab3784b247dbc0d80016be01c4df4c99f50dee3cda31870f3aa9935628084da2"
     },
     {
       "name": "运动-卷腹机器",
@@ -1968,7 +1968,7 @@
       "displayNameEn": "Ab Crunch Machine",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "a83f5fd03e030f6845fcb2455fe890e5a78237e3033c78efe909e0fdde74ef08"
+      "sha256": "19fc73678059c0f4c8739e64bcdbe5883c57dd05351afad162c81c6cbdf924e0"
     },
     {
       "name": "运动-哑铃",
@@ -1976,7 +1976,7 @@
       "displayNameEn": "Dumbbell",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "9eb78ed64f4d089dab06b75615e745739fb9273abb42888caa83113c6e740220"
+      "sha256": "eba48224d9a96539430c2b22c1d3f1bb6b699e818e231ead8ef816dce052c6bb"
     },
     {
       "name": "运动-啦啦队",
@@ -1984,7 +1984,7 @@
       "displayNameEn": "Cheerleading",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "b83b92180118e0d7324b982014127f0819a007072c13398963b89947b61c4772"
+      "sha256": "8e288b8cadf4fbb2c4a313d36abe3b8f0176a1032ddec7401d751fdeaec5ee91"
     },
     {
       "name": "运动-器材上推",
@@ -1992,7 +1992,7 @@
       "displayNameEn": "Machine Overhead Press",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "923560adb37f875047f5dd856d039f28ba5da80fbf0ee274ba49666c49998724"
+      "sha256": "79b1d540abb22e0320b0708ed95d2957d305e44f21d8f54174a21685fa7fdd0e"
     },
     {
       "name": "运动-器材平举",
@@ -2000,7 +2000,7 @@
       "displayNameEn": "Machine Lateral Raise",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "26d866ef6ed85b386fb6619e4c7116f038fcd8531b3987c2a64adab873f7b91f"
+      "sha256": "45e5b7724552620bd61ab1896996f35ba69b2805b9b383a73e644a7cc74041c9"
     },
     {
       "name": "运动-器材练背",
@@ -2008,7 +2008,7 @@
       "displayNameEn": "Machine Back Exercise",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "c241afa6f760aafe36796766dd38295640efa66936208c103d31374a1f3c5a54"
+      "sha256": "8209e63fcd1ff999cee23dba0cdff21db915a7b575b6d1138aa57d518eaca138"
     },
     {
       "name": "运动-户外体能训练",
@@ -2040,7 +2040,7 @@
       "displayNameEn": "Rowing on a Nice Day",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "5a5fe6d78321dd4161da7df1def992363301414c5698d375069c9ea9178245cd"
+      "sha256": "83aeaa30b75acfb03e0f9a63070e69dd3a1fe8d7cd24115edeb9ceec5ebeeca6"
     },
     {
       "name": "运动-射箭",
@@ -2048,7 +2048,7 @@
       "displayNameEn": "Archery",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "0806c559d549e5e8a6c6a233ac4eabc7774617e2c2cf2ec94accb96d7dd09de6"
+      "sha256": "4319e7475cbd7ac9fe9ef5b6af26710a6cd90b6d42d98a39b86f290e8f86f468"
     },
     {
       "name": "运动-平躺举重",
@@ -2056,7 +2056,7 @@
       "displayNameEn": "Bench Press",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "314c3e2cd39527106c59b0f49fd2d73f9443486efc265c89f821a0c6bf27fd40"
+      "sha256": "efc0a5d4eb6d0097d21fc31a98d7ab3a210eaa55e0e88008dda797bab450fe27"
     },
     {
       "name": "运动-引体向上",
@@ -2064,7 +2064,7 @@
       "displayNameEn": "Pull-ups",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "2f3248fecec798c686406b6a5d4e82d6b3cea5cd2f9b3072c59f4dd56bc1caa9"
+      "sha256": "9f3b4302a76fce4dd0ef6895e2676c15858c62c6d95370c80200588d21c6ea4c"
     },
     {
       "name": "运动-弹力绳夹胸",
@@ -2072,7 +2072,7 @@
       "displayNameEn": "Resistance Band Chest Fly",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "d5459c6da46216bd3db23478c3130445d25c870b1c6e8cb027aeae60dff0eace"
+      "sha256": "1251f730516866e58428b8be545c006d0c0edca610212f55132d646cbdddfbe8"
     },
     {
       "name": "运动-徒步",
@@ -2080,7 +2080,7 @@
       "displayNameEn": "Hiking",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "9d26fe234e2c86fb05ea060f7659a9e499c3374156ab6ebbedc2e117fae2cca5"
+      "sha256": "065fa77c9308cb14bba0b269e27dc5563f41719ab2139a3f798bdc210c9016f7"
     },
     {
       "name": "运动-拉伸",
@@ -2088,7 +2088,7 @@
       "displayNameEn": "Stretching",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "e5e87a684add4082c13b0827c52e5f0080acdaed37bf575b9b4ec22f5c09f912"
+      "sha256": "0598f31aa457566b0509170be91b27ebbef8eb0072c01ed21f2186d1273ef0ff"
     },
     {
       "name": "运动-排球",
@@ -2096,7 +2096,7 @@
       "displayNameEn": "Volleyball",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "d20f7d985630bdfb86fc4afe2422140487cdf645bbde5cdd9a1357fb60255dbe"
+      "sha256": "7c5e0556053278f8ed656cc418cb3bb68037cad03c34f88d2e2754d83ecb754e"
     },
     {
       "name": "运动-推肩机",
@@ -2104,7 +2104,7 @@
       "displayNameEn": "Shoulder Press Machine",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "2a27ac9eb485ba57ed4f81e231df2315a7c251b865cf14e11d08711667a87926"
+      "sha256": "c95db11361f7d9657b8c975f4b1beb5fd0abf5b70134a0f933d738dfa8175476"
     },
     {
       "name": "运动-撸铁",
@@ -2112,7 +2112,7 @@
       "displayNameEn": "Lifting Weights",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "f82f9a9325075c440a34b2b11f85c8fce5d18cccafa9949bd43f669d10b84b6b"
+      "sha256": "0d34352a06753df60b9768d12211b61bda1d5b40fdef258475556f6ac59bf263"
     },
     {
       "name": "运动-攀岩",
@@ -2120,7 +2120,7 @@
       "displayNameEn": "Rock Climbing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "a7d025e0434f8a8e1f5cd8888a4133a4a83084acbb11f6e477c6aae1ed7d9b19"
+      "sha256": "ccebad2c1dca8dfd5794952e4a48e0c721dc91be2982b7bb79c6d9f5a5c15f8d"
     },
     {
       "name": "运动-棒球",
@@ -2128,7 +2128,7 @@
       "displayNameEn": "Baseball",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "9af38a3fed6bf78e3a94f0ed9ecfaa288429a5ed4862cec9eab2521375ae4c5c"
+      "sha256": "8142b70ab73e2ce1768c5214728d65e9132ffb0f45525cd6889ec763ad882f79"
     },
     {
       "name": "运动-挥棒练习",
@@ -2136,7 +2136,7 @@
       "displayNameEn": "Batting Practice",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "2d8286d1e0b9726ab0c356fd2f9147f81f359bf61fc930c9552a6ef561a1ab72"
+      "sha256": "64a27636a963b44b452093218d5088db6666092f1d0e805d2fcb765511a8a1c0"
     },
     {
       "name": "运动-椭圆仪",
@@ -2144,7 +2144,7 @@
       "displayNameEn": "Elliptical Machine",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "abff4bf277e32f1edacf46894b10802cc7a0046c5ed53d43f9f9be6a3767e2a2"
+      "sha256": "de03fea7d10efe6da58dd7fe96a6bd853840d97614ca310d5ccadf4baf573569"
     },
     {
       "name": "运动-泡沫轴细腿",
@@ -2152,7 +2152,7 @@
       "displayNameEn": "Foam Roller Leg Slim",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "439f0f018e9639a3da024c09d43857089d4709067323d2b473269dc055b36ad7"
+      "sha256": "337cc77ce1699e3aa29a3b0507387fee8dee352f5df8c55c8a76a4d4a51b1490"
     },
     {
       "name": "运动-游泳",
@@ -2160,7 +2160,7 @@
       "displayNameEn": "Swimming",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "a3605d77932f0f0a8019d6711995f01d152f90d4c713fdc6c5191b6cbd8d3fd6"
+      "sha256": "8a317cc0da28f62a831237bcf47758c89112997ba2961f502b3c015f255ad84b"
     },
     {
       "name": "运动-滑板",
@@ -2176,7 +2176,7 @@
       "displayNameEn": "Skiing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "f5b41e2662e08a95f54a89f498d38399b400689792efe4964c34c586cc2a10a7"
+      "sha256": "3a2022e1e8b8b4f21decbdc75f9aa88790ab2489103aa69cb3fa8c5b53a17d88"
     },
     {
       "name": "运动-玩水",
@@ -2192,7 +2192,7 @@
       "displayNameEn": "Yoga",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "8bbe2d6a32d9158c42e22aebbe013fe8883035ffe5aade779c5e7a4753d792f3"
+      "sha256": "3b59b5595eba99d672047e666d40bba93b0fe8fa96dae5f210902912f813602a"
     },
     {
       "name": "运动-篮球",
@@ -2208,7 +2208,7 @@
       "displayNameEn": "Outdoor Tennis",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "0d3d90b384edcc1a06231e221f883c35c578fc250c717e8ca95a3c02a2240598"
+      "sha256": "62c1c726343eff650410a0fd165758ab609017151e64c7124fd680f128bb1203"
     },
     {
       "name": "运动-羽毛球",
@@ -2216,7 +2216,7 @@
       "displayNameEn": "Badminton",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "f61a0134c5bc564f7523ee67227f482ff7b06e6b276ec1fca58bfb42763b138e"
+      "sha256": "9725023060ab10390fba520351c1ffcf3e4205a06cc3b03b137478cd38fd675f"
     },
     {
       "name": "运动-蝶式夹胸",
@@ -2232,7 +2232,7 @@
       "displayNameEn": "Soccer",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "ee62ad8a509807b0edf90a4263ea760cd538c1396bd4661658b77285f479a250"
+      "sha256": "41a516ccb0bd8b3d7dc45a26ece86b6ae2b6d56331b4c8c8f13a5c6982c4c4ec"
     },
     {
       "name": "运动-跑步",
@@ -2240,7 +2240,7 @@
       "displayNameEn": "Running",
       "category": "运动",
       "categoryEn": "Exercise",
-      "sha256": "f9a194d8d4828a623d28eaa4131ccdae56a91135400d3f745d553458ee22114e"
+      "sha256": "4577e3208a06541498b263b9e935b20c77e365f93117ad9d409b2e0e703fff4c"
     },
     {
       "name": "运动-跑步机",
@@ -2248,7 +2248,7 @@
       "displayNameEn": "Treadmill",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "66264c382f812b6c2f86ec0365f9bb0416f5f38cdd6f0449aa7127d3c5d31042"
+      "sha256": "50fad4982024dad9e9d655746918feb96987bb86cb18ef50ccda550af20f91c3"
     },
     {
       "name": "运动-跳绳",
@@ -2256,7 +2256,7 @@
       "displayNameEn": "Jump Rope",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "caf134d5b190813d9c2c50fa184048adc4c144c8e0404e9baf4dcd7717c4c7df"
+      "sha256": "d688d29bffa87a81d2c06e41467bce5721ad757d3de2100171b625651b2788fe"
     },
     {
       "name": "运动-跳舞",
@@ -2264,7 +2264,7 @@
       "displayNameEn": "Dancing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "7bde072b52fc2d385fbb053204dfbb39d7060c1b32d19f1d8a39df5ef0455ab5"
+      "sha256": "e399b05cce3be475f0205e907a80f57a06cade78d7ff80bfe725650c812ae022"
     },
     {
       "name": "运动-居家跳舞",
@@ -2280,7 +2280,7 @@
       "displayNameEn": "Assisted Pull-ups",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "a0fcfa51762486cebafc29da6fded9e2074c0857bb2bb9d2d81ec7743add19db"
+      "sha256": "ad1106ed99f1750a43120d46d838360bbeb7a6fb8d63dbfae2ce432caa2b702c"
     },
     {
       "name": "运动-钓鱼",
@@ -2288,7 +2288,7 @@
       "displayNameEn": "Fishing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "9f79f729acdc7dc730e659f314f17b29bc89f6137fa45d79a093cc96116a51bb"
+      "sha256": "ffb87fa797f9222bb8a90506adbbd94afd910978601eb678719023af8ac8645e"
     },
     {
       "name": "运动-骑行",
@@ -2296,7 +2296,7 @@
       "displayNameEn": "Cycling",
       "category": "运动",
       "categoryEn": "Exercise",
-      "sha256": "f95b67e4a85ed7e0987f6ea5138b0cf31bc34845c26d7dbbcbabb4b4e25336c8"
+      "sha256": "440719e4242e523f440b72a9be24443c108e6625b9babc99ad2c0bac37d76b90"
     },
     {
       "name": "美食-麻婆豆腐",
@@ -2304,7 +2304,7 @@
       "displayNameEn": "Mapo Tofu",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "28e4e4cc0661f68a68430a416cffa1d9b1bb1a78f49ec193258d07e97d9a2401"
+      "sha256": "a0d1ec81d8e2170c471d5fb836731bf67b5a6b35d17a6d78678cb5dbe4685fdd"
     },
     {
       "name": "美食-广式早茶",
@@ -2352,7 +2352,7 @@
       "displayNameEn": "Chopped Chili Fish Head",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "d54e32a1a85448b7c593f31eddfb9bff661da5b025214b35271ccee67d623b72"
+      "sha256": "12721b81528480449205faa0822da2fe3c7e5939be8bfde2594660958f9d46cd"
     },
     {
       "name": "美食-臭鳜鱼",
@@ -2360,7 +2360,7 @@
       "displayNameEn": "Fermented Mandarin Fish",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "f60d8fe28a3a8ff5d1660269a4fbcfe24c1065bed0af13a9b471efd7549abb34"
+      "sha256": "e0a0343b7c05e3bb981c840e917d8e608232dd56be85d027af1d4b0d35e84d3b"
     },
     {
       "name": "美食-锅包肉",
@@ -2376,7 +2376,7 @@
       "displayNameEn": "Xinjiang Big Plate Chicken",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "19e8a3c4528a43bedac5a0dbc6c7add1ab3f3b05190fa8d221609875115e8c71"
+      "sha256": "719cf1d585cca3fdfb8ef4a05c786a245f2bd4ab6b427ce9533de6682ae47595"
     },
     {
       "name": "美食-过桥米线",
@@ -2392,7 +2392,7 @@
       "displayNameEn": "Roujiamo",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "3a7e6487bab30a9f240a0a24fe1e7bf814a122bf5c9265ea2dec67972879dce7"
+      "sha256": "228a56c4f93d4873fe75151839220ff1f4175ddb8de08ed4fcf12aaff6c0b38f"
     },
     {
       "name": "美食-桂林米粉",
@@ -2424,7 +2424,7 @@
       "displayNameEn": "Clay-Pot Soup",
       "category": "美食",
       "categoryEn": "Food",
-      "sha256": "81b038420dfb540020e34e026351506b9e61bb0d0a05d75a1b0b028f9300a05b"
+      "sha256": "9bb5a2de1c5f85e4fc827f4839fa74c9ce8efde532102f66d6e13dfa67aa4c88"
     },
     {
       "name": "生活-观星",
@@ -2432,7 +2432,7 @@
       "displayNameEn": "Stargazing",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "cdef95b5c59afb25815d8b2dcebe2794a877dccba55ef3e5b7713ddf2581c5cf"
+      "sha256": "0f14324820321c3638819b08160539be20654f50216073d6284550e36c98e06b"
     },
     {
       "name": "交通-开车",
@@ -2456,7 +2456,7 @@
       "displayNameEn": "Flying",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "4843582cce7f909dad6f65e80692e4c8a489fa0012eeb35d781197030c98b056"
+      "sha256": "2c9c3ced9b98de6d26321e31dc17f494dcb022673c41442e25d21edae33a21b3"
     },
     {
       "name": "交通-打车",
@@ -2472,7 +2472,7 @@
       "displayNameEn": "Family Dinner",
       "category": "家庭",
       "categoryEn": "Family",
-      "sha256": "b70ee3d279038a481799743a67557564c9a87427aee693fbd2820fab04ac406a"
+      "sha256": "7a885603324e6ab2438881f161675ef2a9d0f65fc903bb50c0e471190eee71b7"
     },
     {
       "name": "家庭-陪伴孩子",
@@ -2504,7 +2504,7 @@
       "displayNameEn": "Feeding a Cat",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "703b3a43d9078f813f216999f665cca6beffe5a5f47ed0c0be211f7d443ab957"
+      "sha256": "3e5b40bc7d4e7edd713595bcf7920c9285e909f21a2134b86568a522e98e3f9d"
     },
     {
       "name": "宠物-宠物看医生",
@@ -2520,7 +2520,7 @@
       "displayNameEn": "Brushing a Cat",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "b872ba389c16fd8af11a2187f7b7e12fa0cfcf3bb5c38453671817d14331170e"
+      "sha256": "213e1ba4bb482d226709e447ade5e7773fd0d39f546df263fc170f8052388b1e"
     },
     {
       "name": "宠物-清理猫砂",
@@ -2552,7 +2552,7 @@
       "displayNameEn": "Amusement Park",
       "category": "娱乐",
       "categoryEn": "Entertainment",
-      "sha256": "3286fdad8a122108f1bcc8e21cbb73a5e1d2ac8d5147153cd890ab67ae369c17"
+      "sha256": "02b9281b0c43f76a3b25e8317fc1863dc5639067bc566b0399ab3625d8f8413e"
     },
     {
       "name": "娱乐-泡温泉",
@@ -2560,7 +2560,7 @@
       "displayNameEn": "Hot Spring",
       "category": "娱乐",
       "categoryEn": "Entertainment",
-      "sha256": "9a9e97fee204ede30026568b1d3f9fd22b60f6ea660c639737748f48aa0a3d0e"
+      "sha256": "d682baadb7f8d608e004b1dc7f04d66fc66f991518a861536fd776dade819c49"
     },
     {
       "name": "安全-急救包",
@@ -2568,7 +2568,7 @@
       "displayNameEn": "First-Aid Kit",
       "category": "安全",
       "categoryEn": "Safety",
-      "sha256": "5baa23e29fcf550173f7e9a17f5d2795346543746a9527fe5a9f65e1c87c7447"
+      "sha256": "8f7d73f33c962b5d1b7a8f868291bd911160db2a73405745f5ccc5f6305bfa01"
     },
     {
       "name": "安全-消防演练",
@@ -2576,7 +2576,7 @@
       "displayNameEn": "Fire Drill",
       "category": "安全",
       "categoryEn": "Safety",
-      "sha256": "5da1e0cdb51527b42c36a115ca0688b168fa338b5a5a59130714207a69d86c6f"
+      "sha256": "06359ec83565d2577b044d82dcd315aada326bae531f64a59c5cd4d0f30cf639"
     },
     {
       "name": "安全-地震避险",
@@ -2592,7 +2592,7 @@
       "displayNameEn": "Checking Doors and Windows",
       "category": "安全",
       "categoryEn": "Safety",
-      "sha256": "f2ea950ecaf5798b7b171780c295a8acb82cf04b8aedeee8df2e8a6bafab1b5b"
+      "sha256": "78583e925229f5da237e8f52f2d48b8ff53dee880b7bcd3ba0c8e2f960ae10ac"
     },
     {
       "name": "育儿-喂奶",
@@ -2600,7 +2600,7 @@
       "displayNameEn": "Bottle Feeding",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "05b75632e94c1e0770f7bd433dce717124454a774c4b79c29ec3a3052c8873ae"
+      "sha256": "58125593da8c6cfde281132b5411240112c1cfe9a5e42a0157e3e08adccacf87"
     },
     {
       "name": "育儿-推婴儿车",
@@ -2608,7 +2608,7 @@
       "displayNameEn": "Pushing a Stroller",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "5ed15928b8bfe1f32c9fb1bdaac5269863333c3545f7513a1e0c2e0396b6eaf7"
+      "sha256": "af75ee802f619d4001173672e448312fecd4fd335c617c15b6a9afb98b0a14eb"
     },
     {
       "name": "育儿-亲子阅读",
@@ -2616,7 +2616,7 @@
       "displayNameEn": "Parent-Child Reading",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "56e5002e44fa010f501dad32eae167d65834a399c9156ae7314c0a08b601324c"
+      "sha256": "c630d39e3aa24c6de811fd054eb8df19ff7240324b695edebfe02e8e26e2712d"
     },
     {
       "name": "育儿-接孩子放学",
@@ -2624,7 +2624,7 @@
       "displayNameEn": "School Pickup",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "0ed9a8eb1c961a16b1a9cad4423265c593ab0d63ed441aeceb932cdbfbb556cb"
+      "sha256": "bba0b008201a25ff960e49f1c01f61d2ac5743fb1134fe2944c15b5c42e44c0b"
     },
     {
       "name": "公共服务-寄快递",
@@ -2648,7 +2648,7 @@
       "displayNameEn": "Community Information",
       "category": "公共服务",
       "categoryEn": "Public Services",
-      "sha256": "d688a05dae6f33400249c306ca001c79a9adec0261091c75319f96485042c8bf"
+      "sha256": "a11162622c0ce3905bb62d2f157ab5a93c8b19270656583e9e3d534668d34e40"
     },
     {
       "name": "公共服务-图书馆借书",
@@ -2664,7 +2664,7 @@
       "displayNameEn": "Community Volunteering",
       "category": "公益",
       "categoryEn": "Community Service",
-      "sha256": "0a663326ab4aac97b52bc022caccbd1c51b04a5d96e2207c10627731ec488898"
+      "sha256": "c9d53f2c6d3bc7647fccf0d32b627fe57007515c11b7c81730ad9f22a050a6a1"
     },
     {
       "name": "公益-捐赠物品",
@@ -2672,7 +2672,7 @@
       "displayNameEn": "Donating Items",
       "category": "公益",
       "categoryEn": "Community Service",
-      "sha256": "01000ad54d1aeecc3a4e5fcfce3712bc6e7d5c7da97af67505a1404129c0e87a"
+      "sha256": "dd090a88f8d241aeb7d2dc751be3fcecff33ebdfa72c2bd5a2d7858722596be1"
     },
     {
       "name": "公益-清理公园",
@@ -2680,7 +2680,7 @@
       "displayNameEn": "Cleaning a Park",
       "category": "公益",
       "categoryEn": "Community Service",
-      "sha256": "4ae17fe3dad0eb3737cee40f23e2a99f03aff1c0ef36055779c2c60fecab06a5"
+      "sha256": "50518bd14c528cee8a580ad60530b409ec753a720b2220f73129b65dcd715d86"
     },
     {
       "name": "公益-帮助迷路者",
@@ -2696,7 +2696,7 @@
       "displayNameEn": "Face-to-Face Conversation",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "4fe63ef8afbe0e2c1196d3d59b4f2fb566337d4b212097f67001db9c551c838b"
+      "sha256": "0725a141fb4cdecb53c555252667573c1cc7496bd1b914518278397f60eec256"
     },
     {
       "name": "天气-高温防暑",
@@ -2704,7 +2704,7 @@
       "displayNameEn": "Heat Safety",
       "category": "天气",
       "categoryEn": "Weather",
-      "sha256": "253aeb27576b13aac192d0ddd5075082bf09748456d9c5ea050a915781538a51"
+      "sha256": "1871c9dec8bf8c4d4c4c6278d7988c48043a380235f95b07f656ba1d3001cd2e"
     },
     {
       "name": "天气-大雪出行",
@@ -2720,7 +2720,7 @@
       "displayNameEn": "Strong Wind",
       "category": "天气",
       "categoryEn": "Weather",
-      "sha256": "cc21487ddcf3115cd94a435a3aa42c72be88936d806b9c36fd38617e6bf68cf5"
+      "sha256": "fe8872a4b3b42b80626acc96d7ec3204db9238bc3e523a9146c22966b9b0699d"
     },
     {
       "name": "天气-空气污染",
@@ -2728,7 +2728,7 @@
       "displayNameEn": "Air Pollution",
       "category": "天气",
       "categoryEn": "Weather",
-      "sha256": "24e77716d0d47006de49b270b5a4ee477ec2108d8b622b8d1670b77ac94b661b"
+      "sha256": "72833eaf08829d6626a54d6255ee0500abf6d215a93bca127a9b1ec0eda4c808"
     },
     {
       "name": "交通-乘地铁",
@@ -2736,7 +2736,7 @@
       "displayNameEn": "Taking the Subway",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "6f53b72b5d3655b3e6ba321811afe38573d02f2d0badfe69ab3c949624278ca2"
+      "sha256": "71327d778f31a527312cda62033a30cc42fa89eebc5705a807d1fa2313001f91"
     },
     {
       "name": "交通-停车",
@@ -2744,7 +2744,7 @@
       "displayNameEn": "Parking",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "7bd41bee8593be1112ed16d9862b50b5c66c3e7efc4d264e1d14751f832d3c8f"
+      "sha256": "f7ccf9a27c7867a86cf8c5f8dea676f34d1f902ea0d5d1277a101625b98b2198"
     },
     {
       "name": "交通-车辆充电",
@@ -2752,7 +2752,7 @@
       "displayNameEn": "Charging the Car",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "dc559f6ab6e6d349427a446e8f73f24dc3c4a1b80809cba231f078a45a65c467"
+      "sha256": "c2aeefe735d9f08e7c2f4696a635b022d8c189ddbf43ad85836ac1a4e854ada8"
     },
     {
       "name": "交通-车辆加油",
@@ -2760,7 +2760,7 @@
       "displayNameEn": "Refueling the Car",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "f108544065f4d898923e3002f95930c25f8e09620f27e53930cb273d7ae5ca7c"
+      "sha256": "a81b5dd5629cdad689312c9973b03601e53130ec00a971cfbcab6a6448446f3d"
     },
     {
       "name": "交通-骑车通勤",
@@ -2776,7 +2776,7 @@
       "displayNameEn": "Applying an Ice Pack",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "65f03ddd54d3cf940367b2f56ca3f68c2278eb40ef79e9a9c77056fa967fbbfb"
+      "sha256": "f80b907a0fe37e5bf462c65a7a623ebf3ae727c857f9d621d00daa263edabecc"
     },
     {
       "name": "健康-午睡",
@@ -2784,7 +2784,7 @@
       "displayNameEn": "Taking a Nap",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "1f0b4d76df8a14767da96472351deedb966fbbc4a8986ff3fc54e1debb9e8e6c"
+      "sha256": "67b617bc86d35b11be66028f830b980eecd44d167fe2d35efcd44e4991051525"
     },
     {
       "name": "健康-喝水",
@@ -2792,7 +2792,7 @@
       "displayNameEn": "Drinking Water",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "2873857da70014a46690d01a652504014c1aaba9e402156c4733c76260c24341"
+      "sha256": "02dd8497b0da44af4134d0be802d95a54b09dd44895e4e45a2d30c65086e1d8e"
     },
     {
       "name": "健康-工间拉伸",
@@ -2800,7 +2800,7 @@
       "displayNameEn": "Stretching at Work",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "56787d088ca3269c610c08bd3a5f79dea45079c509485aec46ede0feaffca14d"
+      "sha256": "e336082ecf9aa31fbf761f8cf34ef362826401edc39e6d5528891fbc4b44ee1a"
     },
     {
       "name": "健康-拔牙后休息",
@@ -2808,7 +2808,7 @@
       "displayNameEn": "Resting After a Tooth Extraction",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "3d78eadfd2852f2f5a8c86ccd74bcc879b66729b59d8a9eac06231c8109beea1"
+      "sha256": "3573f2258bad4252127ff27f9bd8931d997aca27ea0a9a186346dd128b13fa10"
     },
     {
       "name": "健康-测体温",
@@ -2816,7 +2816,7 @@
       "displayNameEn": "Checking Body Temperature",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "35d35f7ac91a062f1fe67077a8b5ebef5ada2498adb4d69e60a1d41b0e719c5c"
+      "sha256": "538e0310201afee2dca46dfb3015606c4277dcd9258704c384e697ccdb882ecb"
     },
     {
       "name": "健康-测血压",
@@ -2824,7 +2824,7 @@
       "displayNameEn": "Checking Blood Pressure",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "1a56ca604d7a4b33191257071ac83a64a8b40ea9657f14b038b708c217f91018"
+      "sha256": "26c711f48906157e04fac5367327b75939c1e7d47f64c55bb193a833529b90ea"
     },
     {
       "name": "健康-涂防晒",
@@ -2832,7 +2832,7 @@
       "displayNameEn": "Applying Sunscreen",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "67690e76c8e2add4829b5b1e3ac49a0b217a8314ed31c5cdc8b6d6c1cdef7ac0"
+      "sha256": "be68a70951ed675322edd22c46345de18981fc266de5f4c6a95921d2fc92e7a1"
     },
     {
       "name": "健康-热敷",
@@ -2840,7 +2840,7 @@
       "displayNameEn": "Applying a Warm Compress",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "3edcfe116de3cbf0392f88bcc02aa1f15b1808518e88a1e4fdca28555c41d854"
+      "sha256": "6d800bc3664a0d127e643a46a1ee079ace9cae20969e2d6027fa022985333821"
     },
     {
       "name": "健康-看望病人",
@@ -2848,7 +2848,7 @@
       "displayNameEn": "Visiting Someone in Hospital",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "53bd17dc9dc9f6cd5b689d8aa3b51760354e5256df6b93bf3c9ef5b0356485e9"
+      "sha256": "55f2c9d26a2e8271905c5400fb699de774910e6540dd7161d2670b12bd54b033"
     },
     {
       "name": "健康-眼睛休息",
@@ -2856,7 +2856,7 @@
       "displayNameEn": "Resting Eyes",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "f940a343a26f2b949a84ddb06789cf54f957a265726201a67673acab7fb3ed72"
+      "sha256": "d696adc323e016ce44eb5f758367c158070d4922d0c7fbdeb2e89129df58b0ee"
     },
     {
       "name": "健康-称体重",
@@ -2864,7 +2864,7 @@
       "displayNameEn": "Weighing Yourself",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "094913ee75916db5c71771865c347e45c74491cf439b2acdd666cb95c9f27471"
+      "sha256": "0a411d242cbd8b464cce48c2d1cd387a557b28d1025669530355804f7c34bc92"
     },
     {
       "name": "公共服务-取干洗衣服",
@@ -2872,7 +2872,7 @@
       "displayNameEn": "Picking Up Dry Cleaning",
       "category": "公共服务",
       "categoryEn": "Public Services",
-      "sha256": "5e5792d0b6e67aa13fe994e89d1ccee3a8b42eb6d61166a5b6226435039ea20a"
+      "sha256": "02e62985c5f3af06f1281c58d109d3091f45cdcd0b1d0da893716a52c00dcd31"
     },
     {
       "name": "公共服务-自助打印",
@@ -2896,7 +2896,7 @@
       "displayNameEn": "Listening to a Podcast",
       "category": "娱乐",
       "categoryEn": "Entertainment",
-      "sha256": "4090d13ee5e5fc1e248cccc6d296221fcbba881566f5f50556803f6b57bb8a9b"
+      "sha256": "0e3e43400ff2578cf8b9acbca9326f8b79c8d8d728072db9b8d94c63d15913a0"
     },
     {
       "name": "娱乐-拼乐高",
@@ -2904,7 +2904,7 @@
       "displayNameEn": "Building with LEGO",
       "category": "娱乐",
       "categoryEn": "Entertainment",
-      "sha256": "6c6044ff7a2806c990f3f1f705cb65361b6166892bd22f372b11c9c2a47c52ea"
+      "sha256": "3b7c5930952df08a3138b4555b7153bd49b11003dea13bbba28551f12da79f3a"
     },
     {
       "name": "娱乐-放风筝",
@@ -2920,7 +2920,7 @@
       "displayNameEn": "Practicing Speaking",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "9614ea9ebc5582c8f58cdfc36fbc0402791c044d94139c94b0d3fbda1df9709b"
+      "sha256": "50c9b1674051e0db29e4eda219905c2f2f349f0968607dee6eef8aa085f2c07a"
     },
     {
       "name": "学习-练字",
@@ -2928,7 +2928,7 @@
       "displayNameEn": "Practicing Handwriting",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "4e396e437ce47f87e6f805237170cd85518971ecd7a1f44eb7d53f3d5026c6bd"
+      "sha256": "43f7e88bbeffe16f78e6338c7e47b1288661b2fa9af2fbd70f73afc30e727515"
     },
     {
       "name": "宠物-喂狗",
@@ -2936,7 +2936,7 @@
       "displayNameEn": "Feeding the Dog",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "efb8d0b7dd8489fe6c71e6701b4051de71b77ce9a30d321ddc1be8ea97508c9a"
+      "sha256": "1c007fbec22ff94b3b45c536e2b06d818b5cc0184d954392a94a4e89f39747e0"
     },
     {
       "name": "宠物-清洗食盆",
@@ -2944,7 +2944,7 @@
       "displayNameEn": "Washing Pet Bowls",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "c71740e81b83239b58b45658e15ba57f8886ff6039bb1788885060b8a922c2e4"
+      "sha256": "acc79679dadc23d062223299814577baf1b3f8d11e1e31b203762f1964aeef26"
     },
     {
       "name": "宠物-给宠物剪指甲",
@@ -2952,7 +2952,7 @@
       "displayNameEn": "Trimming a Pet's Nails",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "4fb1822fb6d3fb6969adb7fc3bd0606b592df3207fd4502ae46174290fd44fa8"
+      "sha256": "2b967a48e3ca3752afc65d83232b36dd40098f4ffe4af143fb63b672c7ada650"
     },
     {
       "name": "宠物-给狗洗澡",
@@ -2960,7 +2960,7 @@
       "displayNameEn": "Bathing the Dog",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "985bddd1dc1ea4cdd520c07aaf794ddc2155c721fdf6d486dfc0dd469d1af0ac"
+      "sha256": "74bec23a6c05d628991be1c5819e203e47c44196fd016583c84c00c78f2ba580"
     },
     {
       "name": "宠物-训练宠物",
@@ -2968,7 +2968,7 @@
       "displayNameEn": "Training a Pet",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "19ec1b2c6ae50cdf180f1296976e1e9eba7b7220c6445e3a4a26334e8a716eb9"
+      "sha256": "05e3b68ee3aee0faf3bbea47bc1ff28c8c9b463410d8c67643dbaea6d1150d9c"
     },
     {
       "name": "宠物-陪宠物玩",
@@ -2976,7 +2976,7 @@
       "displayNameEn": "Playing with a Pet",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "b943ff29a3c60d53fd74f229322b965bc99159d922317128e714c8494fb91714"
+      "sha256": "f3096f9baab125ad323b8cb4cda834aade0bc1f2ac70ebe15ec38af674226628"
     },
     {
       "name": "家务-倒垃圾",
@@ -2984,7 +2984,7 @@
       "displayNameEn": "Taking Out the Trash",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "61afd4f9f07d3d96a06111621ea4c0a36254170ee4728a138144935e463df317"
+      "sha256": "83ed80727d5d7484dcb0536fc7269d3eb5d1decf7c32dd2d0e57e5062cec82b7"
     },
     {
       "name": "家务-叠衣服",
@@ -3008,7 +3008,7 @@
       "displayNameEn": "Sorting Recycling",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "2f31fa691f95ac334eadde50e14752f36b0218cea4956f47b175f87c7a6f9bdc"
+      "sha256": "c159720e54fd20c6c00ccb745aa11bde01031bf6368f1e599df061102d65d46b"
     },
     {
       "name": "家务-拖地",
@@ -3024,7 +3024,7 @@
       "displayNameEn": "Changing Bed Sheets",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "219f54657dffb8243269fd2b69efa0a9ec7d43e1f85b1265d934c75aa945d7b9"
+      "sha256": "343b1a2898bdaeda611424f97d092244c702493cec788bc193744c7f0782c2b3"
     },
     {
       "name": "家务-换灯泡",
@@ -3040,7 +3040,7 @@
       "displayNameEn": "Wiping the Table",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "82f9c8d63e4123cfb972da6a40b7492d5c011b3eb63bbe0fe7d3a761ee61d831"
+      "sha256": "47f7e0059ed150bb4f89c4f80729c6ac334aa83605c53c1adc0ac1e2782cf884"
     },
     {
       "name": "家务-擦窗户",
@@ -3048,7 +3048,7 @@
       "displayNameEn": "Cleaning Windows",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "dc2470791b23f0b7782723e6eaf3280ca164a84bdb4dde82ce5a94aee45637a1"
+      "sha256": "72bbdb90aca739486bbbdefbd6871dbefab931a9686c525783325a5895662dd6"
     },
     {
       "name": "家务-整理书架",
@@ -3056,7 +3056,7 @@
       "displayNameEn": "Organizing a Bookshelf",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "1c049c6078298f6fadb56d6829d14c3668379a38c628cbc7926c718c1b9e7cb4"
+      "sha256": "65092117849608dd8f5f02d92b874fe342884fe6f7275b2a47dbc4933e751784"
     },
     {
       "name": "家务-整理冰箱",
@@ -3064,7 +3064,7 @@
       "displayNameEn": "Organizing the Fridge",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "0c5f82ea293832bc15ba4b043af63bc0f1bdb5e8dd6c92e3b9bb694f1965ea63"
+      "sha256": "7ee1da13ddfc8cb849d38680db4b2ec6292823958faa0125d29675a0dd4b8be0"
     },
     {
       "name": "家务-晾衣服",
@@ -3088,7 +3088,7 @@
       "displayNameEn": "Doing Laundry",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "17470834c068f901dde793c27241efe26a6559850c4a9722922d63bfe7d8e304"
+      "sha256": "16469aa94e911bcfa32f4a31cfe63036133e07bd7db344bbb36251412890ab22"
     },
     {
       "name": "家务-清洁卫生间",
@@ -3096,7 +3096,7 @@
       "displayNameEn": "Cleaning the Bathroom",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "83706b760d2dabe89096baed88e455c6f90c4be664a9a390449720bf866e5ed4"
+      "sha256": "b00043807d52b952caa3ee8bd7d7d1b7e51eb40bd6693abf482f4a391ef9a04b"
     },
     {
       "name": "家务-清洗空调滤网",
@@ -3112,7 +3112,7 @@
       "displayNameEn": "Cleaning Shoes",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "c7e0f58f39ea9cdbe2881ebe3eebada209a057b5f7bbec163bf3332d5c4686a8"
+      "sha256": "dd0bf5cbddd7b2f0a0dcf241766cdd6ab5782c39268f7e06b09c12dff51789f6"
     },
     {
       "name": "家务-熨衣服",
@@ -3120,7 +3120,7 @@
       "displayNameEn": "Ironing Clothes",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "14ff85401e4790c4a82098896f29606dc9a750f63f6e213b5c0dc8b340efca91"
+      "sha256": "ad244970aa50eddd20ca9c0c59e09e35a6be7dcc82a705b09b7577fae726b1dc"
     },
     {
       "name": "家务-疏通下水道",
@@ -3128,7 +3128,7 @@
       "displayNameEn": "Unclogging a Drain",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "f3a207a27a1236ff33b565d62cbd76a613cc1ae2c33ea319b5fa572d66d309f3"
+      "sha256": "8d4ab405080817bfcfbb5e688a19bbba36bb557d021fef09dff9a52daeec6649"
     },
     {
       "name": "家务-组装家具",
@@ -3136,7 +3136,7 @@
       "displayNameEn": "Assembling Furniture",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "491f537db098e0fe8bef5a639cdeccb272fb0eca2e5fac50265039429ec9912a"
+      "sha256": "1e78847f819a5ccfee6ecadb8bf7c2f85fd0b372fc225b053a6d5c382fc3f460"
     },
     {
       "name": "家庭-探望父母",
@@ -3152,7 +3152,7 @@
       "displayNameEn": "Picking Up Family",
       "category": "家庭",
       "categoryEn": "Family",
-      "sha256": "bd3feaeeff186566eb11b85fae9d176054b68cc9abe205efd032753e1a28d04d"
+      "sha256": "0a5a4e2f053d8f6c99075ab3146238688f91d8fe1448292623cf64a935cac219"
     },
     {
       "name": "家庭-整理相册",
@@ -3160,7 +3160,7 @@
       "displayNameEn": "Organizing Photo Albums",
       "category": "家庭",
       "categoryEn": "Family",
-      "sha256": "4f1db58c0b1f82ee3d2ec3830370a4fea9fe93d2e42ef5d365aaf469bc6b66fb"
+      "sha256": "f2aa68dd99f36b53485e7fd12ad3d26020c31d4e7af6f984ac13b2fd01b6c598"
     },
     {
       "name": "工作-做演示文稿",
@@ -3168,7 +3168,7 @@
       "displayNameEn": "Making a Presentation",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "d269cf6f7481adece3d422cfe690fc0bf3661eae94e8a0e1c0f9603a9ec90392"
+      "sha256": "dbb640e8f5771fabde8b7d10928be4ad4ab3f3e27ae0f87dd8f8299cae568331"
     },
     {
       "name": "工作-写邮件",
@@ -3176,7 +3176,7 @@
       "displayNameEn": "Writing Emails",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "74b7020454287fa11d6b9c3343133b96ddfaa17528028cf14c9e927dff062c06"
+      "sha256": "4a44555de569a3e50030910ca50f5e15fbfec7a6da20c03846bec67390474589"
     },
     {
       "name": "工作-剪辑视频",
@@ -3192,7 +3192,7 @@
       "displayNameEn": "Talking to Clients",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "c4058bf6d3c700e71c0d052dddb38002664786ba1ad57b8b88805ea9cc86450d"
+      "sha256": "23a97dc0092d49d628722d995420e45aba8cefaf49df999cabb65a0156958937"
     },
     {
       "name": "工作-录制视频",
@@ -3200,7 +3200,7 @@
       "displayNameEn": "Recording a Video",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "9a41436a61f3a5c1964dc154788b9f11f72ec913a53508fce79e4b5049fb2a32"
+      "sha256": "b72d32306e367550a25a4bbe7414fb33c57c666e35f6ba764374796ca1cad7f6"
     },
     {
       "name": "工作-录音",
@@ -3208,7 +3208,7 @@
       "displayNameEn": "Recording Audio",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "e7b32b624155a214725489e79fb00b93c5f72c1efd78d8a5534f61fb15a2da89"
+      "sha256": "0c2eb86090ebb919ff88c4c4177fd76839ceddc051d557c04f01e9232e3ee824"
     },
     {
       "name": "工作-数据分析",
@@ -3216,7 +3216,7 @@
       "displayNameEn": "Analyzing Data",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "39f911a3e061e9abd789c7bc5a231b4b559d1964686a9fe820b08d3d2d2f0c61"
+      "sha256": "1e9b066a9ad22c7447e800d78ca29baa4296af980ebd827a23acb96895af0870"
     },
     {
       "name": "工作-编程",
@@ -3224,7 +3224,7 @@
       "displayNameEn": "Coding",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "c0588904a1f9955185d8461e35ea5314d94530fe03df87626de6aee43aecfde1"
+      "sha256": "64cf87580a6b3f5f82365fb5a50c480502384ad1f724d4e2ee161882cbdc5235"
     },
     {
       "name": "工作-调试",
@@ -3232,7 +3232,7 @@
       "displayNameEn": "Debugging",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "fc491a4b92e0f66fd1eeba0449a8f52f31d089d77c0a8aaaf7fc99fa78433fc2"
+      "sha256": "56a69e3f843b3b1e7d1fe46169134d84405b95176dab9bc0b35aa13113fd3a64"
     },
     {
       "name": "工作-远程协作",
@@ -3240,7 +3240,7 @@
       "displayNameEn": "Collaborating Remotely",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "68fad264cf5d84cccc975311e0663ca6656e1aecc442d4b7a12dafdcebc44faa"
+      "sha256": "ae2679f22a63f7897df4b064823da612ca0bb266529aa2056dbcf7977779904c"
     },
     {
       "name": "工作-面试",
@@ -3248,7 +3248,7 @@
       "displayNameEn": "Job Interview",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "a313eeb90a6e1e22ecdada82dd0c0a987b6ed8f695a059e0fe902826c02919d6"
+      "sha256": "982a9d01f141cc26690eeb4e2921ca4800340b1ec70bc58cc1f31a8d91e709e6"
     },
     {
       "name": "旅行-收拾行李",
@@ -3280,7 +3280,7 @@
       "displayNameEn": "Pitching a Tent",
       "category": "旅行",
       "categoryEn": "Travel",
-      "sha256": "82338cde83cff1707bdd32f8cf4fff9e1956b958715ee998e13def4a054026ad"
+      "sha256": "940575045a0eb978d9bcbf842c44bb43f92fda78a2c491091f1b03d8cb1352ec"
     },
     {
       "name": "生活-买花",
@@ -3288,7 +3288,7 @@
       "displayNameEn": "Buying Flowers",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "cf91f058f90bd789c3cfd079266fc80974d07740ea2a5fa337dc16adc4750c54"
+      "sha256": "59afda8190af314c3f09953c0c1d014f5bced2cae5069f7a30c75960fd9ac792"
     },
     {
       "name": "生活-买菜",
@@ -3296,7 +3296,7 @@
       "displayNameEn": "Shopping for Produce",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "16c20668d9d083d4d9792229151e3a0c66c31549c24abe59c05a7a77c7663b5a"
+      "sha256": "4b92a0e25ba93dc5c56cd1f2a44065df37c98ca73214ec77d902e09275d12f43"
     },
     {
       "name": "生活-修手机",
@@ -3304,7 +3304,7 @@
       "displayNameEn": "Repairing a Phone",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "a4d8c44a71a870efd543a500acdc6037afefa7576d02a6b782aec3994c6cb09f"
+      "sha256": "f823308c206d6e9d5ad02473fd85af8a815f26465aec90ddcd638d27fae22257"
     },
     {
       "name": "生活-修自行车",
@@ -3312,7 +3312,7 @@
       "displayNameEn": "Repairing a Bicycle",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "48e3e804235b2fb3cc2902debc4e9ed718b832951c2a559966ab20c9b9bff4f8"
+      "sha256": "be45526d89d9c03188e7167f4f06d4555da521f59f7f2c90704ba6aa945332cf"
     },
     {
       "name": "生活-取快递",
@@ -3320,7 +3320,7 @@
       "displayNameEn": "Picking Up a Package",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "1f6a82d7ca5a3a73c2cf889863090f74ea9ee8ef5f572ab1d81216c58ee56ada"
+      "sha256": "d9f9657cb45d728d3049a75c897bd87ff2deef8b90e16031b69a623c1133527c"
     },
     {
       "name": "生活-拆快递",
@@ -3328,7 +3328,7 @@
       "displayNameEn": "Unboxing a Package",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "9e2efc0d26ea0ee652d41403675cd5b3a1b507d2b314037cb7da4abd5405a471"
+      "sha256": "b94750c6066c3e7d567f7ec77ada9b95bc32fc9995047c72fe6f68677a9847c7"
     },
     {
       "name": "生活-洗车",
@@ -3336,7 +3336,7 @@
       "displayNameEn": "Washing the Car",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "46fa52726d420ff63253fc2463f828674d387094161517bdf680d098b20476b3"
+      "sha256": "4ba784c679b3124e549d7c66f9d7d299134197e7dacfeff1c85efb6913a611fe"
     },
     {
       "name": "生活-理发",
@@ -3344,7 +3344,7 @@
       "displayNameEn": "Getting a Haircut",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "521e020e531f2bc5ea36054a4ec32c0e56f2cab0de665037efc481df66c5cc53"
+      "sha256": "bde5d9659d548a0dc7991aa121bc498e67adb979af0ba3280999860b2b43583f"
     },
     {
       "name": "生活-超市采购",
@@ -3352,7 +3352,7 @@
       "displayNameEn": "Grocery Shopping",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "e414760edbf1508e365e163ca4f97ffa7f83fa6b11fe7fb9fd8aa0c585193503"
+      "sha256": "a2d1ef3057370cf59e6a4f59d533b9c6505a637d6b3e8a4917a58d638c696130"
     },
     {
       "name": "生活-退换货",
@@ -3376,7 +3376,7 @@
       "displayNameEn": "Talking Things Through with a Friend",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "b3cb78d2e95d1f700f837f8b70e4782c328efb18f2b67d4be1a7239f6f15f976"
+      "sha256": "8e0dc3094a83229d9e858ad5c9062ddba102af69e1ba1ffd30accb96671840af"
     },
     {
       "name": "社交-生日庆祝",
@@ -3392,7 +3392,7 @@
       "displayNameEn": "Soothing a Baby to Sleep",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "c85f52955fa4274eb6b6dd2493abea5c1f60c4ef50955e9428ebd87f675a9fae"
+      "sha256": "c396976d106d753f38387faa36171b85477d67455c32da7eab598740aa066d66"
     },
     {
       "name": "育儿-换尿布",
@@ -3400,7 +3400,7 @@
       "displayNameEn": "Changing a Diaper",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "f0c7ea43c4a53d771f641a479a2cee9967c18391a232cfcfaab72df65ed4c1be"
+      "sha256": "9efb4acf4623c645d287a6eb3cc24b8a401eaa6a1e09b764998bbe5216523a1a"
     },
     {
       "name": "育儿-给孩子梳头",
@@ -3408,7 +3408,7 @@
       "displayNameEn": "Combing a Child's Hair",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "6f9f9f02208a7f59af36a7f2b55d0651ccdc05a620ee9361d46ba761f4cbb980"
+      "sha256": "f70ddc17323c0239fb65bc8e9cd62bc60a698e8d7480a932a1a58ede07357ed9"
     },
     {
       "name": "育儿-给孩子洗澡",
@@ -3416,7 +3416,7 @@
       "displayNameEn": "Bathing a Child",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "47e5c282f0a2ae378d7c98a94adb4a55311a4c30dd5f8b246e127d1305061c92"
+      "sha256": "e3456b42ce3ba3efa0f7e2e0d7c682d1c8f9444bfa0b221ff8470369d26eb8f5"
     },
     {
       "name": "育儿-辅导作业",
@@ -3432,7 +3432,7 @@
       "displayNameEn": "Playing Blocks with a Child",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "e33dbadb04534bf672871f5377943f75e0aaa58961c2df23936b12e7ce38dbb6"
+      "sha256": "0393f04235b3ba2366614e5e61972d6f3686428b8e484acf20fca36693964a9b"
     },
     {
       "name": "育儿-陪孩子画画",
@@ -3440,7 +3440,7 @@
       "displayNameEn": "Drawing with a Child",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "261ae3a68a78fc8b8952228c73625ae6d028f81f10579eb11534ab1275356857"
+      "sha256": "aa3b954a2c40f6cbb5159e7381f570bfa4c46f763e2034b1c6b53a2d8549bf55"
     },
     {
       "name": "艺术-做陶艺",
@@ -3448,7 +3448,7 @@
       "displayNameEn": "Making Pottery",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "ca93914a4e060b826add19a4f5f6ace7ab555a4e5a0cd8d6e2df9588e38374e3"
+      "sha256": "4af1045ff98ef5f6dbf9488e894b50ecee25f8dbc0baca1892a1df79b08c061a"
     },
     {
       "name": "艺术-弹钢琴",
@@ -3456,7 +3456,7 @@
       "displayNameEn": "Playing the Piano",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "d06157dc115fd6d82cc340858a43936c5bec660a1d5033aaf0624c8759cf8502"
+      "sha256": "6f55113aca0de35c2a079177f9f250c1a4a9943a34baefa10f6c4a03b29421a1"
     },
     {
       "name": "艺术-拉小提琴",
@@ -3464,7 +3464,7 @@
       "displayNameEn": "Playing the Violin",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "4b7625d53cf864e26b0af8bbf0c1d78a5fb22f5fc543a9ce9f78d3387787df8c"
+      "sha256": "c1994c475c77ad20ce4a31745d3876d58e020de26c85636586be8bae2ab77c00"
     },
     {
       "name": "艺术-缝纫",
@@ -3472,7 +3472,7 @@
       "displayNameEn": "Sewing",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "5438580de79b47f5c1cf91c7db26ff4088187ae67a89014f62fddeeaa67b056a"
+      "sha256": "f88823f82e8b95ea9cc8a7637af83debe63bbb1f9d90623fc0bbcbb7a4939d1d"
     },
     {
       "name": "规划-写日记",
@@ -3480,7 +3480,7 @@
       "displayNameEn": "Journaling",
       "category": "规划",
       "categoryEn": "Planning",
-      "sha256": "29c352e2f885b553ecbee8bbae1d8b2f89276fd479fe69a9e18e59b170cd76d4"
+      "sha256": "d12f1e0fe09e6cafc9b1f7391ba237238d05f905838288430fa1f0ce3686eedb"
     },
     {
       "name": "规划-制定目标",
@@ -3488,7 +3488,7 @@
       "displayNameEn": "Setting Goals",
       "category": "规划",
       "categoryEn": "Planning",
-      "sha256": "8d6c4e3e0b6bc859d375f4d21adf92ce26bed6a2156f36b47438d435d86b6234"
+      "sha256": "e6393b1ca57d4e7e4817986fafd420c167d447f3ecfbb30a18d5154cfb2148e8"
     },
     {
       "name": "规划-安排今天",
@@ -3496,7 +3496,7 @@
       "displayNameEn": "Planning Today",
       "category": "规划",
       "categoryEn": "Planning",
-      "sha256": "b1f49c8dc21b3c9a2bb2f6f5626594e704c924501963e92ff903beb3c6e71199"
+      "sha256": "56f2999ec5e656f5372f3147d70055c0a131bea360e55df1075a05a872569558"
     },
     {
       "name": "规划-整理待办",
@@ -3504,7 +3504,7 @@
       "displayNameEn": "Organizing To-Dos",
       "category": "规划",
       "categoryEn": "Planning",
-      "sha256": "a3960f98bf508c61b42fb0f9172f70b716ff3d44b234b050e928120aa9ce2691"
+      "sha256": "c2aca888093b0831136d96a218e7a96506c490d030f561f07d8c5663dd91007c"
     },
     {
       "name": "规划-每周复盘",
@@ -3520,7 +3520,7 @@
       "displayNameEn": "Canceling a Subscription",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "7ea562cee7adadfe7924f4e94253288aaecf09714ba3fb12dcb4943ff8bb1734"
+      "sha256": "de53b58b8a468a787b27bb26c25afc208e33873f2a2976a685a13056f3268d73"
     },
     {
       "name": "财务-核对账单",
@@ -3528,7 +3528,7 @@
       "displayNameEn": "Reviewing Bills",
       "category": "财务",
       "categoryEn": "Finance",
-      "sha256": "9feb18cb1de36d4235ba7f5795b88c60890064fab8306fc5f83e65eb982d9883"
+      "sha256": "561e370bbd4b409053e36d740adc1334fbd9ba01ca91438c859812c9ab900005"
     },
     {
       "name": "个护-修眉",
@@ -3536,7 +3536,7 @@
       "displayNameEn": "Grooming Eyebrows",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "69fa9440b3190929bdc896f180f5c95f593daa7fc70b173cbd33a1a2af87046c"
+      "sha256": "babc24305a9e88178304d518f5600329af15a16c39c73584df81d1c1a2d0839e"
     },
     {
       "name": "个护-吹头发",
@@ -3544,7 +3544,7 @@
       "displayNameEn": "Blow-Drying Hair",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "a556d565fb601503ef1229dc8d42042f2e43ea456b84a887290b64d4b6261472"
+      "sha256": "b19edabe958679cd1eac51cdf44fb9318caf5279c594e613fa2ae125998b47f0"
     },
     {
       "name": "个护-涂护手霜",
@@ -3552,7 +3552,7 @@
       "displayNameEn": "Applying Hand Cream",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "9eec852336b48de83f276df8fc3bcfcd79a58fec61e73f2148bffff4a9912fbd"
+      "sha256": "ecb295ffd6e5fcef1337818d1428eefb091013917e1cde62a2a73db23cb07648"
     },
     {
       "name": "做饭-冲咖啡",
@@ -3560,7 +3560,7 @@
       "displayNameEn": "Making Pour-Over Coffee",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "a2d8000efcea2f402a324458368cb2185684322acaea67d5eeb5ea915e996525"
+      "sha256": "85d14c7ed7c4a5f06e82cef94ba09b9aed52eac82819201c3529276d96637ff5"
     },
     {
       "name": "做饭-分装备餐",
@@ -3576,7 +3576,7 @@
       "displayNameEn": "Making Jam",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "10c0ddae61bf270b40b9c072024a60215554d61b9564837ce05a97e3f5890985"
+      "sha256": "97a378cc43293d3e4f9d8991b204461fe67b1fb5a4111527a501a62067de1ff2"
     },
     {
       "name": "做饭-包饺子",
@@ -3592,7 +3592,7 @@
       "displayNameEn": "Making Yogurt",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "b275df3de8649c2f7ea29e399d5ab2a3674fd326dd083e4c9efb3c162e3be49e"
+      "sha256": "930b4d2262532bffdae72f443635399f233a91b1a56cd75383f6e3d10cd84eb8"
     },
     {
       "name": "做饭-打鸡蛋",
@@ -3600,7 +3600,7 @@
       "displayNameEn": "Whisking Eggs",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "617765469f7617b0888761462c20733c822398e92ce6fa6f95717339a878f300"
+      "sha256": "ba08cdae45bb67a665e90c943cdbf5179ed6f153444d88a9b82a3ef5825d5e9b"
     },
     {
       "name": "做饭-泡燕麦",
@@ -3608,7 +3608,7 @@
       "displayNameEn": "Preparing Overnight Oats",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "2bb1b70151bc96abc14a11eb0e90ca59dc9ade7404f651b3ffe73270a07d8b55"
+      "sha256": "294095076c7e7ffd7d492aef7b97ae0700d814823a50dc35b54fdb55d6859cbf"
     },
     {
       "name": "做饭-洗水果",
@@ -3624,7 +3624,7 @@
       "displayNameEn": "Rinsing Rice",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "a248a638cdcabf986d8bcb108a28a8e906edb77d106bab0e4c92b3eebe96b399"
+      "sha256": "d38d3fac3dd61da25c48775a48cba6b11a22cbbe8dd0bc62b0099c0f95fdda89"
     },
     {
       "name": "健康-佩戴护具",
@@ -3632,7 +3632,7 @@
       "displayNameEn": "Putting On a Wrist Brace",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "d4b5ec188f78ff12df86cb1a2e0a9e78e7a9bf9042d87f2bd4e02102fab523d2"
+      "sha256": "95f63a8b89faf370590a8e30b17fe18b78bac731c46b040ac5ba4f5977eaa465"
     },
     {
       "name": "健康-使用牙线",
@@ -3640,7 +3640,7 @@
       "displayNameEn": "Flossing Teeth",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "73e8a636adc9ef3dfaf71b2b55f2861b21c210eba25cb3059b71b11b289ca198"
+      "sha256": "389c97f4a026cce8f8b5d15b991941fa762d5deb82ac131e23a96f0f25642259"
     },
     {
       "name": "健康-冥想",
@@ -3648,7 +3648,7 @@
       "displayNameEn": "Meditating",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "cbe49b691332d29884427520e57849f0a83786a93e15c6e69c237d09e6df99a0"
+      "sha256": "0f178e9c1e9f28d3c60898c6e122859eeb67b30d66b711d66e250d0e119aea20"
     },
     {
       "name": "健康-呼吸练习",
@@ -3656,7 +3656,7 @@
       "displayNameEn": "Practicing Breathing",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "6ce619f995ffc17c08ca4094635c4de1cad656444589ac62383e089dec1ee0df"
+      "sha256": "adbe552aaeba73bf052125ea9a9acaa07f499449d5d21a61aad0d4474aab62e1"
     },
     {
       "name": "健康-按摩肩颈",
@@ -3672,7 +3672,7 @@
       "displayNameEn": "Soaking Feet",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "f24c3a5d156e6b15bd33e659abbaf84a1f968670bc55636b2c507da43ae938cc"
+      "sha256": "ff49f6825381901c67555ebd94dd0d96202438ff805198aea53df1c0af148904"
     },
     {
       "name": "娱乐-拼图",
@@ -3696,7 +3696,7 @@
       "displayNameEn": "Looking Up a Word",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "0b16f5c6604c8c2129d4ee9eb0f3ebb99441b1941508dd612214a5d99264666d"
+      "sha256": "33217e4a3fc3ab2a155912c5f8e52dbb4384ed8c27403f6b3f7f4b893e8a884c"
     },
     {
       "name": "宠物-喂鱼",
@@ -3704,7 +3704,7 @@
       "displayNameEn": "Feeding Fish",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "af11ca9b8c4d92493adb41f122111a0585bd6203168e23b7a1d5f7c0527e6c52"
+      "sha256": "d539bb7a5dfc52a7884e8bdd7f089b2bb05a35b3a91ca2de3d3572ffe0e43b05"
     },
     {
       "name": "宠物-整理宠物用品",
@@ -3712,7 +3712,7 @@
       "displayNameEn": "Organizing Pet Supplies",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "17314b5d95564fee40aaa5ca88f42505bacb207ea84b162cbe2ae33bd7eb8632"
+      "sha256": "64f0fed9b52637df27fdf0938a7e78650bf8c342cc91ebe081387cdb735ac0a3"
     },
     {
       "name": "宠物-清理鸟笼",
@@ -3728,7 +3728,7 @@
       "displayNameEn": "Walking a Cat",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "a3f01d38c9e6ad11f8b99d039a040868ca4cf2ac475fc6df2c4b863763c3157f"
+      "sha256": "e6340ce1bde9510d27fba0969f8b2e4c9810b9273cdd5bfd41d1b77db334d477"
     },
     {
       "name": "家务-整理电线",
@@ -3744,7 +3744,7 @@
       "displayNameEn": "Organizing a Medicine Kit",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "e17555505f756d271edd2bc83f52616c0aad47519f8233b4fda9117c5197ef1f"
+      "sha256": "fdc66cc20b1aab7ff1a2e7d0e3362e5a13a5b963e79cb48f1ac5d50157a5fe72"
     },
     {
       "name": "家务-更换窗帘",
@@ -3752,7 +3752,7 @@
       "displayNameEn": "Changing Curtains",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "10d81f4e2d6a9af96f92f69427bf54d1388fde0185438d2b28bd33ea2cbf7c75"
+      "sha256": "f611d30eeb20e934f5c469995a125b25e14fe974f150cb068e1051d0467de8c0"
     },
     {
       "name": "家务-清洁微波炉",
@@ -3760,7 +3760,7 @@
       "displayNameEn": "Cleaning the Microwave",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "a65b12065fdcb858ee85076e231c1abf47d63b7491102a1f62c5c2b021ae7637"
+      "sha256": "5504221b4d89d5aa64aa59f0083061cacbe418144f80da573adbc86e1db9d5a8"
     },
     {
       "name": "家务-清洁烤箱",
@@ -3768,7 +3768,7 @@
       "displayNameEn": "Cleaning the Oven",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "a3832787e204b37f1ca717819cc049ef5bf77283455ea80f7c4fb8ea4be1a01c"
+      "sha256": "8a19c51863814c12d1b7b7b34036854e20b1a81cf9dd59a65ad62b664bb0976f"
     },
     {
       "name": "家务-清洁键盘",
@@ -3776,7 +3776,7 @@
       "displayNameEn": "Cleaning a Keyboard",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "91f195b599de60d58df3d757bfc60bcb6cd4c8b245133cbc76e2986ac622e7b9"
+      "sha256": "f49192d20886e5125e4497f1fb897d313e4331b505a24fc5844f6dd492ff6c37"
     },
     {
       "name": "家务-清洗水壶",
@@ -3784,7 +3784,7 @@
       "displayNameEn": "Cleaning a Kettle",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "513d0eaa88d4ed67fa82e1f779efdd5ab18cb0e6f27a5356de826a0fa91d6302"
+      "sha256": "2cbfc406a024cb24916555c95ec9eddfd4bf2da3025a542803b3786c233468e3"
     },
     {
       "name": "家务-给植物换盆",
@@ -3792,7 +3792,7 @@
       "displayNameEn": "Repotting a Plant",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "3cc2d060c577fe5a4ae505f16a733972758768d9d51aef513e9be7322d58d2c5"
+      "sha256": "1ad7703d6dd4379245860da90b5f61e9d91c34b23a532ab9684a6fdae50326a8"
     },
     {
       "name": "工作-备份文件",
@@ -3800,7 +3800,7 @@
       "displayNameEn": "Backing Up Files",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "22045a52bce09b346ec72d4c29f315a7d1ebe53665977736e2a52f19ff8d9786"
+      "sha256": "42e38bc8371a3deb418efec4706302a489eba3972f7742f7de3975dbfb9dc8cd"
     },
     {
       "name": "工作-整理收件箱",
@@ -3808,7 +3808,7 @@
       "displayNameEn": "Organizing an Email Inbox",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "fc025057efb9289b09009c7c33a0c5f8ff1d6948cbb04b05ee96e01ca8b78f5c"
+      "sha256": "05850b01b746844e73e01da2eb43c5ea14700025dbde4cb3b6300c0a4e8ebf3d"
     },
     {
       "name": "工作-绘制思维导图",
@@ -3816,7 +3816,7 @@
       "displayNameEn": "Drawing a Mind Map",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "bb2aa41385b72a7a0c6124b233a199f950198537d5e226b166bd1e5390c89b58"
+      "sha256": "abff15fc15f6674b131212c8422e50a5dd0349320716431633b03ffd1fe5c45b"
     },
     {
       "name": "旅行-托运行李",
@@ -3824,7 +3824,7 @@
       "displayNameEn": "Checking In Luggage",
       "category": "旅行",
       "categoryEn": "Travel",
-      "sha256": "ce5c4c739dccb36ae77c2ea07f5f53c8b0affe286f5616fe84e596c6096cd637"
+      "sha256": "edfe48b38994419ec21b5d0c70f3f53095eb3f93e4a496fb05de784f448ec9b7"
     },
     {
       "name": "生活-买电影票",
@@ -3832,7 +3832,7 @@
       "displayNameEn": "Buying Movie Tickets",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "988546209196c8af4ec496dec9f563099d10b07aaebed7153e64267401754a11"
+      "sha256": "adfa4fa7d4a912f396c9f9be310bd63646985365db84f2de119f85fd41f50d78"
     },
     {
       "name": "生活-挑选衣服",
@@ -3840,7 +3840,7 @@
       "displayNameEn": "Choosing Clothes",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "f2ae48669ee1e46e6c033817736862a49393f744e7d12c5c5231d30ca09fb688"
+      "sha256": "d51dd0fcee5629337306f4fcdacaec6e72e0702568c96954e9c9129635303cf7"
     },
     {
       "name": "生活-自助结账",
@@ -3848,7 +3848,7 @@
       "displayNameEn": "Using Self-Checkout",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "8c0e284ccd4e51402746418b711c74462421e181b456e8780620d5ce409aeaff"
+      "sha256": "d7ea38997f2977ae8bb3be1ff280ef0cf750d69920dd116f6490104c23ec2315"
     },
     {
       "name": "生活-试穿鞋子",
@@ -3856,7 +3856,7 @@
       "displayNameEn": "Trying On Shoes",
       "category": "生活",
       "categoryEn": "Life",
-      "sha256": "308cebe1716a649c3ae4cd71c10343b8f8771aeae5cda72f15db354e17b6f6ed"
+      "sha256": "a29df4868a94b0d9fec56b95281cd8b78fa1b52ea727a67db3ae6341027b4af3"
     },
     {
       "name": "生活-验光配眼镜",
@@ -3872,7 +3872,7 @@
       "displayNameEn": "Writing a Thank-You Card",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "51ac1797796c463df858716631f65945c1fe9d1611fdeed6e56ea356e427cc2b"
+      "sha256": "ba6944091cf7ead64ab46ad2f70a336959dd615cb58e142094f848a0eef6f7f0"
     },
     {
       "name": "育儿-准备午餐盒",
@@ -3888,7 +3888,7 @@
       "displayNameEn": "Measuring a Child's Height",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "c9e45937a7165be66f4530cfae38b4c69e1f9a5b55252044da17441e00658005"
+      "sha256": "f690a7fbc6390f3b127829512a99357804f7c94ffa00ed70e1cbd23cc3aef38d"
     },
     {
       "name": "育儿-陪孩子刷牙",
@@ -3896,7 +3896,7 @@
       "displayNameEn": "Helping a Child Brush Teeth",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "97b5003f04074999e9ffb098db1395f2fbcc9778056a16082e18abf14044016e"
+      "sha256": "4a3b4dc3170cd2cd19eb20ad45eda4f6f614bdf181bca400eddcf848b5c4c19d"
     },
     {
       "name": "育儿-陪孩子玩滑板车",
@@ -3904,7 +3904,7 @@
       "displayNameEn": "Helping a Child Ride a Scooter",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "2f06106d989e8a5f2985540f2a3352d4fac964cf92dd6e381a5d8f043e3e7c83"
+      "sha256": "5fab43fcb41e49115fee8e4815d988afb7b06412cc2c5081155a553c278166d2"
     },
     {
       "name": "艺术-做手账",
@@ -3920,7 +3920,7 @@
       "displayNameEn": "Folding Origami",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "8738a89a17878d1856ea23da2b63fdbeeecf71a2206ff06a51ab3f9aeb77bae4"
+      "sha256": "30758d71f63375ca91a7e5cb8775136ea75d1a83d1f173cfae21ab71290af166"
     },
     {
       "name": "艺术-织围巾",
@@ -3928,7 +3928,7 @@
       "displayNameEn": "Knitting a Scarf",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "2a24765a336dbaa71ac1905561acbb12706ec81151038d1bee37b42ab4ac3f81"
+      "sha256": "5fd6c5bbdc57821ddc199c1138553e2d06478c55469684f0a7e00cd01a32cda5"
     },
     {
       "name": "个护-戴隐形眼镜",
@@ -3944,7 +3944,7 @@
       "displayNameEn": "Tying Up Hair",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "daa2702e810fd6122a2887149a6834bb8f82264a7bd5503011be74945ac96834"
+      "sha256": "10979fce3ee09091903ecbcf85bb1bf97325535b6684b6ec9b402afc26003d41"
     },
     {
       "name": "个护-清洗化妆刷",
@@ -3952,7 +3952,7 @@
       "displayNameEn": "Washing Makeup Brushes",
       "category": "个护",
       "categoryEn": "Personal Care",
-      "sha256": "25607cfb1cd231396f2f9b8e576de0e54514e7a240c5d4fa9b1d0f1bc38f2a9d"
+      "sha256": "ddd0e3bb325a4e95ee1fa7da9aa43d2fccadc0e5a385012f8176a64a4c2dd5ec"
     },
     {
       "name": "交通-戴骑行头盔",
@@ -3960,7 +3960,7 @@
       "displayNameEn": "Putting On a Cycling Helmet",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "c2cc6837ee635b31419bf822bfe62ce75f32d3cd396d9904135a33eb887754b6"
+      "sha256": "764b3e263022ef6d7133d4d421f1acbe5021facfda8ed153912fafdc796b65c8"
     },
     {
       "name": "交通-检查胎压",
@@ -3968,7 +3968,7 @@
       "displayNameEn": "Checking Tire Pressure",
       "category": "交通",
       "categoryEn": "Transportation",
-      "sha256": "f6c5ac0ab4a3cd2b8326aa2a2a8775e2d7c57bcecc4ff11d39b27ccd0450b77d"
+      "sha256": "0a6e019ee34e57766532af886c0d51f0b95127743890d7815179e680fb513aae"
     },
     {
       "name": "交通-系安全带",
@@ -3984,7 +3984,7 @@
       "displayNameEn": "Peeling Vegetables",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "2b3e621921ff10b9740b315135ed952aca775a5eda196b1223e0039ece28b51f"
+      "sha256": "370eee1c26ca7b385930d9f22a14ab9dc4fd3cc18bd7797cee58a51bed56b9a3"
     },
     {
       "name": "做饭-拌沙拉",
@@ -4000,7 +4000,7 @@
       "displayNameEn": "Frying an Egg",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "5c75b47ac3feebe080ac9e2907d737887a92b7bb31bf88834c0822b09031a30a"
+      "sha256": "ec736b0ac975d39101d3459a64e50f6878c862c9efba48aaa5434a4bcf0e311f"
     },
     {
       "name": "做饭-煮粥",
@@ -4032,7 +4032,7 @@
       "displayNameEn": "Steaming Bao Buns",
       "category": "做饭",
       "categoryEn": "Cooking",
-      "sha256": "cdf46f9ec5a3841320a841f45f7a3615d52b244488a3bd97e7007f8eb235c8ba"
+      "sha256": "dee87c0f14d6a522599412f324a5d101e05dfee2035d8f25d53b9eb04bb77f5a"
     },
     {
       "name": "健康-整理每周药盒",
@@ -4048,7 +4048,7 @@
       "displayNameEn": "Changing a Bandage",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "c4f1ac5ab0c093c31ceb8305e5b8c8582665fec4068dd9228793d3412229c473"
+      "sha256": "5c59f5322be0afd48aafadb0073c0057f39445ddc6e8739107f0820901299324"
     },
     {
       "name": "健康-预约挂号",
@@ -4056,7 +4056,7 @@
       "displayNameEn": "Booking a Medical Appointment",
       "category": "健康",
       "categoryEn": "Health",
-      "sha256": "3a6b9be898ed2b32f060ada9f9f662a54addf6f48c019e6cdf353b39b65cd212"
+      "sha256": "7c9da794f47e592622d7e2c5dbc05b7188bba998d95edb5877a31f0e79b40ade"
     },
     {
       "name": "公共服务-归还图书",
@@ -4064,7 +4064,7 @@
       "displayNameEn": "Returning Library Books",
       "category": "公共服务",
       "categoryEn": "Public Services",
-      "sha256": "fbac2fb4c7741d190a732a6e658412f706add203a6066d17c5a85a1f55799c38"
+      "sha256": "13e43de0b6c155edd8b001329fd70449ca380c038a272a90f2c00888f2ef467f"
     },
     {
       "name": "公共服务-自助取号",
@@ -4072,7 +4072,7 @@
       "displayNameEn": "Taking a Queue Ticket",
       "category": "公共服务",
       "categoryEn": "Public Services",
-      "sha256": "99d507280b06aab4482fd456b4994ec606647663e5adefdeb0c0e3fc6741dd97"
+      "sha256": "995bd79b293fab0d6f3faf5b792fad112da45533c4a3f6370a54229babb871b2"
     },
     {
       "name": "公共服务-邮寄明信片",
@@ -4080,7 +4080,7 @@
       "displayNameEn": "Mailing a Postcard",
       "category": "公共服务",
       "categoryEn": "Public Services",
-      "sha256": "a6647502143ed9fcd2a96816dad6723217c7d5697d15363a3c4b7aef385de0d6"
+      "sha256": "cfb9198267d8406df90bd6041b24bdb36ae3c66a654894292f4cb8a8fbb67f06"
     },
     {
       "name": "学习-制作闪卡",
@@ -4096,7 +4096,7 @@
       "displayNameEn": "Solving Math Problems",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "93d2883345b41c045c3cdbdfc4644bcc3eb31a3f4fff89671e814009500c5dec"
+      "sha256": "1989fa7cb449500aeaea63a8c12fdcd2488b54830a77870a3222783816b54c44"
     },
     {
       "name": "宠物-清洗鱼缸",
@@ -4104,7 +4104,7 @@
       "displayNameEn": "Cleaning a Fish Tank",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "fd535b751aaa70509e069bb28dba3c2b3f4ed5ff2d44aab1ab2e7dfb991d7bb3"
+      "sha256": "918d6d376c9a0e321b0c0a82acf22daf9768ceaa7050e544af16e6a1dfbcd539"
     },
     {
       "name": "宠物-给宠物戴项圈",
@@ -4112,7 +4112,7 @@
       "displayNameEn": "Putting a Collar on a Pet",
       "category": "宠物",
       "categoryEn": "Pet Care",
-      "sha256": "203a697e98cb3c2f795d33b3a534e6a6dad6aaac635b3838be1337092f177d5a"
+      "sha256": "baf6fe60c6b10935219001420837e0dee6633b4f7e12c783e3962ea79adbf000"
     },
     {
       "name": "家务-擦拭镜子",
@@ -4120,7 +4120,7 @@
       "displayNameEn": "Wiping a Mirror",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "5976b6619a431c79b36216d74a3b9f2f081d1f6ffed99ea0072567907acc962c"
+      "sha256": "cc3549bc3a4f229b58f881e683c4009e185c91577ee73e718155846d41f019d6"
     },
     {
       "name": "家务-收纳换季衣物",
@@ -4152,7 +4152,7 @@
       "displayNameEn": "Cleaning a Humidifier",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "fc0e0a6e81597f1366ad0b1335b6e39ae448f930ac4926f59281fd19ab6b6efc"
+      "sha256": "7a871e8f5956019ccd29c8e5bbea667314be143223c905d5d932030b4d2f0bf3"
     },
     {
       "name": "家务-清洗风扇",
@@ -4160,7 +4160,7 @@
       "displayNameEn": "Cleaning an Electric Fan",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "e21ca720817863c3b336032e0a36a92ba25f19cb59eac6559f26b0bf077bef17"
+      "sha256": "b07f66457923ec4eb4ee04519734416e7f9a1dd894289c93d53166f8808d9833"
     },
     {
       "name": "家务-清理洗衣机滤网",
@@ -4168,7 +4168,7 @@
       "displayNameEn": "Cleaning a Washing Machine Filter",
       "category": "家务",
       "categoryEn": "Housework",
-      "sha256": "e648d08fee3bf785050c2aa64f728b4d7d74315489260f3385d9eae90657ba0b"
+      "sha256": "a1561b27d963fcbaba4b6b6d24bf93ef0aa34cb7c3c989027854d61735eb75fa"
     },
     {
       "name": "家庭-全家合影",
@@ -4176,7 +4176,7 @@
       "displayNameEn": "Taking a Family Photo",
       "category": "家庭",
       "categoryEn": "Family",
-      "sha256": "9640fed7b684eb7132192e751dc021d1d33a67f4777537a71d7cfd480f8ec092"
+      "sha256": "b4a86e523846707925d2a069c8b24eef960d84627ea6a5b0fc776dac23510ef7"
     },
     {
       "name": "家庭-帮老人推轮椅",
@@ -4184,7 +4184,7 @@
       "displayNameEn": "Pushing a Wheelchair for an Elder",
       "category": "家庭",
       "categoryEn": "Family",
-      "sha256": "afd8522513ef7b57a057db879af43411f899e7ec77fdd844b120c2c81b637dd2"
+      "sha256": "eedd427012d305ba9cc6cf8b2794948c28828bd9445742f13c6a1cdb6cbed555"
     },
     {
       "name": "家庭-陪家人下棋",
@@ -4200,7 +4200,7 @@
       "displayNameEn": "Scanning Documents",
       "category": "工作",
       "categoryEn": "Work",
-      "sha256": "6e2a95b358f93485bcd9649fbcc82e977b7ffc61a66162d636b344309683f098"
+      "sha256": "a5dee51ed8120f698a93c851693aac3268e6475f8e2b2b1f5637632545302bb1"
     },
     {
       "name": "工作-标注设计稿",
@@ -4216,7 +4216,7 @@
       "displayNameEn": "Going Through Airport Security",
       "category": "旅行",
       "categoryEn": "Travel",
-      "sha256": "e78c4ce2f76d19ded9adfa8c9b128f776d3d95b128fb5ac7dfe7fc57a3f08d4b"
+      "sha256": "cd9176c4491486b9e3bb505527cf80734186b8ebb43b08cf7b013267f376e122"
     },
     {
       "name": "旅行-盖旅行纪念章",
@@ -4232,7 +4232,7 @@
       "displayNameEn": "Buying a Souvenir",
       "category": "旅行",
       "categoryEn": "Travel",
-      "sha256": "d53f245f9a0ac669f921b00ea10db81f47aa3d9813f7c206b588f9f0092f4d3a"
+      "sha256": "c185945414f9819d2f805176592dfb95aa343346b542b254cb9bd7165428ac6f"
     },
     {
       "name": "旅行-领取行李",
@@ -4240,7 +4240,7 @@
       "displayNameEn": "Collecting Luggage",
       "category": "旅行",
       "categoryEn": "Travel",
-      "sha256": "404ba5a09014d217d1594d659cfdcdb6122c57c215a11efdff1cbf6cf7d1cad0"
+      "sha256": "68889cbfeedc2fad5bf5272a1fe28f16f9be465f282a9e77f15c7ecfda0b7816"
     },
     {
       "name": "社交-包装礼物",
@@ -4248,7 +4248,7 @@
       "displayNameEn": "Wrapping a Gift",
       "category": "社交",
       "categoryEn": "Social",
-      "sha256": "8b9658eb2893ce5e2970d7745634e2d48454d917b6aae7a7be26d71c637429ff"
+      "sha256": "1b34d2c7e08dd0327a8c3182dc1749c68e26adf7fefab0ed05e6dcfe326d3be6"
     },
     {
       "name": "社交-参加读书会",
@@ -4280,7 +4280,7 @@
       "displayNameEn": "Teaching a Child to Put On Shoes",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "c7d58c45b379ee359c3fa0e2071d7ac0941bf243d94c243bb17ded759f8dc601"
+      "sha256": "45356ba5dd3f30afe04149dde8d388502b66ada64d3649bb1ecc0fcfe154894a"
     },
     {
       "name": "育儿-陪孩子剪纸",
@@ -4288,7 +4288,7 @@
       "displayNameEn": "Helping a Child With Paper Crafts",
       "category": "育儿",
       "categoryEn": "Parenting",
-      "sha256": "d99d3e95383155030892dc3c2e1ae12706024050c0fa33dbbb3978b5ab04f22d"
+      "sha256": "f5ea8e07dfc82edb291aadaa65f54b749c76da2ed890674aae7aeec0d0cff628"
     },
     {
       "name": "艺术-制作蜡烛",
@@ -4304,7 +4304,7 @@
       "displayNameEn": "Arranging Flowers",
       "category": "艺术",
       "categoryEn": "Art",
-      "sha256": "11a0251d1af4f4458efd9ae0245b296dc230ae22acb908f075d0a98eaedc0b18"
+      "sha256": "518a9a104547363a74a918348fcdb6e6bf145b25ebe03d95b2e322cd22a6fae4"
     },
     {
       "name": "财务-兑换零钱",
