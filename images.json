@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "lastUpdated": "2026-10-19T13:17:46Z",
+  "lastUpdated": "2026-12-19T06:39:31Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -264,7 +264,7 @@
       "displayNameEn": "Juice",
       "category": "吃饭",
       "categoryEn": "Eating",
-      "sha256": "a65a8e5ee71992a996a9043e1817439ee500c51a2812d855ef94bdf24bc82ba3"
+      "sha256": "17ba8e4f03e97d1020ee52072dd888927ebf894cfd459b2644c279989d09c6ba"
     },
     {
       "name": "吃饭-烧烤",
@@ -320,7 +320,7 @@
       "displayNameEn": "In Class",
       "category": "学习",
       "categoryEn": "Study",
-      "sha256": "c5a18d30b80cf0bd53c9499b04a67b8471d04e8625043c7471ab3f115f6e36a0"
+      "sha256": "89a6ab8dfd334eb26179ff88cdd7e033cbadffc136fcb9c2aae5c6d652f378e9"
     },
     {
       "name": "学习-伤心学习",
@@ -776,7 +776,7 @@
       "displayNameEn": "Cute Photo",
       "category": "拍照",
       "categoryEn": "Photography",
-      "sha256": "62c08d6376414a709ec1649994c3c8352642b9009472786bed491ab1d4c08bb2"
+      "sha256": "d636ccc3ae7154b5b07ca99de8823e4950eb56167f8c076ebe4dcbddf6411db8"
     },
     {
       "name": "景点-冰川",
@@ -2288,7 +2288,7 @@
       "displayNameEn": "Fishing",
       "category": "运动",
       "categoryEn": "Sports",
-      "sha256": "dca26aac0807226766124eac5ac57798beca7f9a1456976930a098ffb8f77c81"
+      "sha256": "9f79f729acdc7dc730e659f314f17b29bc89f6137fa45d79a093cc96116a51bb"
     },
     {
       "name": "运动-骑行",
