@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "lastUpdated": "2026-12-19T11:33:38Z",
+  "version": "1.6.0",
+  "lastUpdated": "2026-12-22T16:07:34Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -5929,6 +5929,806 @@
       "category": "做饭",
       "categoryEn": "Cooking",
       "sha256": "2cab32f011fc193c864e36ab64c7ac55b821b1897ae06b8248f285a38e0b4b3a"
+    },
+    {
+      "name": "节气-立春",
+      "displayName": "立春",
+      "displayNameEn": "Beginning of Spring",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "ae7e1d2b04cf08f0ef81efbe1607de9082d670b8a026997b630e780a09b40295"
+    },
+    {
+      "name": "节气-雨水",
+      "displayName": "雨水",
+      "displayNameEn": "Rain Water",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "3b05e31aeee865f556018f388c41ba82318f7b686907763cdf1ea9294b4beab3"
+    },
+    {
+      "name": "节气-惊蛰",
+      "displayName": "惊蛰",
+      "displayNameEn": "Awakening of Insects",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "3f4be664dbdf0c158143dbdbf299ea7c7d2f468af766e062a76b25c048019b2a"
+    },
+    {
+      "name": "节气-春分",
+      "displayName": "春分",
+      "displayNameEn": "Spring Equinox",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "d408fbfe4c10122aefe28a27974481e743f6962e3a203fe15065aa23f36da6cc"
+    },
+    {
+      "name": "节气-清明",
+      "displayName": "清明",
+      "displayNameEn": "Qingming Festival",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "ecb496e7426e47cbb41b6f1dee114534423c4bfab674cc27cd30a1d5f8fdcf8b"
+    },
+    {
+      "name": "节气-谷雨",
+      "displayName": "谷雨",
+      "displayNameEn": "Grain Rain",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "d85f539a204b437d4a4afa69034c6bfb04acc5e39a018b61615ec0484bf1f347"
+    },
+    {
+      "name": "节气-立夏",
+      "displayName": "立夏",
+      "displayNameEn": "Beginning of Summer",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "a233c09ceaad91a8f31cc0d4cbe87fcd7c2ab09e56c18233c5d2ac1a7348a1f1"
+    },
+    {
+      "name": "节气-小满",
+      "displayName": "小满",
+      "displayNameEn": "Grain Buds",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "1ca24b1ac2003748af928e8ea1aabcfd3347c835f2c364c0805d2fd57f3f4ad8"
+    },
+    {
+      "name": "节气-芒种",
+      "displayName": "芒种",
+      "displayNameEn": "Grain in Ear",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "503beb27aae2ba0abc87e6cfcb8988ab89c24711d3df951462214d59590d4fd6"
+    },
+    {
+      "name": "节气-夏至",
+      "displayName": "夏至",
+      "displayNameEn": "Summer Solstice",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "535a199efe257213a50166fda7d291458b16fd097cee94cf29b7a0f09ece6e42"
+    },
+    {
+      "name": "节气-小暑",
+      "displayName": "小暑",
+      "displayNameEn": "Minor Heat",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "d8ffa17ba29209dec4a5e44e8c5c4fe6e66fbe5bfa10f5f7039029dde8510489"
+    },
+    {
+      "name": "节气-大暑",
+      "displayName": "大暑",
+      "displayNameEn": "Major Heat",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "c540cfe089977fd03a52b79f2fc64b7f65788ab59ee810d9710b267504796ae9"
+    },
+    {
+      "name": "节气-立秋",
+      "displayName": "立秋",
+      "displayNameEn": "Beginning of Autumn",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "23f04dabc7e0dfbf16cb4d90092ba61f47fc0983fd0e8c6d42592022087932f5"
+    },
+    {
+      "name": "节气-处暑",
+      "displayName": "处暑",
+      "displayNameEn": "End of Heat",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "e2e6d013b0f989479621976c814a119484837adf9de2dcbaa110e4f11b5d4b3b"
+    },
+    {
+      "name": "节气-白露",
+      "displayName": "白露",
+      "displayNameEn": "White Dew",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "9603a1eca76f6a55bd9a84aed05f59ea65bf1c4fe23dcce7afc9dd39782f35b7"
+    },
+    {
+      "name": "节气-秋分",
+      "displayName": "秋分",
+      "displayNameEn": "Autumn Equinox",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "0dfa6e1c6f7b65141c0f14096b9159d80ce066ccf1e431692b548a1e95ee4d20"
+    },
+    {
+      "name": "节气-寒露",
+      "displayName": "寒露",
+      "displayNameEn": "Cold Dew",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "feb628fe3c5bff53b577df9dd7d30215dcf1ba9bcfb7ddcc57a603407f8c07a8"
+    },
+    {
+      "name": "节气-霜降",
+      "displayName": "霜降",
+      "displayNameEn": "Frost Descent",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "854f322a1eb180075145fab7b32f2bd642322d4b1119e17a62e537ab44e2c1b1"
+    },
+    {
+      "name": "节气-立冬",
+      "displayName": "立冬",
+      "displayNameEn": "Beginning of Winter",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "0b68c9ea32a49da0e619d689dbcd5c5c273f9992fae45ccafc390b62567c15be"
+    },
+    {
+      "name": "节气-小雪",
+      "displayName": "小雪",
+      "displayNameEn": "Minor Snow",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "80927dded99c9bd00102168eb6ecec5aac08a0a9072acda6e9f3d1fcc3036c06"
+    },
+    {
+      "name": "节气-大雪",
+      "displayName": "大雪",
+      "displayNameEn": "Major Snow",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "9c97989a4b2c18da71f0df9988e9f3955d82672cbf14d02d436077fba2de9b62"
+    },
+    {
+      "name": "节气-冬至",
+      "displayName": "冬至",
+      "displayNameEn": "Winter Solstice",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "5199bb8b7a48ce552ed333d8e441ff1f97b9e8663a6949982b5dad30f81f12bf"
+    },
+    {
+      "name": "节气-小寒",
+      "displayName": "小寒",
+      "displayNameEn": "Minor Cold",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "6fe4f811f48cf49ad1f08adc8bd71a0bf167bb6fe2b7d2ade5b32703fa08a191"
+    },
+    {
+      "name": "节气-大寒",
+      "displayName": "大寒",
+      "displayNameEn": "Major Cold",
+      "category": "节气",
+      "categoryEn": "Solar Terms",
+      "sha256": "c53802acbcee86c030d6ea07313b09d2007523396f74f414e189e0e9f7389612"
+    },
+    {
+      "name": "节日-腊八节",
+      "displayName": "腊八节",
+      "displayNameEn": "Laba Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "4ec1d93b7d3f1196cd61ee970072fe6f3f731d99adfec16a4538409bce606b82"
+    },
+    {
+      "name": "节日-小年",
+      "displayName": "小年",
+      "displayNameEn": "Little New Year",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "436a07493a050ac704bd2802c8a648a5514224fd6ed69e7fa9bc7e5dd6c61881"
+    },
+    {
+      "name": "节日-除夕",
+      "displayName": "除夕",
+      "displayNameEn": "Chinese New Year's Eve",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "81a1b7962bf2337f4d5d86a4dc5f6e72588c2bacba3efcf98de87c270b2b812c"
+    },
+    {
+      "name": "节日-春节",
+      "displayName": "春节",
+      "displayNameEn": "Chinese New Year",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "e955f4edcfc49b445e74af6c150c22b2ea9b4ad5247ad7c01f3068408d3455b8"
+    },
+    {
+      "name": "节日-破五",
+      "displayName": "破五",
+      "displayNameEn": "Welcoming the God of Wealth",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "5586e0f83b350963316942db12dc818a2a5e9d622f5f922559519eaae497f1ba"
+    },
+    {
+      "name": "节日-元宵节",
+      "displayName": "元宵节",
+      "displayNameEn": "Lantern Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "76bc76d8bb07fd15a82803fcbd809adfe40af09d20db7747d8a006c10f5c755c"
+    },
+    {
+      "name": "节日-龙抬头",
+      "displayName": "龙抬头",
+      "displayNameEn": "Dragon Head Raising Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "fc0aa25b23932a6a8604e050c45dbaf3f90fc3306debea82032a667b3067181b"
+    },
+    {
+      "name": "节日-花朝节",
+      "displayName": "花朝节",
+      "displayNameEn": "Flower Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "9d0d9949b5a90cded450241aefb5261c60040fa05d0a612590d6cf9453389e4e"
+    },
+    {
+      "name": "节日-上巳节",
+      "displayName": "上巳节",
+      "displayNameEn": "Shangsi Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "5fe5b3d48cc8224da03328552b6f3d43112db819d221eccd4b71473583b29600"
+    },
+    {
+      "name": "节日-寒食节",
+      "displayName": "寒食节",
+      "displayNameEn": "Cold Food Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "218d8b5a6a92b00507ef3818c70c2e57300ee4a6cab4e89180df8fb7f31a4523"
+    },
+    {
+      "name": "节日-清明节",
+      "displayName": "清明节",
+      "displayNameEn": "Tomb Sweeping Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "d1ead167f0fbc8104e375b0af51f9e74706f188791d8d26e18aaee7e2320eee7"
+    },
+    {
+      "name": "节日-端午节",
+      "displayName": "端午节",
+      "displayNameEn": "Dragon Boat Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "5227f5634498855ff90f417283571cc60c17b97ae74cf9e632eee564f24e1841"
+    },
+    {
+      "name": "节日-七夕节",
+      "displayName": "七夕节",
+      "displayNameEn": "Qixi Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "ae09e8b3e38f7e7a7bc2054d8861d45135520526c5ba60937aff1b275007ee41"
+    },
+    {
+      "name": "节日-中元节",
+      "displayName": "中元节",
+      "displayNameEn": "Hungry Ghost Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "83f0462b57e086fc5303efbe6acc4701a1ade68a94f98312798675456bee1655"
+    },
+    {
+      "name": "节日-中秋节",
+      "displayName": "中秋节",
+      "displayNameEn": "Mid-Autumn Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "4e79ab292a94bec83f6f3235464734d2bbc2be0a8825ed07a0a0f796b912ce87"
+    },
+    {
+      "name": "节日-重阳节",
+      "displayName": "重阳节",
+      "displayNameEn": "Double Ninth Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "58870b38a5d59f996514c084594ef2cfe2132a4eabfffe1068cc69e44e6dcc97"
+    },
+    {
+      "name": "节日-寒衣节",
+      "displayName": "寒衣节",
+      "displayNameEn": "Winter Clothes Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "414fbe57295f0a2474e928b4c713b8b5d51e9367312a477022b5e938de8d1862"
+    },
+    {
+      "name": "节日-下元节",
+      "displayName": "下元节",
+      "displayNameEn": "Lower Yuan Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a0a1cd4cef3b6e4ac2f0ebd457af80e922d868aa0dfa56ad7ef1f760a37dfdfc"
+    },
+    {
+      "name": "节日-植树节",
+      "displayName": "植树节",
+      "displayNameEn": "Arbor Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "96dac568a626570ccc846b69927f663420890c5ca69bdbe2836f11c4829a3a4d"
+    },
+    {
+      "name": "节日-青年节",
+      "displayName": "青年节",
+      "displayNameEn": "Youth Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "25b20080ee25053706b55899e739bd31cd21ea4231949fbaf61adbef482538af"
+    },
+    {
+      "name": "节日-建党节",
+      "displayName": "建党节",
+      "displayNameEn": "CPC Founding Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "19e5825019aa161f11da7e5b20ff872d7226ba878ae49cca8020f4e0c2090b37"
+    },
+    {
+      "name": "节日-建军节",
+      "displayName": "建军节",
+      "displayNameEn": "Army Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "42146d7b5ac018eea73411b8f48bba13095c6bf8f69f51f36d7813e4a4a295af"
+    },
+    {
+      "name": "节日-教师节",
+      "displayName": "教师节",
+      "displayNameEn": "Teachers' Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "9b58969f89e7ff61973ad5e535f38cb89ba54d3f766976a52d9e1a9cd5780b34"
+    },
+    {
+      "name": "节日-国庆节",
+      "displayName": "国庆节",
+      "displayNameEn": "Chinese National Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "621de77edfe5143e1e6bab804298bc1e888eff850ab27f650426159eb5076b2d"
+    },
+    {
+      "name": "节日-中国农民丰收节",
+      "displayName": "中国农民丰收节",
+      "displayNameEn": "Chinese Farmers' Harvest Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "5c9e2417c25ffe34194cf279e0253a5374f361d6eaa4305010d0e7fb58d5e523"
+    },
+    {
+      "name": "节日-护士节",
+      "displayName": "护士节",
+      "displayNameEn": "International Nurses Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a66b1f43b08a6c1531ddaee488ceb7350896b24308c50eaf2e46d2ce9293e339"
+    },
+    {
+      "name": "节日-中国医师节",
+      "displayName": "中国医师节",
+      "displayNameEn": "Chinese Doctors' Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "25c6f20aa6c6cd8b39f3b61ac41223276a2ae671bb8191523d2d874b1d7d40d8"
+    },
+    {
+      "name": "节日-中国人民警察节",
+      "displayName": "中国人民警察节",
+      "displayNameEn": "Chinese People's Police Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "541108cbbe2d07ee1892e64885ac8e34156ebdcf8aad110565aeebc1d5c508cc"
+    },
+    {
+      "name": "节日-国家公祭日",
+      "displayName": "国家公祭日",
+      "displayNameEn": "National Memorial Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "07506abdf53f3bee43a9930fcf70fdf558b957ce41c72b91c86c41dde946ab0e"
+    },
+    {
+      "name": "节日-元旦",
+      "displayName": "元旦",
+      "displayNameEn": "New Year's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "35c02fafc756016fe3bf167bc9cfb2d6b204ad1f9ebc1f5ef249b0ef0c46be5c"
+    },
+    {
+      "name": "节日-跨年夜",
+      "displayName": "跨年夜",
+      "displayNameEn": "New Year's Eve",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "41b5776cb0a0470293d76dd4acd3abf4a4007a1edb1160e76ee9243927297b08"
+    },
+    {
+      "name": "节日-情人节",
+      "displayName": "情人节",
+      "displayNameEn": "Valentine's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a5351c2e4f75476229ebb18aae7df3028524b7055c55e449303c9ff9f2d4f130"
+    },
+    {
+      "name": "节日-妇女节",
+      "displayName": "妇女节",
+      "displayNameEn": "International Women's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "fa6668ebde21fc245acab6dc85229d828fec7be6ed9f85f12240e9fa3ad75dd0"
+    },
+    {
+      "name": "节日-白色情人节",
+      "displayName": "白色情人节",
+      "displayNameEn": "White Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "af2900aff18570839ded3698b54ff68796fde0f442810a11e5341a15e1b23dc2"
+    },
+    {
+      "name": "节日-圣帕特里克节",
+      "displayName": "圣帕特里克节",
+      "displayNameEn": "St. Patrick's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "c61d0504731e5f40db9019aa1b8a000aa7f01eee4f12e89fed9708a718c5d277"
+    },
+    {
+      "name": "节日-愚人节",
+      "displayName": "愚人节",
+      "displayNameEn": "April Fools' Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "0a34fc6395164b0073a548d991b77ac5fdce116a623e7d05d6ad498dcfebbd49"
+    },
+    {
+      "name": "节日-复活节",
+      "displayName": "复活节",
+      "displayNameEn": "Easter",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "4bba9c2021e14efb864a179b77ec6541e2d5262cd025bc037dbaa617d74b4a72"
+    },
+    {
+      "name": "节日-世界地球日",
+      "displayName": "世界地球日",
+      "displayNameEn": "Earth Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a664e6a27b6aab3da9437ae0cd8b29916eaacaf8b5a49ad95143b234b7dc449e"
+    },
+    {
+      "name": "节日-世界读书日",
+      "displayName": "世界读书日",
+      "displayNameEn": "World Book Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "789d6915b1b3a5a8dd6a3154362eb7f58277a7bff5acb809679ae6d54a0dd86d"
+    },
+    {
+      "name": "节日-劳动节",
+      "displayName": "劳动节",
+      "displayNameEn": "International Workers' Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "62e1755d834db5b717c148ba34ec290c8aa8bb52437dd11534674db15c6571a8"
+    },
+    {
+      "name": "节日-母亲节",
+      "displayName": "母亲节",
+      "displayNameEn": "Mother's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "91905e4d4e8dcc74c35c8cd7d0202fa66d5605f19398251c9776b7a47d2c9841"
+    },
+    {
+      "name": "节日-儿童节",
+      "displayName": "儿童节",
+      "displayNameEn": "Children's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "ca6b19627487e9712235432fe672f0a09ce24efebddc51f92cd44c00599a2f0e"
+    },
+    {
+      "name": "节日-父亲节",
+      "displayName": "父亲节",
+      "displayNameEn": "Father's Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "581efaf0f3d11c2fdb50a08d7cae08d4e70863584727cd47036b6c19713a465e"
+    },
+    {
+      "name": "节日-世界环境日",
+      "displayName": "世界环境日",
+      "displayNameEn": "World Environment Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "898dbd1c7909e0e4d20ffedfaa68c2ef92b66354ee5140810752d25c5e29ad3d"
+    },
+    {
+      "name": "节日-国际友谊日",
+      "displayName": "国际友谊日",
+      "displayNameEn": "International Friendship Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "876e52efaa5deb869614034ccab1f7db578d75436f4a00a282c14ab239ef7fee"
+    },
+    {
+      "name": "节日-国际猫咪日",
+      "displayName": "国际猫咪日",
+      "displayNameEn": "International Cat Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "c6b12d55dea92e81b52760e8014f7073f6f2bda203f0423b0f5fa8b5d8325e02"
+    },
+    {
+      "name": "节日-国际狗狗日",
+      "displayName": "国际狗狗日",
+      "displayNameEn": "International Dog Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a1ff0c9c80d3daff4005d680dbcd89316b40d34ef8918069f29512796bad75cb"
+    },
+    {
+      "name": "节日-国际和平日",
+      "displayName": "国际和平日",
+      "displayNameEn": "International Day of Peace",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "82a8f3591cd11a870dfe2a9b7da3ecf3e717e60f278ca553aac0321d18e0d4c0"
+    },
+    {
+      "name": "节日-世界动物日",
+      "displayName": "世界动物日",
+      "displayNameEn": "World Animal Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "78c4df4de41e246e68b23ff88e713613a36de7700fe7b88993932aa258810fdf"
+    },
+    {
+      "name": "节日-感恩节",
+      "displayName": "感恩节",
+      "displayNameEn": "Thanksgiving",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "efc38e1f5fc634283b450944596b3fc042878ea0a8c2be3d677f818385f7a11c"
+    },
+    {
+      "name": "节日-黑色星期五",
+      "displayName": "黑色星期五",
+      "displayNameEn": "Black Friday",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "e10914d93fd4662dc4d2001df899790144cc1433911753752dce0f45ffd0f966"
+    },
+    {
+      "name": "节日-平安夜",
+      "displayName": "平安夜",
+      "displayNameEn": "Christmas Eve",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "8bf83eff4da811373381b7e83aea147319041a83604ed4e8794b6dc0322548ed"
+    },
+    {
+      "name": "节日-圣诞节",
+      "displayName": "圣诞节",
+      "displayNameEn": "Christmas Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "fc19fdde92ecdc3d71ca05ef7f5f65549a20ccd81e659b3c8ddaaed25c53c6b1"
+    },
+    {
+      "name": "节日-狂欢节",
+      "displayName": "狂欢节",
+      "displayNameEn": "Carnival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "d4e74810ed2996668988ac758e816367877898dcc08f9aa71a806a63d5b5af62"
+    },
+    {
+      "name": "节日-洒红节",
+      "displayName": "洒红节",
+      "displayNameEn": "Holi",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "437a168a286615a0f708c182533d9c484e1d8af8641dafd3318e4522571cb6a0"
+    },
+    {
+      "name": "节日-排灯节",
+      "displayName": "排灯节",
+      "displayNameEn": "Diwali",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "16b39bd56ea05b71116b26103f09b4e0f3dbcd7e7e019136427c8c938e927360"
+    },
+    {
+      "name": "节日-开斋节",
+      "displayName": "开斋节",
+      "displayNameEn": "Eid al-Fitr",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "78cb4ad435e9ddbebad9fffb3cf4fb88db5df156ec1920f6d791b58a6616a169"
+    },
+    {
+      "name": "节日-古尔邦节",
+      "displayName": "古尔邦节",
+      "displayNameEn": "Eid al-Adha",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "ebbc28359bb14af532acd61134c99373faf2e274afbd1e591de763977898c42d"
+    },
+    {
+      "name": "节日-光明节",
+      "displayName": "光明节",
+      "displayNameEn": "Hanukkah",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "9253a18886e17e57b6cde01397dade98b97324b2bf9ac595aa00eac069464f53"
+    },
+    {
+      "name": "节日-亡灵节",
+      "displayName": "亡灵节",
+      "displayNameEn": "Day of the Dead",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "24d583812036a3e2bedb574bf5b80ce07d9088ecbb8861d61cdb1af74d95fb71"
+    },
+    {
+      "name": "节日-泼水节",
+      "displayName": "泼水节",
+      "displayNameEn": "Water Splashing Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "55c0addad3d915db626153510bdda5eba06a4a57c8380757326af67f9c828869"
+    },
+    {
+      "name": "节日-啤酒节",
+      "displayName": "啤酒节",
+      "displayNameEn": "Oktoberfest",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "8bdca2847ad2ffc622e04db41a0df2b678f7d1b65c970aea74ff9982dc60481e"
+    },
+    {
+      "name": "节日-美国独立日",
+      "displayName": "美国独立日",
+      "displayNameEn": "US Independence Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "e4d22f67bc8b1790c67dc5bdd1fdefed7e2c8d7b71bcda0bee6d56d88f188ac3"
+    },
+    {
+      "name": "节日-日本女儿节",
+      "displayName": "日本女儿节",
+      "displayNameEn": "Hinamatsuri",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "6a132615cd10347761f0a296b66a79752339788a01d218e1c6f17f12503e8465"
+    },
+    {
+      "name": "节日-日本儿童节",
+      "displayName": "日本儿童节",
+      "displayNameEn": "Kodomo no Hi",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "f74ed00bc6158de32a9d30dee17585d0273d8b5c26cc065a013bcac6869680ac"
+    },
+    {
+      "name": "节日-盂兰盆节",
+      "displayName": "盂兰盆节",
+      "displayNameEn": "Obon Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "7334339f67fde58e8c65f04fec00f774ffcb564281555b2007247becb7e1ddc6"
+    },
+    {
+      "name": "节日-韩国秋夕",
+      "displayName": "韩国秋夕",
+      "displayNameEn": "Chuseok",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "b4b01b2a0f90110c8b3342dbf9e21ec700fc3109a15a9557991a93e7eec0ebea"
+    },
+    {
+      "name": "节日-藏历新年",
+      "displayName": "藏历新年",
+      "displayNameEn": "Losar",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "3190da8f69b3245cf3dad2181ecae8c469a1d6b56e6638068f2d4bea3dd6c3ea"
+    },
+    {
+      "name": "节日-火把节",
+      "displayName": "火把节",
+      "displayNameEn": "Torch Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "9ac177e0129f949405a9948272dddd87c439297dc962b908fa3d19be977c8128"
+    },
+    {
+      "name": "节日-那达慕",
+      "displayName": "那达慕",
+      "displayNameEn": "Naadam",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "955843abccb207fd292994bbc534466249960fe719805da15efe240ce0a838e0"
+    },
+    {
+      "name": "节日-壮族三月三",
+      "displayName": "壮族三月三",
+      "displayNameEn": "Zhuang March Third Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "d0aa1c3d40ba737b94225a67191da26aab2214080b40d299d0f1d78ab000581a"
+    },
+    {
+      "name": "节日-520表白日",
+      "displayName": "520表白日",
+      "displayNameEn": "520 Love Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "1e0b473f234fd9fcc6b0ed31bcceb26ea40e271d2e1f4e241bb1166c6680dfb2"
+    },
+    {
+      "name": "节日-双十一",
+      "displayName": "双十一",
+      "displayNameEn": "Singles' Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "371003a509bd8c29ea8f1f21c9a209643c60d8a044f4e23f5bca8b0bf44e3875"
+    },
+    {
+      "name": "节日-世界水日",
+      "displayName": "世界水日",
+      "displayNameEn": "World Water Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "e4a2e2e62268c28db8f593670835c4495e9dceb9aa8aa6b85b02d93cd7eb9ffc"
+    },
+    {
+      "name": "节日-世界粮食日",
+      "displayName": "世界粮食日",
+      "displayNameEn": "World Food Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "e8cc600e726365c4f50a98724ee8966d397f277c3785109fa0a3b5d31406b267"
+    },
+    {
+      "name": "节日-世界卫生日",
+      "displayName": "世界卫生日",
+      "displayNameEn": "World Health Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "4fb627165a52c5d6f13864eeafbc89cd3b29c241ac8b96ead1d5dbc2bc1e5cb3"
     }
   ]
 }
