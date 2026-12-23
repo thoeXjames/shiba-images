@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "lastUpdated": "2026-12-22T16:07:34Z",
+  "version": "1.7.2",
+  "lastUpdated": "2026-12-23T03:38:17Z",
   "images": [
     {
       "name": "个护-刷牙",
@@ -5944,7 +5944,7 @@
       "displayNameEn": "Rain Water",
       "category": "节气",
       "categoryEn": "Solar Terms",
-      "sha256": "3b05e31aeee865f556018f388c41ba82318f7b686907763cdf1ea9294b4beab3"
+      "sha256": "09660659b5eb7e29815a6502ae47ed4b954dfc42ad90a54dcc6d8cd9d2d53e80"
     },
     {
       "name": "节气-惊蛰",
@@ -6157,7 +6157,7 @@
     {
       "name": "节日-破五",
       "displayName": "破五",
-      "displayNameEn": "Welcoming the God of Wealth",
+      "displayNameEn": "Po Wu Festival",
       "category": "节日",
       "categoryEn": "Holidays",
       "sha256": "5586e0f83b350963316942db12dc818a2a5e9d622f5f922559519eaae497f1ba"
@@ -6200,7 +6200,7 @@
       "displayNameEn": "Cold Food Festival",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "218d8b5a6a92b00507ef3818c70c2e57300ee4a6cab4e89180df8fb7f31a4523"
+      "sha256": "ff681c07cc68d0dc2a7e684a8327f78b80e4b7aeeac12247008697ad1610eae2"
     },
     {
       "name": "节日-清明节",
@@ -6240,7 +6240,7 @@
       "displayNameEn": "Mid-Autumn Festival",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "4e79ab292a94bec83f6f3235464734d2bbc2be0a8825ed07a0a0f796b912ce87"
+      "sha256": "c3906441c4fbb6f839f573a38c3866b3cb0c36b80b641138987546193556186e"
     },
     {
       "name": "节日-重阳节",
@@ -6272,7 +6272,7 @@
       "displayNameEn": "Arbor Day",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "96dac568a626570ccc846b69927f663420890c5ca69bdbe2836f11c4829a3a4d"
+      "sha256": "c4ddddbd99830af1115da4a6e7baf582662f4e020546a4429d758ab50b54f081"
     },
     {
       "name": "节日-青年节",
@@ -6408,7 +6408,7 @@
       "displayNameEn": "April Fools' Day",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "0a34fc6395164b0073a548d991b77ac5fdce116a623e7d05d6ad498dcfebbd49"
+      "sha256": "4a1df0453e632b1e2a2828405c7f817a3eee7ce1d1757e679453ffc21f4fc66b"
     },
     {
       "name": "节日-复活节",
@@ -6520,7 +6520,7 @@
       "displayNameEn": "Thanksgiving",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "efc38e1f5fc634283b450944596b3fc042878ea0a8c2be3d677f818385f7a11c"
+      "sha256": "facebcf75a2cc0cb1bea9290408a3342a821d0453cc92f322ae12beb7e43dca5"
     },
     {
       "name": "节日-黑色星期五",
@@ -6544,7 +6544,7 @@
       "displayNameEn": "Christmas Day",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "fc19fdde92ecdc3d71ca05ef7f5f65549a20ccd81e659b3c8ddaaed25c53c6b1"
+      "sha256": "d7aa49a22e49667db0ea0fdf974e3184f09ca4bf0a2aff6bbc2d2a2b36188d64"
     },
     {
       "name": "节日-狂欢节",
@@ -6552,7 +6552,7 @@
       "displayNameEn": "Carnival",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "d4e74810ed2996668988ac758e816367877898dcc08f9aa71a806a63d5b5af62"
+      "sha256": "c0ee8884cefb739d49d2cd43402cab5647fe0bae746fa3b0b13d3300b0118628"
     },
     {
       "name": "节日-洒红节",
@@ -6608,7 +6608,7 @@
       "displayNameEn": "Water Splashing Festival",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "55c0addad3d915db626153510bdda5eba06a4a57c8380757326af67f9c828869"
+      "sha256": "36c582c7d69f708449ea3b24d53b9eb337b07ccfb215ae060c2390d3799281ff"
     },
     {
       "name": "节日-啤酒节",
@@ -6640,7 +6640,7 @@
       "displayNameEn": "Kodomo no Hi",
       "category": "节日",
       "categoryEn": "Holidays",
-      "sha256": "f74ed00bc6158de32a9d30dee17585d0273d8b5c26cc065a013bcac6869680ac"
+      "sha256": "b0e6d3deb68236ffed0eaa8ffe237aab0eba5035ce3256ebd0e109fca87d7cfe"
     },
     {
       "name": "节日-盂兰盆节",
@@ -6701,7 +6701,7 @@
     {
       "name": "节日-双十一",
       "displayName": "双十一",
-      "displayNameEn": "Singles' Day",
+      "displayNameEn": "Double 11 Shopping Festival",
       "category": "节日",
       "categoryEn": "Holidays",
       "sha256": "371003a509bd8c29ea8f1f21c9a209643c60d8a044f4e23f5bca8b0bf44e3875"
@@ -6729,6 +6729,302 @@
       "category": "节日",
       "categoryEn": "Holidays",
       "sha256": "4fb627165a52c5d6f13864eeafbc89cd3b29c241ac8b96ead1d5dbc2bc1e5cb3"
+    },
+    {
+      "name": "节日-南方小年",
+      "displayName": "南方小年",
+      "displayNameEn": "Southern Little New Year",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "22d49bd4ab53d7eaa9a7ec38364b850855a7b35ce49421d02269bb97d003f9b3"
+    },
+    {
+      "name": "节日-回娘家",
+      "displayName": "回娘家",
+      "displayNameEn": "Visiting Parents",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "f22224a7bc0b4e8a299c28a2b92d17b5eed0c56de26e2d2ba796ae84d581ffb2"
+    },
+    {
+      "name": "节日-迎财神",
+      "displayName": "迎财神",
+      "displayNameEn": "Welcoming the God of Wealth",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "dfb3faa478803357318f82c409a71f20788c40a9c712955618b96d023ebc65c7"
+    },
+    {
+      "name": "节日-人日节",
+      "displayName": "人日节",
+      "displayNameEn": "Human Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a8cad69ee391890eb3a47658084bc5b29ca52f70458b2c02cd08b1cbe77073ff"
+    },
+    {
+      "name": "节日-填仓节",
+      "displayName": "填仓节",
+      "displayNameEn": "Granary Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "f2236922f1a35f8b05d66c1f5538b50ac1b820c32abd397fd210a1d7cd2b6e1c"
+    },
+    {
+      "name": "节日-六月六晒衣节",
+      "displayName": "六月六晒衣节",
+      "displayNameEn": "Clothes Airing Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "97e3b2bb96078432024f12a0e167dbacbe7726145020576b7bbc53cb0be8bb50"
+    },
+    {
+      "name": "节日-佛诞节",
+      "displayName": "佛诞节",
+      "displayNameEn": "Buddha’s Birthday",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "59ffdcf2ee947ae331362efbde5fce49b33740ffe996b8ac7e6c939a72c44eab"
+    },
+    {
+      "name": "节日-尾牙",
+      "displayName": "尾牙",
+      "displayNameEn": "Year-End Banquet",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "d7662e713b02587e8af48871fe1f4219739d15ac837622b2adaac667ad310773"
+    },
+    {
+      "name": "节日-扫尘日",
+      "displayName": "扫尘日",
+      "displayNameEn": "Spring Cleaning Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "2ad002b2e1c9ff0731ac6f692529df2c73287d5bdbc0d80b1532e4c8697e74ca"
+    },
+    {
+      "name": "节日-学雷锋纪念日",
+      "displayName": "学雷锋纪念日",
+      "displayNameEn": "Learn from Lei Feng Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "18962f12a2df2a8d789f44df82168efe3b389c2d76e3dc7134a87a9502e5a2f8"
+    },
+    {
+      "name": "节日-消费者权益日",
+      "displayName": "消费者权益日",
+      "displayNameEn": "World Consumer Rights Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "0b985c2608a5765bca6af9d0e3a012b13a07023e70cfe41043a8479715a0af93"
+    },
+    {
+      "name": "节日-全民国家安全教育日",
+      "displayName": "全民国家安全教育日",
+      "displayNameEn": "National Security Education Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "c3beed537df2d04bd4cfeb5ed5c718063b53dde6070981e21ef5db7dcec2731a"
+    },
+    {
+      "name": "节日-中国航天日",
+      "displayName": "中国航天日",
+      "displayNameEn": "Space Day of China",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "f0618eb59c065b88d20d8139e14f300ee0faf9c3f04974db8fbaa7ecf82c7d88"
+    },
+    {
+      "name": "节日-全国防灾减灾日",
+      "displayName": "全国防灾减灾日",
+      "displayNameEn": "Disaster Prevention and Reduction Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "b62cee9f3b5cd08c3898f36651ad0aadf6ad3174e34c4f1221b35150d0d54170"
+    },
+    {
+      "name": "节日-中国旅游日",
+      "displayName": "中国旅游日",
+      "displayNameEn": "China Tourism Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "abe47180ba536aa4b567549f21a950727630ccfee8e4a93152c04172f8bffc76"
+    },
+    {
+      "name": "节日-全国科技工作者日",
+      "displayName": "全国科技工作者日",
+      "displayNameEn": "Science and Technology Workers’ Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "18b4fcf2a2d0a55ef8fd4845e2726df34da45857d96317ea4f13c21b0f840d73"
+    },
+    {
+      "name": "节日-文化和自然遗产日",
+      "displayName": "文化和自然遗产日",
+      "displayNameEn": "Cultural and Natural Heritage Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "b890dc5d3e74e6a02e77317e1f0ad743529a2603342a27edcd6186e6c14cbd23"
+    },
+    {
+      "name": "节日-香港回归纪念日",
+      "displayName": "香港回归纪念日",
+      "displayNameEn": "Hong Kong SAR Establishment Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "456d1b3c0b5eb6c01986d2c4022c5be8a443fbb9e6cad78fdc0454604a9233ba"
+    },
+    {
+      "name": "节日-七七事变纪念日",
+      "displayName": "七七事变纪念日",
+      "displayNameEn": "Marco Polo Bridge Incident Memorial Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "93be36f50a419d6514e6dec7c85cb9a694a219db3c6459e3135358bdb870ccb3"
+    },
+    {
+      "name": "节日-全民健身日",
+      "displayName": "全民健身日",
+      "displayNameEn": "National Fitness Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "704eb61e3b94864ecea8978cfaa12217ee3b9de1a028297258c2cada692d2170"
+    },
+    {
+      "name": "节日-抗日战争胜利纪念日",
+      "displayName": "抗日战争胜利纪念日",
+      "displayNameEn": "Victory Day in China",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "3c2943e2479236ef3675dbcd8563441539e60a600da390c811b90d4d146fa84b"
+    },
+    {
+      "name": "节日-九一八事变纪念日",
+      "displayName": "九一八事变纪念日",
+      "displayNameEn": "September 18 Incident Memorial Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "daefeca2dbb261d2b95294151eb84f31145e496b6090bd4579bd5ae4f535f545"
+    },
+    {
+      "name": "节日-烈士纪念日",
+      "displayName": "烈士纪念日",
+      "displayNameEn": "Martyrs’ Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "beb0122b82e307890eef32e984fab024711f8171807d1619cd37b1fcf5d7d8b3"
+    },
+    {
+      "name": "节日-台湾光复纪念日",
+      "displayName": "台湾光复纪念日",
+      "displayNameEn": "Taiwan Restoration Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "01ba7e63e62d3da54d293761d10a8230abf18770e99493efcbf07210d571f839"
+    },
+    {
+      "name": "节日-中国记者节",
+      "displayName": "中国记者节",
+      "displayNameEn": "Chinese Journalists’ Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "82d4f39385b06f56cb1434bb5f757c3354a93397dfd27e91d5b58280e778c3e7"
+    },
+    {
+      "name": "节日-全国消防日",
+      "displayName": "全国消防日",
+      "displayNameEn": "Fire Safety Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "7a7dea1f43927e3826617d730db4de5757300785a5360b6ea597387d00e73187"
+    },
+    {
+      "name": "节日-国家宪法日",
+      "displayName": "国家宪法日",
+      "displayNameEn": "National Constitution Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "4567def541bb512345f59894dc709bbfa0119ae30dcfab842f26829f8dc23a35"
+    },
+    {
+      "name": "节日-澳门回归纪念日",
+      "displayName": "澳门回归纪念日",
+      "displayNameEn": "Macao SAR Establishment Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "f504ddaaa42903192547c854a61cd25fc3cd4499090030abd2df2b57dcfcab6e"
+    },
+    {
+      "name": "节日-女生节",
+      "displayName": "女生节",
+      "displayNameEn": "Girls’ Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "3ef8dae89ba0513ceed680beb33da9491fe02bf9c08332cd77be913711070e8e"
+    },
+    {
+      "name": "节日-宠物日",
+      "displayName": "宠物日",
+      "displayNameEn": "Pet Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "0e51e96fbf63f2b316fad5ea3ae058448d494aab6b1780363086921722af9dc1"
+    },
+    {
+      "name": "节日-国际家庭日",
+      "displayName": "国际家庭日",
+      "displayNameEn": "International Day of Families",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "7abe3f278207ad3e1719fea2398c4904fa3744df8de1faff0428775b47fd7774"
+    },
+    {
+      "name": "节日-高考",
+      "displayName": "高考",
+      "displayNameEn": "Gaokao",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "5950d73abfc70f1e73022fc4316f906fcc79fd9be0dd82ac36415de7c3fe8ff9"
+    },
+    {
+      "name": "节日-618购物节",
+      "displayName": "618购物节",
+      "displayNameEn": "618 Shopping Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "52d2df9b117a2e676701457a832a22b19a40202f54a5f9024a105265935fd3da"
+    },
+    {
+      "name": "节日-开学季",
+      "displayName": "开学季",
+      "displayNameEn": "Back to School",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "a9280f25f808e8f21f80601313f8fcc703613d05e22652c1a2870ce6c65a9be1"
+    },
+    {
+      "name": "节日-国际咖啡日",
+      "displayName": "国际咖啡日",
+      "displayNameEn": "International Coffee Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "49aca7522e523a516f7bdb7abd853ea3e22b4f08be0cf317c7a1b8906508051b"
+    },
+    {
+      "name": "节日-光棍节",
+      "displayName": "光棍节",
+      "displayNameEn": "Singles’ Day",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "bbca2a19af7f77750e7b125bfb1e51736dc7144422ae94c0443297d2b1a275ff"
+    },
+    {
+      "name": "节日-双十二",
+      "displayName": "双十二",
+      "displayNameEn": "Double 12 Shopping Festival",
+      "category": "节日",
+      "categoryEn": "Holidays",
+      "sha256": "d42afc00a253cd487e6f9cf82d92e0a2afd396f86c069012b076644bbdd52b98"
     }
   ]
 }
